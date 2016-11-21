@@ -3,7 +3,7 @@
 ![](https://erpnext.com/assets/frappe_theme/img/erp-icon.svg)
 
 #### External Links
-* [ERPNext Homepage](https://www.erpnext.com/)
+* [ERPNext Homepage](https://erpnext.com/)
 * [Frappe Wiki](https://github.com/frappe/frappe/wiki)
 * [Bench Wiki](https://github.com/frappe/bench/wiki)
 * [ERPNext Forums](https://discuss.erpnext.com/)
