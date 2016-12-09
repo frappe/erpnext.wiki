@@ -102,3 +102,64 @@ cur_frm.refresh_field("ChildTableB");
 });
 ```
 });
+
+###Push Changes to a document from another document.
+
+The following code will push changes to a document.
+
+	//Replace "DocType" with the source DocType
+	frappe.ui.form.on("DocType", {
+		//The trigger can be changed, but refresh must be used to use a button
+		refresh: function(frm) {
+			//The following line creates a button.
+			frm.add_custom_button(__("Update"),
+				//The function below is triggered when the button is pressed.
+				function() {
+					frappe.call({
+						"method": "frappe.client.set_value",
+						"args": {
+							//replace "Target DocType" with the actual target doctype
+							"doctype": "Target DocType",
+							//replace target_doctype_link with a link to the document to be changed
+							"name": frm.doc.target_doctype_link,
+							"fieldname": {
+								//You can update as many fields as you want.  
+								"target_field_1": frm.doc.source_field_1,
+								"target_field_2": frm.doc.source_field_2,
+								"target_field_3": frm.doc.source_field_3,
+								"target_field_4": frm.doc.source_field_4,
+								"target_field_5": frm.doc.source_field_5  //Make sure that you do not put a comma over the last value
+							},
+						}
+					});
+			});
+		}
+	});
+
+If you have any problems, please comment on the discussion thread on the ERPNext forum 
+https://discuss.erpnext.com/t/tutorial-push-changes-to-another-document/18317
+
+###Host custom script files on DropBox
+If you want to load a .js file from DropBox as a custom script, you can use the following code in your custom script file:
+
+```
+var script = document.createElement("script");
+script.type = "text/javascript";
+script.src = "https://www.dropbox.com/s/yeoasv2glsve0za/tut.js?raw=1";
+script.onload = function(){
+console.log("Agent_Calculator Loaded");
+};
+ 
+document.head.appendChild(script);
+```
+The line `script.src = "https://www.dropbox.com/s/yeoasv2glsve0za/tut.js?raw=1";` needs to be updated with your own file hosted on DropBox.
+
+When you get a share link in DropBox, in this case the file shown above, it will look like:
+`https://www.dropbox.com/s/yeoasv2glsve0za/tut.js?dl=0`
+
+You must replace `dl=0` with `raw=1`.  Once you have done that, you can paste it into the script as shown above.  
+
+The file in the example is valid and can be used for testing.
+
+If you have any problems, please comment on the discussion thread on the ERPNext forum
+https://discuss.erpnext.com/t/tutorial-host-your-custom-scripts-on-dropbox/18296
