@@ -26,7 +26,7 @@
 
 
 #### Information Pages
-
+* [Community Developed Custom Scripts](Community Developed Custom Scripts)
 * [Country wise Chart of Accounts](Country wise Chart of Accounts)
 * [Developer Docs](Developer Docs)
 * [Some Useful Aliases](Some Useful Aliases)
