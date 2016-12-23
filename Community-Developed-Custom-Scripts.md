@@ -60,6 +60,7 @@ This script takes attachments identified in specific custom fields of an Item do
 
 ***
 ###Manual Dropbox Backup
+####NOTE: THIS NO LONGER WORKS ON ERPNEXT 7.1 AND BEYOND.
 Add this to Setup > Custom Script > New  
 Doctype : Dropbox Backup  
 Script :
