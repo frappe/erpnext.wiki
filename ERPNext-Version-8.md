@@ -11,15 +11,18 @@ Till now, permission on reports was assigned based on permissions on the Doctype
 
 #### Kanban View
 
-Kanban Board offers yet another view of documents. It allow you to identify a field based on which documents will be categorized and viewed together. For example, Task has Status field. If you create Kanban Board for the Task on status field, then following is what you get.
+Kanban Board offers yet another view of documents. It allows you to identify a field based on which documents will be categorized and viewed together. For example, Task has Status field. If you create Kanban Board for the Task on the status field, then following is what you get.
 
 <img>
 
-Kanban Board gives you a flexibility to update Task status from Kanban Board itself. Also, you can create Custom Kanban Board as per your preference.
+Kanban Board gives you the flexibility to update Task status from Kanban Board itself. Also, you can create Custom Kanban Board as per your preference.
 
 https://frappe.io/blog/erpnext-features/kanban-board-for-erpnext
 
 #### Customer Feedback
+
+
+
 https://medium.com/@mbauskar/feedback-feature-for-frapp%C3%A8-erpnext-e733f222f357#.3xx7lljlg
 
 #### Employee Loan
