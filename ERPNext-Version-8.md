@@ -1,11 +1,8 @@
-## Version 8 beta
 
-#### Email Inbox
 
 #### Permissions
 	- Custom DocPerm
 	- Dedicated roles for Report and Page
-
 
 #### Kanban View
 https://frappe.io/blog/erpnext-features/kanban-board-for-erpnext
@@ -58,3 +55,5 @@ https://frappe.io/blog/erpnext-features/more-enhancements-in-payroll-and-employe
 - Optimization to reduce GLE reposting time for future stock transactions
 - Attendance validation in Leave Application
 - replace autocomplete with awesomplete
+
+#### Email Inbox
