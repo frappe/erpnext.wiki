@@ -13,7 +13,7 @@ Till now, permission on reports was assigned based on permissions on the Doctype
 
 Kanban Board offers yet another view of documents. It allows you to identify a field based on which documents will be categorized and viewed together. For example, Task has Status field. If Kanban Board is created for Task, based on the Status field, then following is what you get.
 
-![](http://imgur.com/a/dKTvx)
+![Kanban View](http://imgur.com/a/dKTvx)
 
 Kanban Board gives you the flexibility to update Task status from Kanban Board itself. Also, you can create Custom Kanban Board as per your preference. For more details on Kanban Board, check the following link.
 
