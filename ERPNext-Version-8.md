@@ -21,11 +21,15 @@ https://frappe.io/blog/erpnext-features/kanban-board-for-erpnext
 
 #### Customer Feedback
 
-
+Feedback is a very valuable information to any company as it provides with insight that can be used to improve the quality of the services. We have added a Feedback feature that will allow you to ask a customer to rate your service. You can configure Feedback Trigger, just like we setup an Email Alert. Customer's Feedback will be updated in the relevant. You can also check Feedback Rating report for daily average rating and trend.
 
 https://medium.com/@mbauskar/feedback-feature-for-frapp%C3%A8-erpnext-e733f222f357#.3xx7lljlg
 
+We are testing this feature internally on Issues. Hence you if receive a feedback request against an Issue, please share your experience by responding to it.
+
 #### Employee Loan
+
+
 https://frappe.io/blog/erpnext-features/more-enhancements-in-payroll-and-employee-loan-management
 
 #### Global Search
