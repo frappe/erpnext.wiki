@@ -1,15 +1,21 @@
 
 #### Permissions
-	- Custom DocPerm
+
+##### Custom DocPerm
 
 In the earlier version of ERPNext, customization made using Role Permission Manager was updated in the doctype masters itself. This doesn't allow us to update default permissions of the Doctype from a backend. To resolve this, we have introduced a feature Custom DocPerms. Now, all your permissions preferences defined from Role Permission Manager will be saved as a Custom DocPerms.
 
-	- Dedicated roles for Report and Page
+##### Dedicated roles for Report and Page
 
-Till now, permission of roles were assigned based on permissions on the Doctype that report was based. There was no option to define roles and permission for the report and pages specifically. In version 8, you will be able to define permissions for each Report and Page master as per your requirement.
+Till now, permission on reports was assigned based on permissions on the Doctype that report was based. There was no option to define roles and permission for the report and pages specifically. In version 8, you will be able to define permissions for each Report and Page master as per your requirement.
 
 #### Kanban View
 
+Kanban Board offers yet another view of documents. It allow you to identify a field based on which documents will be categorized and viewed together. For example, Task has Status field. If you create Kanban Board for the Task on status field, then following is what you get.
+
+<img>
+
+Kanban Board gives you a flexibility to update Task status from Kanban Board itself. Also, you can create Custom Kanban Board as per your preference.
 
 https://frappe.io/blog/erpnext-features/kanban-board-for-erpnext
 
