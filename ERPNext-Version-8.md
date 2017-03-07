@@ -15,7 +15,7 @@ Kanban Board offers yet another view of documents. It allows you to identify a f
 
 ![](http://imgur.com/a/dKTvx)
 
-Kanban Board gives you the flexibility to update Task status from Kanban Board itself. Also, you can create Custom Kanban Board as per your preference. For more details on Kanban Board, check following link.
+Kanban Board gives you the flexibility to update Task status from Kanban Board itself. Also, you can create Custom Kanban Board as per your preference. For more details on Kanban Board, check the following link.
 
 https://frappe.io/blog/erpnext-features/kanban-board-for-erpnext
 
@@ -29,24 +29,41 @@ We are testing this feature internally on Issues. Hence you if receive a feedbac
 
 #### Employee Loan
 
+This feature enables a company to manage employee loans. Employees can request loans, which are then reviewed and approved. For the approved loans, repayment schedule for the entire loan cycle can be generated and automatic deduction from salary can also be set up.
 
 https://frappe.io/blog/erpnext-features/more-enhancements-in-payroll-and-employee-loan-management
 
 #### Global Search
 
+Now the Awesome Bar of ERPNExt is not just a tool for quick navigation. We have made a lot more powerful by adding Global Search feature. You can search anything in ERPNext from awesome bar.
+
 #### Multiple UOMs in Selling
+
+Currently, you could create sales transactions for an item in its stock UoM only. But now, you can have different UoM for selling an item. For instance, if you have a pencil for an item, then you can store it in boxes, and sell in pieces. This feature was already available in the purchase cycle, and not extended to the transactions in sales side.
 
 #### Accrual system in Salary
 
+Paying Employee is a liability on the Company. Currently, you can only use HR module of ERPNext to process Employee salaries. But there was no option to update payables before hand. This feature will allow you to update payable for the salary which will have an impact on the relevant liability account. When salary is actually paid, then liability account's balance will be reduced and salary expense will be booked.
+
+#### Accrual Accounting for Expense Claims
+
+Just like salaries, you will be able to update payable for the Expense Claims as well. Once Employee is paid, knock-off payable account against an expense account.
+
 #### Document Versioning
+
+The feature of document versioning will help in maintaining a log of all the changes made on a document, how made it, and at what time.
 
 #### Delete and Restore
 
+In the earlier version of ERPNext, the deletion was a permanent action. Now, you can restore a deleted document as well.
+
 #### New Calendar
+
+Get a more crisp view of calendar and events.
 
 #### Assessment Module
 
-#### Accrual Accounting for Expense Claims
+Student Assessment is very important to track student's progress. You can define assessment rules in your ERPNext account and create Student Assessment record.
 
 #### POS
 	
@@ -69,7 +86,7 @@ https://frappe.io/blog/erpnext-features/more-enhancements-in-payroll-and-employe
 
 - Get valuation rate from Item while not found based on SLE
 - get items from material requests based on possible supplier
-- Student attendace enhancements
+- Student attendance enhancements
 	- Student Monthly Attendance Sheet
 - Optimization to reduce GLE reposting time for future stock transactions
 - Attendance validation in Leave Application
