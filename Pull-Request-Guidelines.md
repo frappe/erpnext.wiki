@@ -10,6 +10,8 @@ We will strive for a "Zero Pull Request Pending" policy, inspired by "Zero Inbox
 1. **Failing Tests:** This is simple, you must make sure all automated tests are passing.
 1. **Very Large Contribution:** It is very hard to accept and merge very large contributions, because there are too many lines of code to check and its implications can be large and unexpected. They way to contribute big features is to build them part by part. We can understand there are exceptions, but if it is possible to break it, please break your contribution into parts. If you happen to build a completely new feature, like a workflows for a new domain, then be sure to include test cases, documentation, screenshots and screencasts.
 1. **Incomplete Contributions:** If the contribution is WIP or incomplete, it cannot be accepted. If the contribution is a part of a big plan, make sure each part is end-to-end complete with at least one workflow and test case.
+1. **Incorrect Patches:** If your design involves schema change and you must include patches that update the data as per your new schema.
+1. **Incorrect Naming:** The naming of variables, models, fields etc must be consistent as per the existing design and semantics used in the system.
 
 #### What if my Pull Request is closed?
 
