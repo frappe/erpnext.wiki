@@ -12,6 +12,7 @@ We will strive for a "Zero Pull Request Pending" policy, inspired by "Zero Inbox
 1. **Incomplete Contributions:** If the contribution is WIP or incomplete, it cannot be accepted. If the contribution is a part of a big plan, make sure each part is end-to-end complete with at least one workflow and test case.
 1. **Incorrect Patches:** If your design involves schema change and you must include patches that update the data as per your new schema.
 1. **Incorrect Naming:** The naming of variables, models, fields etc must be consistent as per the existing design and semantics used in the system.
+1. **Deprecated API:** The API used in the pull request must be the latest recommended methods and usage of globals like `cur_frm` must be avoided.
 
 #### What if my Pull Request is closed?
 
