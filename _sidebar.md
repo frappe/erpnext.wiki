@@ -1,7 +1,4 @@
-## ERPNext 
-#### Community Wiki
-
-![](https://erpnext.com/assets/frappe_theme/img/erp-icon.svg)
+## ERPNext
 
 #### External Links
 
