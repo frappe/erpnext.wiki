@@ -19,12 +19,7 @@
 #### Contribution Guides
 
 - [Contribution Guidelines](https://github.com/frappe/erpnext/wiki/Contribution-Guidelines)
-
-#### Release Notes
-
-* [V8 Release Notes](https://github.com/frappe/erpnext/wiki/ERPNext-Version-8)
-* [V7 Release Notes](https://github.com/frappe/erpnext/wiki/Version-7-Release-Notes)
-* [V5 Release Notes](https://github.com/frappe/erpnext/wiki/Version-5-Release-Notes)
+- [Issue Guidelines](https://github.com/frappe/erpnext/wiki/Issue-Guidelines)
 
 
 
