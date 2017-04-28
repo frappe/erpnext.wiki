@@ -1,4 +1,4 @@
-[ERPNext](http://www.erpnext.org) is an open source ERP written on Python and has MySQL at the back-end and includes Financial Accounting, Inventory Management, CRM, Project Management, Human Resource MS. It is designed to be easy to use and ideal for small businesses.
+[ERPNext](http://erpnext.org) is an open source ERP written on Python and has MySQL at the back-end and includes Financial Accounting, Inventory Management, CRM, Project Management, Human Resource MS. It is designed to be easy to use and ideal for small businesses.
 
 [See Wiki Pages](https://github.com/frappe/erpnext/wiki/_pages)
 
@@ -6,6 +6,17 @@
 
 To Install ERPNext, use [Frappe Bench](https://github.com/frappe/bench)
 
----
+#### Contribution Guides
 
-- [Test Checklists](https://github.com/frappe/erpnext/wiki/Test-Checklists)
+- [Contribution Guidelines](https://github.com/frappe/erpnext/wiki/Contribution-Guidelines)
+
+#### Release Notes
+
+* [V8 Release Notes](https://github.com/frappe/erpnext/wiki/ERPNext-Version-8)
+* [V7 Release Notes](https://github.com/frappe/erpnext/wiki/Version-7-Release-Notes)
+* [V5 Release Notes](https://github.com/frappe/erpnext/wiki/Version-5-Release-Notes)
+
+
+
+
+
