@@ -9,6 +9,7 @@ To Install ERPNext, use [Frappe Bench](https://github.com/frappe/bench)
 #### Contribution Guides
 
 - [Contribution Guidelines](https://github.com/frappe/erpnext/wiki/Contribution-Guidelines)
+- [Issue Guidelines](https://github.com/frappe/erpnext/wiki/Issue-Guidelines)
 
 #### Release Notes
 
