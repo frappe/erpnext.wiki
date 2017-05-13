@@ -16,9 +16,9 @@ The mid term goal is to make ERPNext more stable and localized.
 
 The immedate goals include things that will be included in upcoming releases
 
-- Goals and Leaderboards #8777 (Frappe)
-- Go Live Wizard #8799 (Frappe)
-- Redesign of Subscription Feature #6313
+- Goals and Leaderboards [#8777](https://github.com/frappe/erpnext/issues/8777) (Frappe)
+- Go Live Wizard [#8799](https://github.com/frappe/erpnext/issues/8799) (Frappe)
+- Redesign of Subscription Feature [#6313](https://github.com/frappe/erpnext/issues/6313)
 - Support Portal (Frappe)
 - Rename Warehouse to Location (Frappe)
 - Merge Healthcare domain
