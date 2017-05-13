@@ -12,7 +12,7 @@
 
 - [Home](Home)
 - [Pages](https://github.com/frappe/erpnext/wiki/_pages)
-- [Contribution Guidelines](https://github.com/frappe/erpnext/wiki/Roadmap)
+- [Roadmap](https://github.com/frappe/erpnext/wiki/Roadmap)
 - [Contribution Guidelines](https://github.com/frappe/erpnext/wiki/Contribution-Guidelines)
 - [Issue Guidelines](https://github.com/frappe/erpnext/wiki/Issue-Guidelines)
 
