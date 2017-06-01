@@ -18,6 +18,7 @@ tar xvf [FILES BACKUP.tar]
 * Go to the `frappe-bench` folder
 * Run the following `bench` commands (to restore db and run latest)
 * Note: You can also restore using `mysql`
+* Note: If restoring from another machine, the sitename has to exist before you can restore the sql and files
 ```
 bench --site [sitename] --force restore /path/to/SQLFILE
 bench --site [sitename] remove-from-installed-apps frappe_subscription
