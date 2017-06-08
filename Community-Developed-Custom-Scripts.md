@@ -59,33 +59,6 @@ This script takes attachments identified in specific custom fields of an Item do
         frappe.msgprint("Attached {0} files".format(count))
 
 ***
-### Manual Dropbox Backup
-#### NOTE: THIS NO LONGER WORKS ON ERPNEXT 7.1 AND BEYOND.
-Add this to Setup > Custom Script > New  
-Doctype : Dropbox Backup  
-Script :
-```
-frappe.ui.form.on("Dropbox Backup", "refresh", function(frm){
-	if(frm.doc.send_backups_to_dropbox){
-		frm.add_custom_button(__("Take Backup"), function() {
-			frappe.call({
-				method: "frappe.integrations.doctype.dropbox_backup.dropbox_backup.take_backups_dropbox",
-				freeze: true,
-				freeze_message: __("Taking backup"),
-				callback: function(r){
-					if(!r.exc) {
-						frappe.msgprint(__("Backup taken successfully"));
-					} else {
-						frappe.msgprint(__("Error while taking backup. <br /> " + r.exc));
-					}
-				}
-			});
-		})	
-	}
-});
-```
-
-***
 ### Calculating Values in Child Tables
 
 to calculate the values of child tables, you can use the following functions:
@@ -109,6 +82,7 @@ frappe.ui.form.on("[CHILD TABLE DOCTYPE]", {
 	}
 });
 ```
+***
 ### Fetch child table
 
 The following fetches all entries in a child table from another document.
@@ -125,7 +99,7 @@ cur_frm.refresh_field("ChildTableB");
 })
 });
 ```
-
+***
 ### Push Changes to a document from another document.
 
 The following code will push changes to a document.
@@ -161,7 +135,7 @@ The following code will push changes to a document.
 
 If you have any problems, please comment on the discussion thread on the ERPNext forum 
 https://discuss.erpnext.com/t/tutorial-push-changes-to-another-document/18317
-
+***
 ### Host custom script files on DropBox
 If you want to load a .js file from DropBox as a custom script, you can use the following code in your custom script file:
 
@@ -186,3 +160,30 @@ The file in the example is valid and can be used for testing.
 
 If you have any problems, please comment on the discussion thread on the ERPNext forum
 https://discuss.erpnext.com/t/tutorial-host-your-custom-scripts-on-dropbox/18296
+
+***
+### Manual Dropbox Backup
+#### NOTE: THIS NO LONGER WORKS ON ERPNEXT 7.1 AND BEYOND.
+Add this to Setup > Custom Script > New  
+Doctype : Dropbox Backup  
+Script :
+```
+frappe.ui.form.on("Dropbox Backup", "refresh", function(frm){
+	if(frm.doc.send_backups_to_dropbox){
+		frm.add_custom_button(__("Take Backup"), function() {
+			frappe.call({
+				method: "frappe.integrations.doctype.dropbox_backup.dropbox_backup.take_backups_dropbox",
+				freeze: true,
+				freeze_message: __("Taking backup"),
+				callback: function(r){
+					if(!r.exc) {
+						frappe.msgprint(__("Backup taken successfully"));
+					} else {
+						frappe.msgprint(__("Error while taking backup. <br /> " + r.exc));
+					}
+				}
+			});
+		})	
+	}
+});
+```
