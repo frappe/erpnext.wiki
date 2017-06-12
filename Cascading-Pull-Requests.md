@@ -1,5 +1,7 @@
 Cascading Pull Requests (CPR) is a strategy to break down a big features in smaller mergeable parts. Smaller parts are easier to merge, review and have fewer bugs.
 
+The goal is to keep un-shipped code to the minimum.
+
 This document explains how to build a feature in a mergeable way using CPRs
 
 #### Planning
