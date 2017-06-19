@@ -1,3 +1,4 @@
+```
 Fixed BOM value not updating on changing item (#9350)
 M	erpnext/manufacturing/doctype/bom/bom.js
 
@@ -740,3 +741,4 @@ M	erpnext/crm/doctype/lead/lead.py
 
 Website Specification Labls should not be capitalised by default (#8798)
 M	erpnext/templates/generators/item.html
+```
