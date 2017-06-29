@@ -13,7 +13,7 @@ gunzip [DATABASE BACKUP FILE.sql.gz]
 tar xvf [FILES BACKUP.tar]
 ```
 
-### Version 5/6 (Frappe Bench)
+### Version 8 (Frappe Bench)
 
 * Go to the `frappe-bench` folder
 * Run the following `bench` commands (to restore db and run latest)
@@ -21,7 +21,6 @@ tar xvf [FILES BACKUP.tar]
 * Note: If restoring from another machine, the sitename has to exist before you can restore the sql and files
 ```
 bench --site [sitename] --force restore /path/to/SQLFILE
-bench --site [sitename] remove-from-installed-apps frappe_subscription
 bench --site [sitename] migrate
 ```
 
