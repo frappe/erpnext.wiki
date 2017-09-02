@@ -19,7 +19,6 @@ An NGO modules for erpnext
           quickly enter contribution and membership payments using "batches"
           export batches of financial transactions to import to your accounting software
           report and evaluate fundraising results and trends
-          Estate or Farm Master.
 
 3.Pledge: 
 
