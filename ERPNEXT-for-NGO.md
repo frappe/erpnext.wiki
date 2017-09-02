@@ -1,5 +1,5 @@
 # NGO-erpnext
-Ann NGO modules for erpnext 
+An NGO modules for erpnext 
 1. Contact:
 
           Individuals - i.e. people
