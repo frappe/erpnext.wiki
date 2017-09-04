@@ -1,14 +1,15 @@
 # ERPNext for Non-Profits
 
 An NGO modules for erpnext 
-1. Contact:
+
+### 1. Contact:
 
 - Individuals - i.e. people
 - Organisations - for example, companies or other non-profit organizations
 - Households - typically families that share a physical location
 - Each contact record comes with a set of core fields
    
-2. Contribute:
+### 2. Contribute:
 
 Contribute is the component that lets you record and reports on financial and in-kind contributions to your organization. It allows you to:
 
@@ -21,7 +22,7 @@ Contribute is the component that lets you record and reports on financial and in
 - export batches of financial transactions to import to your accounting software
 - report and evaluate fundraising results and trends
 
-3.Pledge: 
+### 3.Pledge: 
 
 A pledge is the promise to give a donation at a pre-arranged time in the future, either in full at regular intervals until a total goal is reached. For example, Sally pledges to give $3000 over five years, at regular monthly intervals of $50 each.
 
@@ -50,10 +51,10 @@ A pledge is the promise to give a donation at a pre-arranged time in the future,
 - Honoree information: 
     you may also enter honoree information if the individual elects to dedicate the pledge to someone, and set payment reminders
 
-4. Event Management:
+### 4. Event Management:
 
    
-5. Membership:  Member is the component that provides functionality to support and automate the management of memberships.
+### 5. Membership:  Member is the component that provides functionality to support and automate the management of memberships.
 
 - Regular Members: 
  Public transit systems. There are three tiered levels within this category, based on the size of the system. Membership is organization-based, and all employees of the member organization receive access to member benefits, such as discounted rates at Association events.
@@ -65,20 +66,20 @@ A pledge is the promise to give a donation at a pre-arranged time in the future,
  Students, government representatives, public interest groups, research institutions, and other interested parties. Membership fees are the same for all Associate Members. Membership is individual-based.
 Honorary Members: Retired transit system executives and others who have made a notable contribution to the industry and Association. Membership is individual-based and free for life.
 
-6. Case Management:
+### 6. Case Management:
 
 - tracking and managing sequences of interactions between people in your organization and contacts
 
-7. Campaign
+### 7. Campaign
 
 Similar to ERPNEXT Project. link together events, mailings, activities, and contributions under one "umbrella" so that you can track the progress of all your efforts towards one programmatic goal or campaign. This enables organizations to measure and analyze the effectiveness of their outreach and mobilization efforts.
 
-8. Survey:
+### 8. Survey:
 
 Offline surveys by providing a standardized way to record survey responses and to then generate reports from the survey data. Survey responses are captured in an activity record (in an activity of the type Survey) for each individual.
 Survey include Public housing survey, contributor survey, 
          
-9. Petition:
+### 9. Petition:
 
 A petition that would gather responses to questions at the same time as gathering signatures.
 
