@@ -83,4 +83,10 @@ Survey include Public housing survey, contributor survey,
 
 A petition that would gather responses to questions at the same time as gathering signatures.
 
-Reference: Civicrm(https://docs.civicrm.org/user/en/latest)
+**Reference**: [Civicrm](https://docs.civicrm.org/user/en/latest)
+
+Other open source software for non-profit :
+
+* [SIGMAH](http://www.sigmah.org/EN.html) : software for managing international aid projects
+* Odoo modules like official membership, OCA [membership](https://github.com/OCA/vertical-association), OCA [donation](https://github.com/OCA/donation), OCA [NGO](https://github.com/OCA/vertical-ngo)
+* [GALETTE](https://galette.eu/dc/index.php/pages/%C3%80-propos) : membership specialized software
