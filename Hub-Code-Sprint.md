@@ -1,3 +1,6 @@
+- [ ] Email verification
+- [ ] Sync by company ID
+
 Prateeksha, Faris
 - [ ] Unselect country
 - [ ] show all products (including mine)
