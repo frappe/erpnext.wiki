@@ -1,0 +1,16 @@
+- [ ] Unselect country
+- [ ] show all products (including mine)
+- [ ] success message on registering to hub
+- [ ] standard empty state for page
+- [ ] modal for enabling hub
+- [ ] Rename "Outgoing Hub Message", "Hub Message"
+- [ ] Button to move from "Hub Settings" to "Hub"
+- [ ] In Hub Settings, navigate to Items published on Hub (Item)
+- [ ] Add "Publish to Hub" in Item Group
+- [ ] Ability to set category in Hub in Hub page
+- [ ] Terms
+- [ ] About
+- [ ] Report Abuse
+- [ ] Polling for hub
+- [ ] Ask user to select item code / supplier at time of placing order. First try matching by name, if not exists, ask user to create (check) or select.
+- [ ] Docs
