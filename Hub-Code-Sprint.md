@@ -13,6 +13,7 @@ Prateeksha, Faris
 Achilles, Ameya
 - [ ] Rename "Outgoing Hub Message", "Hub Message"
 - [ ] In Hub Settings, navigate to Items published on Hub (Item)
+- [ ] "Go to Hub" button in Hub Settings
 - [ ] Add "Publish to Hub" in Item Group
 - [ ] Docs
 
