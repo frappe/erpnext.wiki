@@ -1,20 +1,14 @@
-- [ ] Email verification (delayed) - maybe add a field to company (verified) and show in hub as (unverified)
-- [ ] Item Sync
-  - [ ] By company
-  - [ ] Sync ID and deletion based on sync ID
-  - [ ] Sync in sequence (not parallel)
-  - [ ] Sync diff (for subsequent diffs)
-
+- [ ] Data Integration Run
+  - [ ] Fields: Data Migration Connector, Data Migration Plan, Status (Pending, Started, Success, Fail)
+  - [ ] `push_since_last_run`
+  - [ ] `push_deleted_items`
 - [ ] Hub Settings
-  - [ ] Online / Offline status
-  - [ ] Show pending messages in Hub Settings
+  - [ ] Create Data Migration Connector (on registration)
+- [ ] Progress Indicators and Status
+- [ ] Data Migration Plan
+  - [ ] Add Frequency
 
-- [ ] Hub Message
-  - [ ] Hub Messages should remain queued till user is online
-
-- [ ] Polling (Hub)
-  - [ ] Node to Keep polling for messages
-  - [ ] Keep messages in queue till they are accepted
+- [ ] Email verification (delayed) - maybe add a field to company (verified) and show in hub as (unverified)
 
 
 Prateeksha, Faris
