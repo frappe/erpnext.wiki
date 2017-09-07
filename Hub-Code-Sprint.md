@@ -1,5 +1,21 @@
-- [ ] Email verification
-- [ ] Sync by company ID
+- [ ] Email verification (delayed) - maybe add a field to company (verified) and show in hub as (unverified)
+- [ ] Item Sync
+  - [ ] By company
+  - [ ] Sync ID and deletion based on sync ID
+  - [ ] Sync in sequence (not parallel)
+  - [ ] Sync diff (for subsequent diffs)
+
+- [ ] Hub Settings
+  - [ ] Online / Offline status
+  - [ ] Show pending messages in Hub Settings
+
+- [ ] Hub Message
+  - [ ] Hub Messages should remain queued till user is online
+
+- [ ] Polling (Hub)
+  - [ ] Node to Keep polling for messages
+  - [ ] Keep messages in queue till they are accepted
+
 
 Prateeksha, Faris
 - [ ] Unselect country
@@ -11,8 +27,6 @@ Prateeksha, Faris
 - [ ] Ability to set category in Hub in Hub page
 
 Achilles, Ameya
-- [ ] Rename "Outgoing Hub Message", "Hub Message"
-- [ ] In Hub Settings, navigate to Items published on Hub (Item)
 - [ ] "Go to Hub" button in Hub Settings
 - [ ] Add "Publish to Hub" in Item Group
 - [ ] Docs
