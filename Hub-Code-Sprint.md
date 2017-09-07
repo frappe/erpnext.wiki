@@ -8,6 +8,8 @@
 - [ ] Data Migration Plan
   - [ ] Add Frequency
 
+---
+
 - [ ] Email verification (delayed) - maybe add a field to company (verified) and show in hub as (unverified)
 
 
