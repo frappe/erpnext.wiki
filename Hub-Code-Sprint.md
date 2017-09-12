@@ -1,7 +1,13 @@
 - [ ] Data Migration Run
   - [ ] Fields: Data Migration Connector, Data Migration Plan, Status (Pending, Started, Success, Fail)
-  - [ ] `push_since_last_run`
+  - [ ] `push_since_last_run` 
   - [ ] `push_deleted_items`
+  - [ ] ability to skip failed items (check)
+  - [ ] save `failed_items_log` in Data Migration Run
+  - [ ] count records from all mappings before starting run, for better progress
+  - [ ] push items with no `migration_id`
+  - [ ] rename `migration_id` based on plan name `hub_sync_id` (since each document can be part of multiple syncs)
+  - [ ] mapping for child tables
 - [ ] Hub Settings
   - [ ] Create Data Migration Connector (on registration)
 - [ ] Progress Indicators and Status
