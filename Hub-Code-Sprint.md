@@ -1,6 +1,6 @@
 - [ ] Data Migration Run
-  - [ ] Fields: Data Migration Connector, Data Migration Plan, Status (Pending, Started, Success, Fail)
-  - [ ] `push_since_last_run` 
+  - [x] Fields: Data Migration Connector, Data Migration Plan, Status (Pending, Started, Success, Fail)
+  - [x] `push_since_last_run` 
   - [ ] `push_deleted_items`
   - [ ] ability to skip failed items (check)
   - [ ] save `failed_items_log` in Data Migration Run
