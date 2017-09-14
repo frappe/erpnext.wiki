@@ -10,7 +10,7 @@
   - [x] rename `migration_id` based on plan name `hub_sync_id` (since each document can be part of multiple syncs)
   - [ ] mapping for child tables
 - [ ] Hub Settings
-  - [ ] Create Data Migration Connector (on registration)
+  - [x] Create Data Migration Connector (on registration)
 - [ ] Progress Indicators and Status
 - [ ] Data Migration Plan
   - [ ] Add Frequency
