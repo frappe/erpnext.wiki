@@ -22,11 +22,11 @@
 
 Prateeksha, Faris
 - [ ] Unselect country
-- [ ] show all products (including mine)
+- [x] show all products (including mine)
 - [ ] success message on registering to hub
-- [ ] standard empty state for page
-- [ ] modal for enabling hub
-- [ ] Button to move from "Hub Settings" to "Hub"
+- [x] standard empty state for page
+- [x] modal for enabling hub
+- [x] Button to move from "Hub Settings" to "Hub"
 - [ ] Ability to set category in Hub in Hub page
 
 Achilles, Ameya
