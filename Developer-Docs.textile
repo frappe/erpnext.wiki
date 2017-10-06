@@ -18,6 +18,10 @@
 - doc
   - save
   - submit
+  - cancel
+  - delete
+  - insert
+
 
 - docypes
 - docfields
