@@ -9,5 +9,6 @@
 * Product categorization, ordering, featured products
 * Google shopping plugin
 
-Minor issues:
-https://github.com/frappe/erpnext/issues/10412
+GitHub issues:
+- https://github.com/frappe/erpnext/issues/10412
+- https://github.com/frappe/erpnext/issues/4851
