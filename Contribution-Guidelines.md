@@ -16,6 +16,7 @@ We will strive for a "Zero Pull Request Pending" policy, inspired by "Zero Inbox
 
 Please read the following design guidelines carefully when contributing:
 
+1. [Naming Guidelines](https://github.com/frappe/erpnext/wiki/Naming-Guidelines)
 1. [Form Design Guidelines](https://github.com/frappe/erpnext/wiki/Form-Design-Guidelines)
 1. [How to break large contributions into smaller ones](https://github.com/frappe/erpnext/wiki/Cascading-Pull-Requests)
 
