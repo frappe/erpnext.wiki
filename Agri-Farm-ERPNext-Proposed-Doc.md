@@ -2,7 +2,7 @@
 
 ## Contents
 
-1. [Introduction](../agri-farm-erpnext/01-introduction.md)
+1. [Introduction](/agri-farm-erpnext/01-introduction.md)
 2. [Land Unit](../agri-farm-erpnext/02-land-unit.md)
 3. [Soil Texture Analysis](../agri-farm-erpnext/03-soil-texture-analysis.md)
 4. [Crops](../agri-farm-erpnext/04-crops.md)
