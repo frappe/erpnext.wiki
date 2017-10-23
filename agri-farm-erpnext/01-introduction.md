@@ -23,3 +23,5 @@
  * Plan fertilizer formulations
  * Record sale of the harvest or transfer to warehouse for further processing
  * View reports
+ 
+ Back to [Agri Farm ERPNext Documentation (proposed)](Agri Farm ERPNext Documentation (proposed)
