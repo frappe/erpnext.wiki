@@ -25,8 +25,7 @@
  Let us consider an example of a farm that plants only carrots.
  Our farm is located beside a road, and its physical and legal boundaries are shown in magenta.
  
- Inline-style: 
- ![Farm satellite image with magenta border](/assets/img/00-farm.png "Farm location")
+ ![Farm satellite image with magenta border](assets/img/00-farm.png "Farm location")
  
 
  
