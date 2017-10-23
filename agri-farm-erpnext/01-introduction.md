@@ -24,4 +24,4 @@
  * Record sale of the harvest or transfer to warehouse for further processing
  * View reports
  
- Back to [Agri Farm ERPNext Documentation - (proposed)](Agri-Farm-ERPNext-Proposed-Doc)
+Back to [Agri Farm ERPNext Documentation - (proposed)](Agri-Farm-ERPNext-Proposed-Doc) - [Next Page](02-land-unit) 
