@@ -25,8 +25,9 @@
  Let us consider an example of a farm that plants only carrots.
  Our farm is located beside a road, and its physical and legal boundaries are shown in magenta.
  
- ![Farm satellite image with magenta border](assets/img/00-farm.png "Farm location")
- 
-
+ | Farm location              |
+ | :------------------------: |
+ | [[assets/img/00-farm.png]] |
+ [comment]: <> (Farm satellite image with magenta border)
  
 Back to [Agri Farm ERPNext Documentation - (proposed)](Agri-Farm-ERPNext-Proposed-Doc) - [Previous Page](01-introduction) - [Next Page](02-land-unit)
