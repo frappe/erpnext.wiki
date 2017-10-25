@@ -28,6 +28,7 @@
  | Farm location              |
  | :------------------------: |
  | [[assets/img/00-farm.png]] |
+
  [comment]: <> (Farm satellite image with magenta border)
  
 Back to [Agri Farm ERPNext Documentation - (proposed)](Agri-Farm-ERPNext-Proposed-Doc) - [Previous Page](01-introduction) - [Next Page](02-land-unit)
