@@ -27,6 +27,9 @@ As a community volunteer, you can help in various roles, starting from identifyi
 | Buying and Selling | Harsha Mehta | |
 | HR| Ahmed Taher | |
 | Stock | Jose Figueroa ||
+| CRM | Olamide ||
+| Manufacturing | Faris Ansari ||
+| Marketing | Sami Tayara ||
 | PoS | BK Miles ||
 | Projects | Charles-Henri Decultot ||
 | Foundation Website | Sambhaji Kolate ||
