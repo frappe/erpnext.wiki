@@ -36,6 +36,6 @@ As a community volunteer, you can help in various roles, starting from identifyi
 | Construction | Paulo Almeida ||
 | Agriculture | Tyler Matteson ||
 | Healthcare | Anoop ||
-| School | Shrikant Mulik ||
+| School | Shrikant Mulik |[school](https://github.com/frappe/erpnext/wiki/school)|
 | Support |  ||
 | Website |  ||
