@@ -1,4 +1,4 @@
-Welcome to page of ERPNext school module.
+Welcome to wiki page of ERPNext school module.
 
 The volunteer team working on ERPNext school module includes the following members:
 
@@ -7,4 +7,4 @@ The volunteer team working on ERPNext school module includes the following membe
 3. Ankit - Developer
 4. Ruben Guzman	(codigo-binario.com) - Design/Requirements
 
-Please feel free to add your name if you wish to volunteer for the school module. Please refer to [Community Contributions](https://github.com/frappe/erpnext/wiki/Community-Contributions) page for knowing the roles and responsibilities.
+Please feel free to add your name if you wish to volunteer for the school module. Please refer to [Community Contributions](https://github.com/frappe/erpnext/wiki/Community-Contributions) page to know roles and responsibilities.
