@@ -31,7 +31,7 @@ As a community volunteer, you can help in various roles, starting from identifyi
 | Manufacturing | Faris Ansari ||
 | Marketing | Sami Tayara ||
 | PoS | BK Miles ||
-| Projects | Charles-Henri Decultot |[Project](https://github.com/frappe/erpnext/wiki/ERPNext-Projects-Module-Community-Contributions)|
+| Projects | Charles-Henri Decultot |[Project](https://github.com/frappe/erpnext/wiki/Project-Module-Community)|
 | Foundation Website | Sambhaji Kolate ||
 | Construction | Paulo Almeida ||
 | Agriculture | Tyler Matteson ||
