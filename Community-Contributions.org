@@ -8,15 +8,15 @@ As a community volunteer, you can help in various roles, starting from identifyi
 | --- | --- |
 |Module Lead/Owner| Manage a group of volunteers for specified module|
 ||Make sure all the issues related to the module are tagged in GitHub|
-||Make sure all the questions related to the module are answered in discuss|
+||Make sure all the questions related to the module are answered in discuss till it's solved|
 ||Organize calls for module and document the meeting minutes|
 ||Organize sprints for module development|
 |Developer| Understand the module code, fix the issues and develop features|
 ||Review contributions from other developers and help in merging|
-|| Answer discuss questions related to the module development|
+|| Answer discuss questions related to the module development till it's solved|
 |Designer/Analyst| Create functional/requirements specification in the wiki for the module features|
-||Answer module related questions in discuss|
-|QA|Answer module related questions in discuss|
+||Answer module related questions in discuss till it's solved|
+|QA|Answer module related questions in discuss till it's solved|
 ||Test developed features/fixes|
 ||Review functional specification| 
 
