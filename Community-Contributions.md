@@ -28,7 +28,7 @@ As a community volunteer, you can help in various roles, starting from identifyi
 | HR| Ahmed Taher | |
 | Stock | Jose Figueroa ||
 | CRM | Olamide ||
-| Manufacturing | Doridel Cahanap ||
+| Manufacturing | Doridel Cahanap |[Manufacturing](https://github.com/frappe/erpnext/wiki/Manufacturing-Module-Community)|
 | Marketing | Sami Tayara ||
 | PoS | BK Miles ||
 | Projects | Charles-Henri Decultot |[Project](https://github.com/frappe/erpnext/wiki/Project-Module-Community)|
