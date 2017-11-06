@@ -63,7 +63,7 @@ It should comply with the following rules:
 
 When submitted, all sales and payment transactions should be logged in the transaction log.
 
-## Technical Details
+### Technical Details
 
 Calling the below create_transaction_log function in on_submit method of sales_invoice.py and payment_entry.py, so whenever a sales invoice and payment entry is submitted a transaction log should be created for it with the following data.
 
@@ -72,7 +72,7 @@ Calling the below create_transaction_log function in on_submit method of sales_i
 
 A report should be created to test the integrity of the chain and of the transactions.
 
-## Technical Details
+### Technical Details for Report
 
 
 
