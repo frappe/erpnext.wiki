@@ -13,7 +13,6 @@ Here are the list of the dedicated volunteers for this module. Should you wish t
 ||Abderrahim|
 ||Hector Trejo|
 ||Suhendri Wijaya|
-
 |Developer|Faris Ansari|
 
 Please keep posted for any schedule of meetings.
