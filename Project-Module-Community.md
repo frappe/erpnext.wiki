@@ -21,3 +21,9 @@ You are welcome to join us and participate to the above activities.
 
 Don't hesitate to contact one of us if you want to volunteer.
 
+### Roadmap
+
+|**Expected Delivery Date**|**Functionality**|**Github Issue(s)**|**Status**|
+|--|--|--|--|
+|12/2017|Project Gross Margin Improvement|[Project Gross Margin #9990](https://github.com/frappe/erpnext/issues/9990)|Functional Spec. Redaction|
+|12/2017|Project Margin Calculation|[Gross margin for projects #5393](https://github.com/frappe/erpnext/issues/5393)|Functional Spec. Redaction|
