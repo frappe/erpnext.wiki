@@ -24,3 +24,14 @@ It is unlikely that all the banks would generate the statements in the same form
 2. Transaction Description
 3. Debit/Credit amount
 So the implementation provides a mapping doctype from standard expected format to actual format. This should be created for each bank where transaction header doesn't match the default description used by ERPNext
+
+### Identify transactions automatically
+Majority of the bank transactions will have customer/supplier details in the transaction description, so it isn't very difficult to map the transaction to supplier/customer automatically. However it very likely to fail in certain cases. The system should self-learn those mappings by creating a doctype for mapping transaction to supplier/customer/expense account.
+
+### Statement management process
+1. On uploading the bank statement, retrieve all the transactions and automatically map the transaction to a particular supplier/customer/expense account
+2. Manually fix any entries that has the wrong mapping and save the mappings for future management
+3. Match the transactions to existing payment/journal entries and display the invoices for reconciliation
+4. Update invoices that are not mapped properly
+5. Create new payment/journal entries for new transaction
+6. Reconcile/submit payment/journal entries
