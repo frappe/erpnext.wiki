@@ -21,7 +21,7 @@ We will first create our farm as a parent land unit, and then we will add one or
  
  A list will show any existing Land Units.
 
-2. On the top right, click on **New** ![New Button](assets/img/new-button.png "New") to create the first Land Unit.
+2. On the top right, click on **New** [[assets/img/new-button.png]] to create the first Land Unit.
 
 A dialog will open
 
