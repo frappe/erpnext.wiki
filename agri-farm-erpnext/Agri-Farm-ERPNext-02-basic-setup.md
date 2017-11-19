@@ -1,7 +1,7 @@
 # Basic Setup
 Documentation in progress, expected completion: Sunday, November 19, 2017)
 
-Agri farm's cor and most important elements are:
+Agri farm's core and most important elements are:
 1. **Land Unit:** Representing the physical space where the crops are planted
 2. **Crop:** Characteristics of the crop, inputs and expected outputs, expected calendar of activities and harvest, etc.
 3. **Crop Cycle:** Individual representation of a single planting in a specific area. (Links a crop to a Land Unit for a specified period)
@@ -60,16 +60,16 @@ A new crop document will open, and we will enter basic information
 ![New Crop Document](assets/img/new-crop-document.png "New Crop Document")
 
 ⋅⋅1.The basic information should be entered as such:
-⋅⋅⋅⋅* Common name for the crop: **Carrot**
-⋅⋅⋅⋅* Scientific name: **Daucus carota**
-⋅⋅⋅⋅* Type: **Biennial**
-⋅⋅⋅⋅* Category: Leave empty
-⋅⋅⋅⋅* Warehouse: Leave empty
-⋅⋅⋅⋅* Planting UOM: **Unit**
-⋅⋅⋅⋅* Yield UOM: **Grams**
-⋅⋅⋅⋅* Click **Save** ![Save Button](assets/img/save-button.png "Save")
+⋅⋅* Common name for the crop: **Carrot**
+⋅⋅* Scientific name: **Daucus carota**
+⋅⋅* Type: **Biennial**
+⋅⋅* Category: Leave empty
+⋅⋅* Warehouse: Leave empty
+⋅⋅* Planting UOM: **Unit**
+⋅⋅* Yield UOM: **Grams**
+⋅⋅* Click **Save** ![Save Button](assets/img/save-button.png "Save")
 
-⋅⋅1. The basic information should be entered as such:We will skip the **Materials Required**, **Byproducts** and **Produce sections**.
+⋅⋅1. The basic information should be entered as such: We will skip the **Materials Required**, **Byproducts** and **Produce sections**.
 ⋅⋅1. In the **Ideal Agriculture Task List** we enter some planned tasks such as planting, watering, and harvesting.
 (Please note, our activity list will be intentionally abbreviated for illustraion purposes: For this example we will prepare our field, plant the next day, water only once, add a cover after germination on day 12, remove weeds at day 19, and harvest at day 90
 
@@ -117,4 +117,4 @@ We shall give it a descriptive name, to differentiate it from Crop Cycles we mig
 
 4. Repeat step 2 for every Crop Cycle you need.
 
-Back to [Agri Farm ERPNext Documentation - (proposed)](Agri-Farm-ERPNext-Documentation) - [Previous Page](Agri-Farm-ERPNext-01-introduction) - [Next Page](Agri-Farm-ERPNext-03-land-unit)
+Back to [Agri Farm ERPNext Documentation](Agri-Farm-ERPNext-Documentation) - [Previous Page](Agri-Farm-ERPNext-01-introduction) - [Next Page](Agri-Farm-ERPNext-03-land-unit)
