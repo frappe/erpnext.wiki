@@ -1,6 +1,6 @@
 #### Steps to setup development environment and contributing changes to the agri-farm-erpnext branch.
 
-## Fork erpnext to your user or organziation repository
+## Fork erpnext to your user or organization repository
 
 1.	fork erpnext 
 
@@ -35,4 +35,4 @@ git checkout -b origin_agri --track origin/agri-farm-erpnext
 11.	You'll have pushed your changes to ```agri-farm-erpnext``` branch on your forked repository.
 12.	Now visit ```https://github.com/<your github username>/erpnext/tree/agri-farm-erpnext```
 13. Click on **New Pull Request**
-14. Now clcik on **Create Pull Request**!
+14. Now click on **Create Pull Request**!
