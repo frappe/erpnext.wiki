@@ -35,3 +35,6 @@ Majority of the bank transactions will have customer/supplier details in the tra
 4. Update invoices that are not mapped properly
 5. Create new payment/journal entries for new transaction
 6. Reconcile/submit payment/journal entries
+
+### Draft Statement Management Process
+1. 
