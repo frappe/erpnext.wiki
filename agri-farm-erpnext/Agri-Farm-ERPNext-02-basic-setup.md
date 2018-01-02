@@ -42,9 +42,9 @@ We will first create our farm as a parent land unit, and then we will add one or
 4. Repeat step 3 for as many fields as you need.
  
 ## Crop
-Now we need to specify what our crop will be. A crop summarizes all that is necessary before creatng our first crop cycle or planting.
+Now we need to specify what our crop will be. A crop summarizes all that is necessary before creating our first crop cycle or planting.
 
-1. On the desk, clik on the **Crop** icon.
+1. On the desk, click on the **Crop** icon.
 	[[assets/img/crop-icon.png]]
 	
 	A list will show any existing Crops.
@@ -66,7 +66,7 @@ Now we need to specify what our crop will be. A crop summarizes all that is nece
 
 	1. The basic information should be entered as such: We will skip the **Materials Required**, **Byproducts** and **Produce sections**.
 	In the **Ideal Agriculture Task List** we enter some planned tasks such as planting, watering, and harvesting.
-	(Please note, our activity list will be intentionally abbreviated for illustraion purposes: For this example we will prepare our field, plant the next day, water only once, add a cover after germination on day 12, remove weeds at day 19, and harvest at day 90
+	(Please note, our activity list will be intentionally abbreviated for illustration purposes: For this example, we will prepare our field, plant the next day, water only once, add a cover after germination on day 12, remove weeds at day 19, and harvest at day 90
 	
 	In the first row, type the following:
 - Subject: **Preparation - Make rows**
@@ -74,8 +74,7 @@ Now we need to specify what our crop will be. A crop summarizes all that is nece
 - End Day: **1**
 - Holiday Management: Previous Business Day
 
-	1. When done, you can click **Save** [[assets/img/save-button.png]] to prevent
-	any work from being lost. We are not done yet, we simply have saved the minimum required information!
+	1. When done, you can click **Save** [[assets/img/save-button.png]] to prevent any work from being lost. We are not done yet, we simply have saved the minimum required information!
 
 1. Continue filling the next rows with Task, Start Day, End Day and Holiday Management. 
 - Row 2: Preparation - Add mulch cover, 1, 1, **Previous Business Day**
