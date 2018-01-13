@@ -4,7 +4,7 @@
 ```
 cd /tmp
 wget [DATABASE BACKUP FILE URL]
-wget [FILES BACKUP FILE URL]
+wget [FILES BACKUP FILE URL] (this URL is to be made based on what is shown on the DATABASE BACKUP FILE URL)
 ```
 
 * Unzip files
