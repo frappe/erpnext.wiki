@@ -2,7 +2,7 @@
 
 ##Prequisites
 
-1. You need to have a DNS Multitenant Setup
+1. You need to have a DNS [Mulitenant Setup](https://github.com/frappe/bench/wiki/Multitenant-Setup)
 2. Your site should be accessible via a valid domain
 3. You need root permissions on your server
 
