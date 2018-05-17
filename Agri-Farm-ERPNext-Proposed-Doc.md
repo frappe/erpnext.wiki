@@ -14,3 +14,8 @@
 10. [Tools](agri-farm-erpnext/10-tools)
 11. [Reports](agri-farm-erpnext/11-reports)
 12. [Articles](agri-farm-erpnext/12-articles)
+13. Harvest ¿?
+14. Product Quality(Brix, defects, etc... ) ¿? 
+15. Fumigations(Recipes, applications, etc...) ¿?
+16. activities feedback(people, time, plants, percentage) ¿?
+17. workteams for activities ¿?
