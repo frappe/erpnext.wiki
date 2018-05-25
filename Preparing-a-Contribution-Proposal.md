@@ -38,3 +38,5 @@ _Example: [#6859 Show Unallocated amounts received/paid in Customer/Supplier](ht
 Make sure you get at least some feedback from the maintainers before you start building your feature, since this will help the maintainers when they have to merge the issue.
 
 If your contribution is very significant, don't hesitate to @-tag or ask a maintainer for a call. A good way to select who to call is based on who has worked on similar or adjacent features to the one you are proposing.
+
+_Example: [[Enhancement] Work Order Material Consumption](https://github.com/frappe/erpnext/pull/13384)_
