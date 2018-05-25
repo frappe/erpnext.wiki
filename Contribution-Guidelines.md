@@ -10,7 +10,7 @@ Developers who maintain open source also expect that you follow certain guidelin
 
 Please read the following guidelines carefully when contributing:
 
-1. [Preparing a Contribution Proposal](https://github.com/frappe/erpnext/wiki/Preparing-a-Contribution-Proposal_
+1. [Preparing a Contribution Proposal](https://github.com/frappe/erpnext/wiki/Preparing-a-Contribution-Proposal)
 1. [Naming Guidelines](https://github.com/frappe/erpnext/wiki/Naming-Guidelines)
 1. [Form Design Guidelines](https://github.com/frappe/erpnext/wiki/Form-Design-Guidelines)
 1. [Coding Standards](https://github.com/frappe/erpnext/wiki/Coding-Standards)
