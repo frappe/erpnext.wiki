@@ -1,5 +1,12 @@
 ## ERPNext
 
+#### Wiki Links
+
+- [Contribution Guidelines](https://github.com/frappe/erpnext/wiki/Contribution-Guidelines)
+- [Issue Guidelines](https://github.com/frappe/erpnext/wiki/Issue-Guidelines)
+- [Home](Home)
+- [Pages](https://github.com/frappe/erpnext/wiki/_pages)
+
 #### External Links
 
 * [ERPNext Homepage](https://erpnext.com/)
@@ -7,15 +14,6 @@
 * [Bench Wiki](https://github.com/frappe/bench/wiki)
 * [ERPNext Forums](https://discuss.erpnext.com/)
 * [ERPNext Documentation](http://frappe.github.io/erpnext/)
-
-#### Wiki Navigation
-
-- [Home](Home)
-- [Pages](https://github.com/frappe/erpnext/wiki/_pages)
-- [Roadmap](https://github.com/frappe/erpnext/wiki/Roadmap)
-- [Contribution Guidelines](https://github.com/frappe/erpnext/wiki/Contribution-Guidelines)
-- [Issue Guidelines](https://github.com/frappe/erpnext/wiki/Issue-Guidelines)
-
 
 
 
