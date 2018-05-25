@@ -12,45 +12,15 @@ Happy contributing!
 
 We will strive for a "Zero Pull Request Pending" policy, inspired by "Zero Inbox". This means, that if the pull request is good, it will be merged within a day and if it does not meet the requirements, it will be closed.
 
-### Design Guides
+### Contribution Guides
 
-Please read the following design guidelines carefully when contributing:
+Please read the following guidelines carefully when contributing:
 
 1. [Naming Guidelines](https://github.com/frappe/erpnext/wiki/Naming-Guidelines)
 1. [Form Design Guidelines](https://github.com/frappe/erpnext/wiki/Form-Design-Guidelines)
 1. [How to break large contributions into smaller ones](https://github.com/frappe/erpnext/wiki/Cascading-Pull-Requests)
-
-### Pull Request Requirements
-
-1. **Test Cases:** Important to add test cases, even if its a very simple one that just calls the function. For UI, till we don't have Selenium testing setup, we need to see a screenshot / animated GIF.
-1. **UX:** If your change involves user experience, add a screenshot / narration / animated GIF.
-1. **Documentation:** Test Case must involve updating necessary documentation
-1. **Explanation:** Include explanation if there is a design change, explain the use case and why this suggested change is better. If you are including a new library or replacing one, please give sufficient reference of why the suggested library is better.
-1. **Demo:** Remember to update the demo script so that data related your feature is included in the demo.
-1. **Failing Tests:** This is simple, you must make sure all automated tests are passing.
-1. **Very Large Contribution:** It is very hard to accept and merge very large contributions, because there are too many lines of code to check and its implications can be large and unexpected. They way to contribute big features is to build them part by part. We can understand there are exceptions, but in most cases try and keep your pull-request to **30 lines of code** excluding tests and config files. **Use [Cascading Pull Requests](https://github.com/frappe/erpnext/wiki/Cascading-Pull-Requests)** for large features.
-1. **Incomplete Contributions must be hidden:** If the contribution is WIP or incomplete - which will most likely be the case, you can send small PRs as long as the user is not exposed to unfinished functionality. This will ensure that your code does not have build or other collateral issues. But these features must remain completely hidden to the user.
-1. **Incorrect Patches:** If your design involves schema change and you must include patches that update the data as per your new schema.
-
-### Coding Standards
-
-1. **Translated Strings:** All user facing strings / text must be wrapped in the `__("")` function in javascript and `_("")` function in Python, so that it is shown as translated to the user.
-1. **Deprecated API:** The API used in the pull request must be the latest recommended methods and usage of globals like `cur_frm` must be avoided.
-1. **Whitespace and indentation:** The ERPNext and Frappe Project uses tabs (I know and we are sorry, but its too much effort to change it now and we don't want to lose the history). The indentation must be consistent whether you are writing Javascript or Python. Multi-line strings or expressions must also be consistently indented, not hanging like a bee hive at the end of the line. We just think the code looks a lot more stable that way.
-1. **SQL Injections:** If you are writing direct SQL query, don't use `.format` to replace strings. Example `frappe.db.sql('select age from tabUser where name='{}'.format(user))` is wrong. It should be `frappe.db.sql('select age from tabUser where name=%s', user)`
-1. **Complex Conditions:** Code must be easy to read, so don't try clubbing multiple conditions in one line and make it complex. If you have a line that has multiple AND or OR, break it up into multiple conditions.
-1. **Function Sequence:** If you have multiple functions in a file, the most significant function should be on the top and the inner functions should be below. Check the example below:
-  ```
-  def fa():
-    fb()
-    fc()
-
-  def fb():
-    pass
-
-  def fc():
-    pass
-  ```
+1. [Coding Standards](https://github.com/frappe/erpnext/wiki/Coding-Standards)
+1. [Pull Request Checklist](https://github.com/frappe/erpnext/wiki/Pull-Request-Checklist)
 
 #### What if my Pull Request is closed?
 
