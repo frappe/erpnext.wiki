@@ -12,6 +12,8 @@ ERPNext has a lot of workflow tools on top of the models that may be used to fit
 
 For example if you are planning to start a new model to track students, you could decide to use the Customer model and add a few fields. But, a Student is not synonymous to Customer, so its best to make a separate model for this. See naming guidelines for more details, but always remember that *words* are the most important way of communicating with users and the biggest contributor to a good user experience.
 
+Example: [#9949 Product Life Management PLM](https://github.com/frappe/erpnext/issues/9949)
+
 ### 3. User Experience Consistency
 
 ERPNext also has thousands of users, and all these users are going to discover and use the feature you are going to build. The most important thing for these users is that your new feature must *look and behave* in a consistent manner to the existing features, so that the user does not have to learn a new *way* of doing things. This means how things are named, how objects are laid out on the screen etc.
