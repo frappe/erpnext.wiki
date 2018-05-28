@@ -9,6 +9,8 @@ In “Introduction” page you will see a list of things which ERPNext helps you
 
 ERPNext helps you prepare your Balance Sheet and Profit and Loss Statement, lets add this to the list.
 
+![](http://www.giphy.com/gifs/1TC4N6BuSNkCZ5h3g0)
+
 ## 2. Any Pre-requisites?
 
 Frappe development environment in your local machine.
