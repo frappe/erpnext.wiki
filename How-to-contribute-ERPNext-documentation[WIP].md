@@ -1,15 +1,15 @@
 ## 1. What is the goal of this tutorial? 
-Add the sentence “Prepare your Balance Sheet and Profit and Loss Statement” to official ERPNext documentation.
+Add the sentence “Prepare your Balance Sheet and Profit and Loss Statement” to ERPNext documentation.
 
-Login to your ERPNext account and open the Documentation.
+Login to your ERPNext account, click on "Help" on top bar and click on "Documentation" under "Help".
 
-<GIF>
+Navigate to "Introduction" page.
 
 In “Introduction” page you will see a list of things which ERPNext helps you do.
 
 ERPNext helps you prepare your Balance Sheet and Profit and Loss Statement, lets add this to the list.
 
-![](http://www.giphy.com/gifs/1TC4N6BuSNkCZ5h3g0)
+![](https://media.giphy.com/media/1TC4N6BuSNkCZ5h3g0/giphy.gif)
 
 ## 2. Any Pre-requisites?
 
