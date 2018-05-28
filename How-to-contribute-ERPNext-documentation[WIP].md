@@ -18,7 +18,7 @@ Please find below the links to guides on how to setup Frappe development environ
 * [The Hitchhiker's Guide to Installing Frappé on Mac OS X](https://github.com/frappe/frappe/wiki/The-Hitchhiker%27s-Guide-to-Installing-Frapp%C3%A9-on-Mac-OS-X)
 * [The Hitchhiker's Guide to Installing Frappé on Linux OS](https://github.com/frappe/frappe/wiki/The-Hitchhiker%27s-Guide-to-Installing-Frapp%C3%A9-on-Linux-OS)
 
-## 3. documentation is written in plain text, right?
+## 3. Documentation is written in plain text, right?
 
 Its not plain text, its not code, its text written in a particular style called [Markdown](https://www.markdownguide.org/).
 
