@@ -9,7 +9,7 @@ In “Introduction” page you will see a list of things which ERPNext helps you
 
 ERPNext helps you prepare your Balance Sheet and Profit and Loss Statement, lets add this to the list.
 
-![](https://media.giphy.com/media/1TC4N6BuSNkCZ5h3g0/giphy.gif)
+![](https://media.giphy.com/media/1TC4N6BuSNkCZ5h3g0/giphy.gif=250x250)
 
 ## 2. Any Pre-requisites?
 
@@ -48,11 +48,6 @@ Open the index.md file under introduction folder with your favourite editor.
 
 Insert “* Prepare your Balance Sheet and Profit and Loss Statement” after “ * Publish your website.” line.
 
-If needed, change/add/remove further.
-
-Before pushing your changes to GitHub, check your updates locally. 
-<Add GIF here>
-
 Run below command to build the docs.
 
 ```bench --site [Your site name] build-docs erpnext --target erpnext```
@@ -70,13 +65,22 @@ Finally commit your changes.
 ```git commit -a -m "[Documentation only] Updated introduction"```
 
 ## 6. How to push changes to GitHub?
-Fork ERPNext repo and push your local changes to your repo.
+
+Fork ERPNext repo, add it as a remote and push your local changes by running below command...
+
+Git Push --set-upstream [Remote Name] [Branch Name]
+
+Ex:
+
+```git push --set-upstream origin documentation_introduction```
+
 
 ## 7. How to update official ERPNext documentation?
-Open your repo and you will see an option to create the pull request
+
+Once you have pushed changes to your repo, open your GitHub repo in your browser and you will see an option to create a "Pull Request" to develop branch.
 
 ## 8. That is it?
-Now your pull request will either be merged or you will get feedback on what needs to be changed.
+Now your pull request will either be merged or you will get feedback on what needs to be changed.Your PR will be merged into develop branch first and then into master branch. Update your bench once your changes are merged into master and check documentation to see your contribution.
 
 ## 9. Am I a contributor now?
 Yes you are! Celebrate!!
