@@ -1,5 +1,5 @@
 1. **Test Cases:** Important to add test cases, even if its a very simple one that just calls the function. For UI, till we don't have Selenium testing setup, we need to see a screenshot / animated GIF.
-1. **UX:** If your change involves user experience, add a screenshot / narration / animated GIF.
+1. **UX:** If your change involves user experience, add a screenshot / narration / animated GIF. An animated GIF guarantees that you have tested your change and there are no unintended errors.
 1. **Documentation:** Test Case must involve updating necessary documentation
 1. **Explanation:** Include explanation if there is a design change, explain the use case and why this suggested change is better. If you are including a new library or replacing one, please give sufficient reference of why the suggested library is better.
 1. **Demo:** Remember to update the demo script so that data related your feature is included in the demo.
