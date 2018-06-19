@@ -17,7 +17,13 @@ These are strategies to help you plan how to implement a feature
 1. Build the smallest possible feature that can be merged and is working
 1. Keep the feature hidden from the user until it is complete
 1. Create a new branch as soon as a phase is completed, so you can continue working even when your earlier phases are not merged.
-1. As soon as your phases get merged, rebase with develop.
+1. As soon as your phases get merged, rebase with `develop`.
+
+#### Caveats
+
+1. Of course, a gotcha to this approach is that almost always, the PRs are not mutually exclusive. This means that the contributor has to take care to keep rebasing his development branch to reflect the changes of his previously merged PR (and any other changes in the meantime).
+1. As a result, this approach works better if the individual PRs are merged at a reasonable pace. 
+1. It also helps if the individual steps are defined beforehand, for the maintainers to understand the effects that may not clear in the early stages.
 
 #### Example
 
