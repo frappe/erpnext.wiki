@@ -21,9 +21,10 @@ These are strategies to help you plan how to implement a feature
 
 #### Caveats
 
-1. Of course, a gotcha to this approach is that almost always, the PRs are not mutually exclusive. This means that the contributor has to take care to keep rebasing his development branch to reflect the changes of his previously merged PR (and any other changes in the meantime).
+1. Of course, a gotcha is that almost always, the PRs are not mutually exclusive. This means that the contributor has to take care to keep rebasing his development branch to reflect the changes of his previously merged PR (and any other changes in the meantime).
 1. As a result, this approach works better if the individual PRs are merged at a reasonable pace. 
 1. It also helps if the individual steps are defined beforehand, for the maintainers to understand the effects that may not clear in the early stages.
+1. It should be noted that **this does not imply that you'd have to create a new branch for every PR**. Cascading suggests separation of PRs, not necessarily branches. You can continue developing and push all your commits to the same feature branch and create PRs along the way. Simply rebase the branch as your previous PRs get merged.
 
 #### Example
 
