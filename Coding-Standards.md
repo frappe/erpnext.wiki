@@ -50,7 +50,7 @@ Code must be easy to read, so don't try clubbing multiple conditions in one line
 
 ### Function sequence
 
-If you have multiple functions in a file, the most significant function should be on the top and the inner functions should be below. Check the example below:
+If you have multiple functions in a file, the **calling** function should be on the top and the **called** functions should be below. Check the example below:
   ```
   def fa():
     fb()
