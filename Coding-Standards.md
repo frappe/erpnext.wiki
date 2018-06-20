@@ -6,6 +6,7 @@ All user facing strings / text must be wrapped in the `__("")` function in javas
 ### Avoid using Deprecated API
 
 The API used in the pull request must be the latest recommended methods and usage of globals like `cur_frm` must be avoided.
+
 Examples:
 - `$c_obj()`
 - `cur_frm`
