@@ -1,4 +1,4 @@
-This document lays down guidelines and best practices to debug performance issues in ERPNext
+This document lays down guidelines and best practices to debug performance issues in ERPNext. This is document is a wiki, so please keep adding as you discover more interesting approaches :)
 
 ## Memory and CPU utilization
 
