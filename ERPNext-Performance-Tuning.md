@@ -11,6 +11,10 @@ First place to check is Memory and CPU. `htop` is a great utility for that
 
 If memory is full or CPU load factor is more than the number of cores, then we can assume bottlenecks are in the database. If these are okay and even then the system seems sweating, then the bottleneck may be elsewhere
 
+Here is what a good htop should look like:
+
+![](https://user-images.githubusercontent.com/140076/41772062-d17db7f0-7634-11e8-9b0f-aa6b05f1ee14.png)
+
 ### ngxtop
 
 An easy way to monitor the Nginx access log is the python lib ngxtop. You can install ngxtop with pip
