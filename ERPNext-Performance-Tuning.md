@@ -112,7 +112,7 @@ When a process feels "stuck", to understand what goes on in the database, enter 
 
 > Tip: Keep your python and mysql consoles on separate terminal tabs
 
-```
+```sql
 $ bench --site xxxxxx mariadb
 > show processlist;
 ***************************[ 1. row ]***************************
@@ -136,7 +136,7 @@ Then you can go to the mariadb console and run `EXPLAIN` command to see what is 
 
 Example:
 
-```
+```sql
 erp.wallbox.com> EXPLAIN select batch_id, sum(actual_qty) as qty from `tabBatch` join `tabStock Ledger Entry`
               -> on `tabBatch`.batch_id = `tabStock Ledger Entry`.batch_no where `tabStock Ledger Entry`.item_
               -> code = "YYYY" and  `tabStock Ledger Entry`.warehouse = "XXXXX" and (`tabBatch`.expiry_d
