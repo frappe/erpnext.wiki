@@ -137,7 +137,7 @@ Then you can go to the mariadb console and run `EXPLAIN` command to see what is 
 Example:
 
 ```sql
-erp.wallbox.com> EXPLAIN select batch_id, sum(actual_qty) as qty from `tabBatch` join `tabStock Ledger Entry`
+xxxxxx> EXPLAIN select batch_id, sum(actual_qty) as qty from `tabBatch` join `tabStock Ledger Entry`
               -> on `tabBatch`.batch_id = `tabStock Ledger Entry`.batch_no where `tabStock Ledger Entry`.item_
               -> code = "YYYY" and  `tabStock Ledger Entry`.warehouse = "XXXXX" and (`tabBatch`.expiry_d
               -> ate >= CURDATE() or `tabBatch`.expiry_date IS NULL) group by batch_id order by `tabBatch`.exp
