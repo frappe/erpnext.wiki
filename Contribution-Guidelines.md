@@ -13,6 +13,7 @@ Please read the following guidelines carefully when contributing:
 1. [Preparing a Contribution Proposal](https://github.com/frappe/erpnext/wiki/Preparing-a-Contribution-Proposal)
 1. [Naming Guidelines](https://github.com/frappe/erpnext/wiki/Naming-Guidelines)
 1. [Form Design Guidelines](https://github.com/frappe/erpnext/wiki/Form-Design-Guidelines)
+1. [Integration Design Guidelines](https://github.com/frappe/erpnext/wiki/Designing-Integrations)
 1. [Coding Standards](https://github.com/frappe/erpnext/wiki/Coding-Standards)
 1. [Pull Request Checklist](https://github.com/frappe/erpnext/wiki/Pull-Request-Checklist)
 
