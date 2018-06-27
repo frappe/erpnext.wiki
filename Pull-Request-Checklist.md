@@ -4,9 +4,21 @@ Before you send a pull request, make sure to read the [Contribution Guide](https
 
 Important to add test cases, even if its a very simple one that just calls the function. For UI, till we don't have Selenium testing setup, we need to see a screenshot / animated GIF.
 
+##### Tests must pass
+
+This is simple, you must make sure all automated tests are passing. If tests are failing due to your fixes, please fix your fixes. If tests are failing due to some other's changes, you must ping the project owner to make sure tests are passing.
+
+##### Test Case Help
+
+- [Unit testing documentation](https://frappe.io/docs/user/en/guides/automated-testing/unit-testing)
+- [Wiki on how to write Tests](https://github.com/frappe/frappe/wiki/Building-Test-Cases)
+
+
 ### User Experience  (animated GIF)
 
 If your change involves user experience, add a screenshot / narration / animated GIF. An animated GIF guarantees that you have tested your change and there are no unintended errors.
+
+- [LiceCAP is a great tool to record short GIFs](https://www.cockos.com/licecap/)
 
 ### Documentation
 
@@ -21,13 +33,6 @@ Include explanation if there is a design change, explain the use case and why th
 ### Demo Script 
 
 Remember to update the demo script so that data related your feature is included in the demo.
-
-### Tests must pass
-
-This is simple, you must make sure all automated tests are passing. If tests are failing due to your fixes, please fix your fixes. If tests are failing due to some other's changes, you must ping the project owner to make sure tests are passing.
-
-- [Unit testing documentation](https://frappe.io/docs/user/en/guides/automated-testing/unit-testing)
-- [Wiki on how to write Tests](https://github.com/frappe/frappe/wiki/Building-Test-Cases)
 
 ### Migration Patches
 
