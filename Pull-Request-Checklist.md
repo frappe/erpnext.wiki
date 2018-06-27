@@ -22,7 +22,7 @@ If your change involves user experience, add a screenshot / narration / animated
 
 ### Documentation
 
-Pull request must involve updating necessary documentation
+Pull request must involve updating necessary documentation. Please include the link to your documentation fix in the body of your pull request.
 
 - [Documentation Guidelines](https://github.com/frappe/erpnext/wiki/Updating-Documentation)
 
