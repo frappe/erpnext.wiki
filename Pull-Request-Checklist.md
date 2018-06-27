@@ -32,10 +32,10 @@ Include explanation if there is a design change, explain the use case and why th
 
 ### Demo Script 
 
-Remember to update the demo script so that data related your feature is included in the demo.
+Remember to update the demo script so that data related to your feature is included in the demo.
 
 ### Migration Patches
 
- If your design involves schema change and you must include patches that update the data as per your new schema.
+ If your design involves schema change then you must include patches that update the data as per your new schema.
 
 - [How to write migration patches](https://frappe.io/docs/user/en/guides/deployment/migrations)
