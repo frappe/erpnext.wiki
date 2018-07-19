@@ -20,6 +20,10 @@ If your change involves user experience, add a screenshot / narration / animated
 
 - [LiceCAP is a great tool to record short GIFs](https://www.cockos.com/licecap/)
 
+### All business logic and validations must be on server side
+
+If you are adding calculations or validations in your feature, they must also be on the server side due, for API users and for security.
+
 ### Documentation
 
 Pull request must involve updating necessary documentation. Please include the link to your documentation fix in the body of your pull request.
