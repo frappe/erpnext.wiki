@@ -120,6 +120,36 @@ Note:  If you wish to fetch data for a field within the parent doctype, then, ad
 ```frappe.ui.form.on("[PARENT_DOCTYPE_TARGET]", "refresh", function(frm) {	```
 
 ***
+### Fetch values from a child table to another child table
+
+The following code will help you set a Select field in a child table dynamically on the basis of values in another child table.
+
+* Basically, the use case could be: There's a DocType A, having a field Supplier. There's a child table C, in DocType A, which has a custom field `supplier_number` and a link field `item_code` which connects it with another DocType B which could be Item.
+
+* Now, DocType B has a child table D, with two fields - `supplier` and `supplier_number`, and there are multiple values for `supplier_number` having the same Supplier. Now, you want to fetch Supplier Numbers in DocType A's child table on the basis of the Supplier selected on the trigger of the link field.
+
+* First of all, create a Custom Field in DocType A's child table (C) with its fieldtype as Select. Then, add the following Custom Script for DocType A.
+```
+frappe.ui.form.on("[CHILD_TABLE_TARGET_DOCTYPE]", {
+	[CHILD_TABLE_LINK_FIELD]: function(frm, cdt, cdn) {
+		var row = locals[cdt][cdn];
+		if (row.[CHILD_TABLE_LINK_FIELD]) {
+			frappe.model.with_doc("[SOURCE_DOCTYPE]", row.[CHILD_TABLE_LINK_FIELD], function() {
+				var doc = frappe.model.get_doc("[SOURCE_DOCTYPE]", row.[CHILD_TABLE_LINK FIELD]);
+				$.each(doc.[SOURCE_DOCTYPE_CHILD_TABLE] || [], function(i, r) {
+					if(r.[SOURCE_CHILD_TABLE_FIELD] == frm.doc.[TARGET_PARENT_DOCTYPE_FIELD]) {
+						var df = frappe.meta.get_docfield("CHILD_TABLE_TARGET_DOCTYPE","[TARGET_CHILD_TABLE_CUSTOM_FIELD]", frm.doc.name);
+						df.options += ["\n" + r.[TARGET_CHILD_TABLE_CUSTOM_FIELD]];
+					}
+				})
+			});
+			frm.refresh_field("[TARGET_DOCTYPE_CHILD_TABLE]")
+		}
+	}
+});
+```
+
+***
 ### Push Changes to a document from another document.
 
 The following code will push changes to a document.
