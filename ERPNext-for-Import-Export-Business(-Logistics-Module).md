@@ -4,7 +4,7 @@ Logistics module in ERPNext
 2. We must know the incoterms he wants
 3. He wants CFR, cost and Freight only with insurance
 4. Now we need to contact two parties which are really 4 parties.
-4.1. Supplier of raw material or goods.
+   a. Supplier of raw material or goods.
    b. Forwarder.
        i. Forwarder contact
             1. Carrier
