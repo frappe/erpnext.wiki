@@ -300,13 +300,13 @@ Once the changes are made and you are satisfied with the same, you need to commi
 `git add .` Preparing modified file for commit<br>
 `git commit -m 'enter commit message here'` Commit the changes. Save in local repository<br>
 
-Once this changes are committed, you are near to making a pull request, the final step of making the contribution.
+Once these changes are committed, you are near to making a pull request, the final step of making the contribution.
 
 ### 5. Push to your remote
 
 Now that the changes have been saved, it is time to push it to your remote repository on GitHub. We will use a simple git push command for the same:
 
-'git push https://github.com/myaccount/foundation branch-name'
+`git push https://github.com/myaccount/foundation branch-name`
 
 <b>Note:</b> You can also create a new remote name instead of writing down the full address. Refer <a href="https://help.github.com/articles/adding-a-remote/">this</a> link for more information.
 
