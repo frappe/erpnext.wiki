@@ -50,18 +50,13 @@ After clicking the link, you will be taken to the specific page on GitHub which 
 
 <img src="https://i.imgur.com/G4L7me6.png" alt="ERPNext Documentation"/>
 
-
-
-     <img src="https://i.imgur.com/rxLn3cm.png" alt="ERPNext Documentation"/>
-
+<img src="https://i.imgur.com/rxLn3cm.png" alt="ERPNext Documentation"/>
 
 ### 3. Sending Pull Request
 
 Once the changes have been made, click on the green button at the very bottom saying <i>Propose File Change</i> and raise a pull request.
 
-
-    <img src="https://i.imgur.com/DgD095Y.png" alt="ERPNext Documentation"/>
-
+<img src="https://i.imgur.com/DgD095Y.png" alt="ERPNext Documentation"/>
 
 And there you go. You have raised a pull request to make changes to the documentation!
 
@@ -79,9 +74,7 @@ To check if the foundation app is present in your apps folder type `ls apps`
 
 The response should look like following (view will change depending on the OS):
 
-
 <img src="https://i.imgur.com/dogs6tu.png" alt="ERPNext Documentation"> 
-
 
 If you do not see _foundation_ anywhere, you can call it simply by the following command:
 
@@ -107,9 +100,7 @@ Go to your browser and visit the new site created by typing the site name in the
 
 Congratulations. You are now running the foundation website on your local bench!
 
-
-     <img src="https://i.imgur.com/xacuhqu.png" alt="ERPNext Foundation Website">
-
+<img src="https://i.imgur.com/xacuhqu.png" alt="ERPNext Foundation Website">
 
 ### 3. Edit the docs
 
@@ -123,9 +114,7 @@ To create new branch, follow the following steps:
 
 The next step is to edit the .md files. You can use any code editor available online such as VS Code, Atom, Sublime Text, or Vim. 
 
-
-     <img src="https://i.imgur.com/vkzJFKA.png" alt="Editing ERPNext Docs Locally">
-
+<img src="https://i.imgur.com/vkzJFKA.png" alt="Editing ERPNext Docs Locally">
 
 When adding a new page, make sure to add the title in the index.txt file. This will add the page in the index listing of the directory.
 
@@ -164,7 +153,6 @@ Now that the changes have been saved, it is time to push it to your remote repos
 <b>Note:</b> You can also create a new remote name instead of writing down the full address. Refer <a href="https://help.github.com/articles/adding-a-remote/">this</a> link for more information.
 
 ### 6. Making the Pull Request
-
 
 This is a short guide outlining the steps for contributing to the ERPNext documentation. The docs can be contributed by anyone, not just developers.
 
@@ -278,25 +266,21 @@ Go to your browser and visit the new site created by typing the site name in the
 
 Congratulations. You are now running the foundation website on your local bench!
 
-
-     <img src="https://i.imgur.com/xacuhqu.png" alt="ERPNext Foundation Website">
-
+<img src="https://i.imgur.com/xacuhqu.png" alt="ERPNext Foundation Website">
 
 ### 3. Edit the docs
 
 For beginning to edit the docs, it is best to create a separate branch where these changes are made. You can learn more about Git Branches <a href="https://git-scm.com/book/en/v1/Git-Branching-What-a-Branch-Is">here</a>. When you create a separate branch, any changes made here will not affect the master (or main) branch.
 
-To create new branch, follow the following steps:
+To create new branch, follow the following steps:<br>
 
-`cd apps/foundation` This will take you to the foundation directory from frappe-bench
-`git branch branch-name` Creating a new branch 
-`git checkout branch-name` Switch to new-branch from master branch
+`cd apps/foundation` This will take you to the foundation directory from frappe-bench <br>
+`git branch branch-name` Creating a new branch <br>
+`git checkout branch-name` Switch to new-branch from master branch <br>
 
 The next step is to edit the .md files. You can use any code editor available online such as VS Code, Atom, Sublime Text, or Vim. 
 
-
-     <img src="https://i.imgur.com/vkzJFKA.png" alt="Editing ERPNext Docs Locally">
-
+<img src="https://i.imgur.com/vkzJFKA.png" alt="Editing ERPNext Docs Locally">
 
 When adding a new page, make sure to add the title in the index.txt file. This will add the page in the index listing of the directory.
 
@@ -308,13 +292,9 @@ If you're adding any new images, you add them in the docs/assets directory which
 
 Once this is done, you can review your changes by refreshing the documentation page on your browser.
 
-<b>Note:</b>Be sure to add the following to your common_site_config.json/site_config.json file so the changes are loaded immediately and you do not have to restart bench for viewing the changes:
-<code>
-"disable_website_cache": 1,
-</code>
-<br>
-<code>"developer_mode": 1,
-</code></br>
+<b>Note:</b>Be sure to add the following to your common_site_config.json/site_config.json file so the changes are loaded immediately and you do not have to restart bench for viewing the changes:<br>
+`"disable_website_cache": 1,` <br>
+`"developer_mode": 1,` </br>
 
 ### 4. Commit Changes
 
@@ -337,9 +317,7 @@ Now that the changes have been saved, it is time to push it to your remote repos
 
 Once these changes have been pushed to the remote, you will see a green button (saying Compare & Pull Request) on your remote's page to make a pull request:
 
-
-     <img src="https://i.imgur.com/h7NUr4m.png" alt="Making pull request"/>
-
+<img src="https://i.imgur.com/h7NUr4m.png" alt="Making pull request"/>
 
 Clicking on the option will take you to the pull request screen where you can write the description for the same.
 
@@ -349,16 +327,11 @@ Here, do define in brief what changes you have made. Adding images (before and a
 
 And voila! You have made a contribution to ERPNext!
 
-
-     <img src="https://media1.tenor.com/images/91f093ad6b37a772095ed400a12bd946/tenor.gif" alt="Seinfeld Gif"/>
-
-
+<img src="https://media1.tenor.com/images/91f093ad6b37a772095ed400a12bd946/tenor.gif" alt="Seinfeld Gif"/>
 
 Once these changes have been pushed to the remote, you will see a green button (saying Compare & Pull Request) on your remote's page to make a pull request:
 
-
-     <img src="https://i.imgur.com/h7NUr4m.png" alt="Making pull request"/>
-
+<img src="https://i.imgur.com/h7NUr4m.png" alt="Making pull request"/>
 
 Clicking on the option will take you to the pull request screen where you can write the description for the same.
 
