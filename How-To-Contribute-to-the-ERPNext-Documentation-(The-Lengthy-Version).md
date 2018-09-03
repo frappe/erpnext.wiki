@@ -139,6 +139,8 @@ The response should look like following (may change depending on OS):
 
 <p align="justify">When adding a new page, make sure to add the title in the index.txt file. This will add the page in the index listing of the directory.</p>
 
+<p align="justify"><b>Golden Rule: Whenever in doubt, refer to the existing pages.</b></p>
+
 <p align="justify">In the same manner, when adding the documentation for a module (like how Accounting is), make sure to add the index.md page, which is the basic introduction of the module which will again the index.txt for the individual pages/topics under the same.</p>
 
 <p align="justify">If you're adding any new images, you add them in the docs/assets directory which has folder for each module.</p>
