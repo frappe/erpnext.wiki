@@ -106,11 +106,11 @@ Congratulations. You are now running the foundation website on your local bench!
 
 For beginning to edit the docs, it is best to create a separate branch where these changes are made. You can learn more about Git Branches <a href="https://git-scm.com/book/en/v1/Git-Branching-What-a-Branch-Is">here</a>. When you create a separate branch, any changes made here will not affect the master (or main) branch.
 
-To create new branch, follow the following steps:
+To create new branch, follow the following steps: <br>
 
-`cd apps/foundation` This will take you to the foundation directory from frappe-bench
-`git branch branch-name` Creating a new branch 
-`git checkout branch-name` Switch to new-branch from master branch
+`cd apps/foundation` This will take you to the foundation directory from frappe-bench <br>
+`git branch branch-name` Creating a new branch <br>
+`git checkout branch-name` Switch to new-branch from master branch <br>
 
 The next step is to edit the .md files. You can use any code editor available online such as VS Code, Atom, Sublime Text, or Vim. 
 
@@ -128,12 +128,9 @@ Once this is done, you can review your changes by refreshing the documentation p
 
 <b>Note:</b>Be sure to add the following to your common_site_config.json/site_config.json file so the changes are loaded immediately and you do not have to restart bench for viewing the changes:
 
-<code>
-"disable_website_cache": 1,
-</code>
-<br>
-<code>"developer_mode": 1,
-</code></br>
+`"disable_website_cache": 1,` <br>
+`"developer_mode": 1,` <br>
+</br>
 
 ### 4. Commit Changes
 
