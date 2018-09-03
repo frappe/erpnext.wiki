@@ -154,7 +154,7 @@ Once the changes are made and you are satisfied with the same, you need to commi
 `git add .` Preparing modified file for commit<br>
 `git commit -m 'enter commit message here'` Commit the changes. Save in local repository<br>
 
-Once this changes are committed, you are near to making a pull request, the final step of making the contribution.
+Once these changes are committed, you are near to making a pull request, the final step of making the contribution.
 
 ### 5. Push to your remote
 
