@@ -8,7 +8,7 @@ This is a short guide outlining the steps for contributing to the ERPNext docume
 
 Just like <a href="https://github.com/frappe/erpnext">ERPNext</a>, the <a href="https://erpnext.org" target="_blank">foundation website</a> is a <a href="https://github.com/frappe/frappe">Frappe</a> app. We will be installing the app just like ERPNext on a bench site. This will be used to visually review the changes made to the docs.
 
-In case of a Mac or Linux OS, you can setup Frappe on your laptop/PC by following  <a href="https://github.com/frappe/frappe/wiki#installation" target="_blank">these guides</a>. In case of a Windows machine, you can use a VM to install Frappe.
+In case of a Mac or Linux OS, you can setup Frappe on your laptop/PC by following  <a href="https://github.com/frappe/frappe/wiki#installation" target="_blank">these guides</a>. In the case of a Windows machine, you can use a VM to install Frappe.
 
 ### 2. Git
 
@@ -30,7 +30,7 @@ Okay, now since we're pretty much done with the pre-requisites, let's start cont
 
 ## Editing Docs on GitHub
 
-This method is to be used <b>strictly<b> in the case of editing the text of a particular page like say, adding more sentences or paragraph, fixing spelling mistakes, fixing the link of an image or webpage, add missing link in the index etc.
+This method is to be used <b>strictly<b> in the case of editing the text of a particular page like say, adding more sentences or paragraph, fixing spelling mistakes, fixing the link of an image or webpage, add a missing link in the index etc.
 
 This cannot be used when you need to add a new page or a new image.
 
@@ -39,17 +39,16 @@ This cannot be used when you need to add a new page or a new image.
 You can do this by simply clicking on the link saying <i>Improve this page</i>
 
 
-     <img src="https://i.imgur.com/9r03wot.png" alt="ERPNext Documentation"/>
+![ERPNext Documentation](https://i.imgur.com/9r03wot.png)
 
 
-Alternative, you can go directly to the GitHub repo where the documentation is hosted: https://github.com/erpnext/foundation
+The alternative, you can go directly to the GitHub repo where the documentation is hosted: https://github.com/erpnext/foundation
 
 ### 2. Edit the page 
 
 After clicking the link, you will be taken to the specific page on GitHub which you can edit by clicking on the Pencil icon:
 
-
-     <img src="https://i.imgur.com/G4L7me6.png" alt="ERPNext Documentation"/>
+<img src="https://i.imgur.com/G4L7me6.png" alt="ERPNext Documentation"/>
 
 
 
