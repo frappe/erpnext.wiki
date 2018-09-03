@@ -87,7 +87,7 @@ This is a short guide outlining the steps for contributing to the ERPNext docume
 
 To check if the foundation app is present in your apps folder type `ls apps`
 
-The response should look like following (may change depending on OS):
+The response should look like following (view will change depending on the OS):
 
 <p align ="center">
     <img src="https://i.imgur.com/dogs6tu.png" alt="ERPNext Documentation"> 
