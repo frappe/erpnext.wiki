@@ -26,10 +26,16 @@ Summarize your discussion and start with a GitHub Issue. Also post your design w
 
 In your Issue, make sure to mention
 
-- Motivation for the feature
-- The DocTypes and fields
-- Actions (buttons etc)
-- Screen Mockups
+- Feature Goals (Use cases)
+- Additional DocTypes and fields (with fieldtype, etc) if any.
+- Discovery (how will the user find the feature you are building)
+- Screen Mockups with buttons and any custom UI if any
+- Business Logic
+  - Validations
+  - Calculations
+  - Logs
+- Links to existing DocTypes
+- Reports
 
 _Example: [#6859 Show Unallocated amounts received/paid in Customer/Supplier](https://github.com/frappe/erpnext/issues/6859)_
 
@@ -40,3 +46,4 @@ Make sure you get at least some feedback from the maintainers before you start b
 If your contribution is very significant, don't hesitate to @-tag or ask a maintainer for a call. A good way to select who to call is based on who has worked on similar or adjacent features to the one you are proposing.
 
 _Example: [#13384 [Enhancement] Work Order Material Consumption](https://github.com/frappe/erpnext/pull/13384)_
+
