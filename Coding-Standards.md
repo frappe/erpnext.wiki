@@ -66,3 +66,7 @@ If you have multiple functions in a file, the **calling** function should be on 
 ### All business logic must be API friendly and must be implemented in Server Side (Python)
 
 If you are implementing business logic like calculations, or setting a value based on another, then it must be implemented in the Python controller along with the JS controller. The reason is that when documents are posted via REST API, then only the server side code is executed.
+
+### Commit Messages
+
+Commit messages must follow the conventional commit specifications (https://www.conventionalcommits.org/en/v1.0.0-beta.2/)
