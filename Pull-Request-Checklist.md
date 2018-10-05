@@ -4,15 +4,23 @@ Before you send a pull request, make sure to read the [Contribution Guide](https
 
 Important to add test cases, even if its a very simple one that just calls the function. For UI, till we don't have Selenium testing setup, we need to see a screenshot / animated GIF.
 
-##### Tests must pass
+#### Tests must pass
 
 This is simple, you must make sure all automated tests are passing. If tests are failing due to your fixes, please fix your fixes. If tests are failing due to some other's changes, you must ping the project owner to make sure tests are passing.
 
-##### Test Case Help
+#### Test Case Help
 
 - [Unit testing documentation](https://frappe.io/docs/user/en/guides/automated-testing/unit-testing)
 - [Wiki on how to write Tests](https://github.com/frappe/frappe/wiki/Building-Test-Cases)
 
+#### Why Add Tests?
+
+Tests may seem like additional work, but they are very helpful for many reasons:
+
+1. Forces you to think of all use cases
+1. Makes the code API friendly
+1. Makes it easy for code reviews
+1. Ensures guarantee in case of future updates
 
 ### User Experience  (animated GIF)
 
