@@ -1,5 +1,17 @@
 Before you send a pull request, make sure to read the [Contribution Guide](https://github.com/frappe/erpnext/wiki/Contribution-Guidelines)
 
+### Which Branch
+
+As of Oct 2018. Here are the branches where you need to send pull requests:
+
+```
+Version           Branch             Type of Fix
+-------           ------             -----------
+10                hotfix             bugfix only
+11                staging-fixes      bugfixes and new minor features
+12                develop            bugfixes to v12 features, breaking changes, and new major features
+```
+
 ### Test Cases
 
 Important to add test cases, even if its a very simple one that just calls the function. For UI, till we don't have Selenium testing setup, we need to see a screenshot / animated GIF.
