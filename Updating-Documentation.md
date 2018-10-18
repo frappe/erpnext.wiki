@@ -1,6 +1,6 @@
-Documentation is a core requirement for any new feature, specially if it is user facing. Documentation for both ERPNext and Frappe must be maintained separately.
+Documentation is a core requirement for any new feature, especially if it is user-facing. Documentation for both ERPNext and Frappe must be maintained separately.
 
-ERPNext / Frappe documentation can be maintained in both markdown or html. See the links below to understand how the documentation is setup.
+ERPNext / Frappe documentation can be maintained in both markdown or HTML. See the links below to understand how the documentation is setup.
 
 ### Documentation Sources
 
@@ -56,3 +56,7 @@ To add sidebar, add a file `_sidebar.json` in the folder of the page. Example:
 ### Prev, Next and Index
 
 If you want to includes links for previous / next or index, add `{index}`, `{prev}` or `{next}` in your markdown page.
+
+### Add Breadcrumbs
+
+To add a [breadcrumb](https://www.smashingmagazine.com/2009/03/breadcrumbs-in-web-design-examples-and-best-practices/) to your page, simply add `<!-- add breadcrumb -->` to the top of your manual page
