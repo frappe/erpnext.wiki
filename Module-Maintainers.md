@@ -15,6 +15,8 @@ Overall Maintainer: Nabin Hait (nabin@erpnext.com)
 | Healthcare        | Ranjit Kurungadam | [@rkurungadam](https://github.com/rkurungadam) | ranjith@earthianslive.com      |
 | Education         | Shivam Mishra | [@scmmishra](https://github.com/scmmishra) | shivam@erpnext.com     |
 | CRM               | Umair Sayed | [@umairsy](https://github.com/umairsy)  | umair@erpnext.com      |
+| Agriculture       | please list | please list  | please-list@erpnext.com      |
+
 
 ### Frappe Modules
 
