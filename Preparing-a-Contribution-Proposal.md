@@ -45,5 +45,7 @@ Make sure you get at least some feedback from the maintainers before you start b
 
 If your contribution is very significant, don't hesitate to @-tag or ask a maintainer for a call. A good way to select who to call is based on who has worked on similar or adjacent features to the one you are proposing.
 
+[Here is the list of module maintainers you can contact when you have your proposal ready](https://github.com/frappe/erpnext/wiki/Module-Maintainers)
+
 _Example: [#13384 [Enhancement] Work Order Material Consumption](https://github.com/frappe/erpnext/pull/13384)_
 
