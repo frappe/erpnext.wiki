@@ -20,8 +20,8 @@ Overall Maintainer: Nabin Hait (nabin@erpnext.com)
 
 Overall Maintainer: Rushabh Mehta (rushabh@erpnext.com)
 
-| Module            | Maintainer                   | Contact Details        |
-|-------------------|------------------------------|------------------------|
+| Module            | Maintainer                   | GitHub        | Contact |
+|-------------------|------------------------------|------------------------|------------|
 | Front End         | Faris Ansari | [@netchampfaris](https://github.com/netchampfaris) | faris@erpnext.com  |
 |                   | Prateeksha Singh | [@pratu16x7](https://github.com/pratu16x7) | prateeksha@erpnext.com    |
 |                   | Suraj Shetty | [@surajshetty3416](https://github.com/surajshetty3416) | suraj@erpnext.com |
