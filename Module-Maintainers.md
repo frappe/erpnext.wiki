@@ -13,8 +13,8 @@ Overall Maintainer: Nabin Hait (nabin@erpnext.com)
 | HRMS              | Nabin Hait  | [@nabinhait](https://github.com/nabinhait)  | nabin@erpnext.com      |
 |                   | Pawan Mehta | [@PawanMeh](https://github.com/PawanMeh) | pawan@openetech.com    |
 | Healthcare        | Ranjit Kurungadam | [@rkurungadam](https://github.com/rkurungadam) | ranjith@earthianslive.com      |
-| Education         | Shivam Mishra [@scmmishra](https://github.com/scmmishra) | shivam@erpnext.com     |
-| CRM               | Umair Sayed [@umairsy](https://github.com/umairsy)  | umair@erpnext.com      |
+| Education         | Shivam Mishra | [@scmmishra](https://github.com/scmmishra) | shivam@erpnext.com     |
+| CRM               | Umair Sayed | [@umairsy](https://github.com/umairsy)  | umair@erpnext.com      |
 
 ### Frappe Modules
 
