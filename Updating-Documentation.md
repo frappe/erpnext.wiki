@@ -59,4 +59,4 @@ If you want to includes links for previous / next or index, add `{index}`, `{pre
 
 ### Add Breadcrumbs
 
-To add a [breadcrumb](https://www.smashingmagazine.com/2009/03/breadcrumbs-in-web-design-examples-and-best-practices/) to your page, simply add `<!-- add breadcrumb -->` to the top of your manual page
+To add a [breadcrumb](https://www.smashingmagazine.com/2009/03/breadcrumbs-in-web-design-examples-and-best-practices/) to your page, simply add `<!-- add breadcrumbs -->` to the top of your manual page
