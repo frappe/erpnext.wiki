@@ -1,1 +1,2 @@
-- VSCode Debugger by Aditya/Faris (add link)
+- [VSCode Debugger by Aditya](https://github.com/frappe/frappe/pull/6216)
+- Viscose Plugin by Faris (add link)
