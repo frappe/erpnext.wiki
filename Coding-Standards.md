@@ -1,7 +1,7 @@
 
 ### User facing messages must be translated
 
-All user facing strings / text must be wrapped in the `__("")` function in javascript and `_("")` function in Python, so that it is shown as translated to the user.
+All user-facing strings/text must be wrapped in the `__("")` function in javascript and `_("")` function in Python, so that it is shown as translated to the user.
 
 ### Avoid using Deprecated API
 
@@ -13,7 +13,7 @@ Examples:
 - `get_query`
 - `add_fetch`
 
-### Break functions / methods more than 10 lines of code
+### Break functions/methods more than 10 lines of code
 
 Long functions are hard to read and debug, and 10 lines is usually a good point to break the function into smaller parts. Smaller functions are easy to read and review. You might even want to convert a series of functions into a class so you don't need to pass parameters through all of them.
 
@@ -31,11 +31,11 @@ frappe.db.sql("""select item_name, description, default_warehouse from tabItem
 This is better:
 
 ```py
-frappe.db.sql("""select 
+frappe.db.sql("""SELECT 
         item_name, description, default_warehouse 
-    from
+    FROM
         tabItem 
-    where
+    WHERE
         disabled = 0""")              
 ```
 
@@ -65,7 +65,7 @@ If you have multiple functions in a file, the **calling** function should be on 
 
 ### All business logic must be API friendly and must be implemented in Server Side (Python)
 
-If you are implementing business logic like calculations, or setting a value based on another, then it must be implemented in the Python controller along with the JS controller. The reason is that when documents are posted via REST API, then only the server side code is executed.
+If you are implementing business logic like calculations or setting a value based on another, then it must be implemented in the Python controller along with the JS controller. The reason is that when documents are posted via REST API, then only the server side code is executed.
 
 ### Commit Messages
 
@@ -73,6 +73,6 @@ Commit messages must follow the conventional commit specifications (https://www.
 
 ### Code Comments
 
-While we believe that code should be written in a self explanatory way, comments will go a long way in expressing "why" the code is written in a particular manner.
+While we believe that code should be written in a self-explanatory way, comments will go a long way in expressing "why" the code is written in a particular manner.
 
 We don't expect heavily commented code, but some explanation of what a method does is required. [Read this post](http://antirez.com/news/124) on why code commenting is important.
