@@ -7,9 +7,9 @@ As of Oct 2018. Here are the branches where you need to send pull requests:
 ```
 Version           Branch             Type of Fix
 -------           ------             -----------
-10                hotfix             bugfix only
-11                staging-fixes      bugfixes and new minor features
-12                develop            bugfixes to v12 features, breaking changes, and new major features
+10                hotfix             bugfixes only
+11                staging-fixes      bugfixes only
+12                develop            bugfixes and all new features
 ```
 
 ### Test Cases
