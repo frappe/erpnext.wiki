@@ -76,3 +76,7 @@ Commit messages must follow the conventional commit specifications (https://www.
 While we believe that code should be written in a self-explanatory way, comments will go a long way in expressing "why" the code is written in a particular manner.
 
 We don't expect heavily commented code, but some explanation of what a method does is required. [Read this post](http://antirez.com/news/124) on why code commenting is important.
+
+### Don't Delete Test Data
+
+Don't delete test data, specially fixtures while writing tests. If you want, create new fixtures and delete them.
