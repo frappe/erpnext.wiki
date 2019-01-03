@@ -26,7 +26,7 @@ Regular release should happen on a Tuesday. The release process should include:
 
 ### Monitoring of Security Reports and Notifications
 
-1. Monitory security reports
+1. Monitor security reports.
 1. Work with module maintainers to fix security reports.
 1. Maintain registry of security fixes.
-1. Notify on the forum after quarantine period.
+1. Notify on the forum / website after quarantine period.
