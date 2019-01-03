@@ -60,6 +60,6 @@ Remember to update the demo script so that data related to your feature is inclu
 
 ### Migration Patches
 
- If your design involves schema change then you must include patches that update the data as per your new schema.
+ If your design involves schema change then you must include patches that update the data as per your new schema. The patch must be added to the correct sub-directory of `frappe/patches` based on the version which it affects in addition to `patches.txt`.
 
 - [How to write migration patches](https://frappe.io/docs/user/en/guides/deployment/migrations)
