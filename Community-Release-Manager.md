@@ -7,10 +7,12 @@ The role of the community release manager is to ensure that regular, high qualit
 Regular release should happen on a Tuesday. The release process should include:
 
 1. Preparing release notes.
-1. Manually testing based on the Standard Release Test Plan
+1. Manually testing based on the [Standard Release Test Plan](https://github.com/frappe/erpnext/wiki/Standard-Release-Test-Plan) (SRTP).
 1. Manually test new contributions / update.
 1. Ensure all tests are passing.
 1. Announcing the release with the release notes on the forum.
+1. Maintain, automate and update the SRTP.
+1. Manager release for `frappe`, `erpnext` and `bench` repos (if required)
 
 ### Contribution Review
 
