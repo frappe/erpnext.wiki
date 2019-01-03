@@ -22,6 +22,7 @@ Regular release should happen on a Tuesday. The release process should include:
 ### Severe Bug Monitoring
 
 1. Monitor severe bug reports on forum and GitHub.
+1. Severe bugs include bugs that make the system unusable, or failure to install or upgrade.
 1. Work with module maintainers to fix and make an urgent release if required.
 
 ### Monitoring of Security Reports and Notifications
