@@ -56,3 +56,7 @@ def get_data():
 		]
 	}
 ```
+
+### 10. Avoid adding field descriptions unless necessary
+
+Make field and section labels and titles as self explanatory as possible. Descriptions are additional UI that clutter the form and should be used very rarely to give additional information about the field.
