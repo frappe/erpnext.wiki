@@ -80,3 +80,7 @@ We don't expect heavily commented code, but some explanation of what a method do
 ### Don't Delete Test Data
 
 Don't delete test data, specially fixtures while writing tests. If you want, create new fixtures and delete them.
+
+### Tabs, not spaces
+
+Please don't ask why, this has been the legacy. (Also, tabs use fewer bytes)
