@@ -27,7 +27,7 @@ If your issue is not clear or does not meet the guidelines, then it will be clos
 1. **Steps to Reproduce:** The bug report must have a list of steps needed to reproduce a bug. If we cannot reproduce it, then we cannot solve it.
 1. **Actual behavior:** After describing steps to reproduce, please explain what exactly fails or behaves wrong, according to your opinion.
 1. **Expected behavior:** Describe what and how should be done in a proper way.
-1. **Screenshots:** Screenshots are a great way of communicating the issues. Try adding annotations or using LiceCAP to take a screencast in `gif`.
+1. **Screenshots:** Screenshots are a great way of communicating the issues. Try adding annotations or using a tool like [LiceCAP](https://www.cockos.com/licecap/) to take a screencast in `gif`.
 
 ### Feature Request Guidelines
 
