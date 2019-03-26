@@ -4,3 +4,4 @@ Tasks to complete from Documentation Refactor
 - Update missing Features in all pages
 - Update screenshots
 - Add module level flow charts
+- Add version info in pages and features
