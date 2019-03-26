@@ -26,3 +26,5 @@ A page would usually contain only two main sections, 1. How to Create and 2. Fea
 1. This will be a list of related topics from the manual.
 2. They can be links to other manual pages and links to other articles, same or different modules. For example: Selling, Buying, and Stock can have cross-related topics.
 3. Keep relevance in mind when adding an item in this section.
+
+> Example: https://erpnext.com/docs/user/manual/en/stock/item
