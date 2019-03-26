@@ -6,7 +6,7 @@ This is a short guide outlining the steps for contributing to the ERPNext docume
 
 ### 1. Frappe
 
-Just like <a href="https://github.com/frappe/erpnext">ERPNext</a>, the <a href="https://erpnext.org" target="_blank">foundation website</a> is a <a href="https://github.com/frappe/frappe">Frappe</a> app. We will be installing the app just like ERPNext on a bench site. This will be used to visually review the changes made to the docs.
+Just like <a href="https://github.com/frappe/erpnext">ERPNext</a>, the <a href="https://erpnext.com" target="_blank">erpnext website</a> is a <a href="https://github.com/frappe/frappe">Frappe</a> app. We will be installing the app just like ERPNext on a bench site. This will be used to visually review the changes made to the docs.
 
 In case of a Mac or Linux OS, you can setup Frappe on your laptop/PC by following  <a href="https://github.com/frappe/frappe/wiki#installation" target="_blank">these guides</a>. In the case of a Windows machine, you can use a VM to install Frappe.
 
@@ -22,7 +22,7 @@ The source code of ERPNext is hosted on GitHub, a hosting service using the Git 
 
 Learning markdown is pretty easy and you may have used it unknowingly when formatting messages on <a href="https://faq.whatsapp.com/en/android/26000002/">Whatsapp</a> or on the <a href="https://discuss.erpnext.com">forum</a>.
 
-### 4. Creating your own fork of the foundation application
+### 4. Creating your own fork of the ERPNext_com application
 
 Getting into jargon, think of a fork as your copy of the application. The fork will be created on your GitHub profile/account just like mine is. This will be referred to as <i>your fork</i> or <i>remote</i> from hereafter.
 
@@ -42,7 +42,7 @@ You can do this by simply clicking on the link saying <i>Improve this page</i>
 ![ERPNext Documentation](https://i.imgur.com/9r03wot.png)
 
 
-The alternative, you can go directly to the GitHub repo where the documentation is hosted: https://github.com/erpnext/foundation
+The alternative, you can go directly to the GitHub repo where the documentation is hosted: https://github.com/frappe/ernpext_com
 
 ### 2. Edit the page 
 
@@ -51,6 +51,8 @@ After clicking the link, you will be taken to the specific page on GitHub which 
 <img src="https://i.imgur.com/G4L7me6.png" alt="ERPNext Documentation"/>
 
 <img src="https://i.imgur.com/rxLn3cm.png" alt="ERPNext Documentation"/>
+
+**PS:** Make sure to follow the [format](https://github.com/frappe/erpnext/wiki/Page-format-for-ERPNext-docs) for writing the documentation!
 
 ### 3. Sending Pull Request
 
@@ -64,23 +66,21 @@ And there you go. You have raised a pull request to make changes to the document
 
 Following are the steps to make changes in the documentation locally:
 
-### 1. Download the Foundation App
-
-Recently, the foundation app is downloaded alongside ERPNext. However, in case you have deleted it or it not present in your apps folder, you can download the same.
+### 1. Download the ERPNext_com App
 
 Run the following commands in your frappe-bench folder via terminal:
 
-To check if the foundation app is present in your apps folder type `ls apps`
+To check if the erpnext website app is present in your apps folder type `ls apps`
 
 The response should look like following (view will change depending on the OS):
 
 <img src="https://i.imgur.com/dogs6tu.png" alt="ERPNext Documentation"> 
 
-If you do not see _foundation_ anywhere, you can call it simply by the following command:
+If you do not see **erpnext_com** anywhere, you can call it simply by the following command:
 
-`bench get-app https://github.com/erpnext/foundation`
+`bench get-app https://github.com/frappe/erpnext_com`
 
-This will download the foundation app within your apps folder.
+This will download the erpnext_com app within your apps folder.
 
 In the same manner, we will download the frappe_theme app which contains the theming of the website.
 
@@ -91,14 +91,14 @@ In the same manner, we will download the frappe_theme app which contains the the
 Our next step is to simply create a new site and install both apps on them. First, we need to start bench in a different tab of the terminal with `bench start`. Coming back to the previous tab run the following commands to create a new site and install the apps on the same.
 
 `bench new-site site-name` <br>
-`bench --site site-name install-app foundation` <br>
+`bench --site site-name install-app erpnext_com` <br>
 `bench --site site-name install-app frappe_theme` <br>
 
 You can go to your hosts file to add the new site name to the same. Refer to <a href="https://github.com/frappe/frappe/wiki/The-Hitchhiker%27s-Guide-to-Installing-Frapp%C3%A9-on-Linux-OS/_edit#site-based-multi-tenancy" target="_blank">this</a> link for the same.
 
 Go to your browser and visit the new site created by typing the site name in the address bar: site-name:8000.
 
-Congratulations. You are now running the foundation website on your local bench!
+Congratulations. You are now running the erpnext website on your local bench!
 
 <img src="https://i.imgur.com/xacuhqu.png" alt="ERPNext Foundation Website">
 
@@ -108,7 +108,7 @@ For beginning to edit the docs, it is best to create a separate branch where the
 
 To create new branch, follow the following steps: <br>
 
-`cd apps/foundation` This will take you to the foundation directory from frappe-bench <br>
+`cd apps/erpnext_com` This will take you to the erpnext_com directory from frappe-bench <br>
 `git branch branch-name` Creating a new branch <br>
 `git checkout branch-name` Switch to new-branch from master branch <br>
 
@@ -122,7 +122,7 @@ When adding a new page, make sure to add the title in the index.txt file. This w
 
 In the same manner, when adding the documentation for a module (like how Accounting is), make sure to add the index.md page, which is the basic introduction of the module which will again the index.txt for the individual pages/topics under the same.
 
-If you're adding any new images, you add them in the docs/assets directory which has folder for each module.
+If you're adding any new images, you add them in the docs/assets directory which has a folder for each module.
 
 Once this is done, you can review your changes by refreshing the documentation page on your browser.
 
@@ -134,7 +134,7 @@ Once this is done, you can review your changes by refreshing the documentation p
 
 ### 4. Commit Changes
 
-Once the changes are made and you are satisfied with the same, you need to commit those changes. Run these commands in the foundation app folder:
+Once the changes are made and you are satisfied with the same, you need to commit those changes. Run these commands in the erpnext_com app folder:
 
 `git add .` Preparing modified file for commit<br>
 `git commit -m 'enter commit message here'` Commit the changes. Save in local repository<br>
@@ -145,7 +145,7 @@ Once these changes are committed, you are near to making a pull request, the fin
 
 Now that the changes have been saved, it is time to push it to your remote repository on GitHub. We will use a simple git push command for the same:
 
-`git push https://github.com/myaccount/foundation branch-name` 
+`git push https://github.com/myaccount/erpnext_com branch-name` 
 
 <b>Note:</b> You can also create a new remote name instead of writing down the full address. Refer <a href="https://help.github.com/articles/adding-a-remote/">this</a> link for more information.
 
