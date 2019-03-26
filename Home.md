@@ -16,6 +16,7 @@ To Install ERPNext, use [Frappe Bench](https://github.com/frappe/bench)
 ### Documentation
 - [Exhaustive Steps to Contribute to the Docs](https://github.com/frappe/erpnext/wiki/How-To-Contribute-to-the-ERPNext-Documentation-(The-Lengthy-Version))
 - [Page format for docs](https://github.com/frappe/erpnext/wiki/Page-format-for-ERPNext-docs)
+- [Documentation To Do](https://github.com/frappe/erpnext/wiki/Documentation-To-Do)
 
 #### Release Notes
 
