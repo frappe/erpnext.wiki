@@ -44,6 +44,8 @@ If your change involves user experience, add a screenshot / narration / animated
 
 If you are adding calculations or validations in your feature, they must also be on the server side due, for API users and for security.
 
+If your contribution has a server side change, tests must be added via on server-side
+
 ### Documentation
 
 Pull request must involve updating necessary documentation. Please include the link to your documentation fix in the body of your pull request.
