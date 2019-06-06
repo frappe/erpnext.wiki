@@ -1,4 +1,4 @@
-# Sample (DocType name, H1)
+# Sample DocType (DocType name, H1)
 This section will contain a brief introduction to the doctype, what it is, where it is used etc. 
 
 ## 1. How to create Sample (H2)
@@ -15,10 +15,10 @@ There are multiple ways to create certain doctypes, add subsections for those al
 ### 2.1 Feature 1 (H3)
 ### 2.2 Feature 1 (H3)
 ...and so on.
-These sub sections will list out the various features a doctype offers other than the mandatory fields required to save the doctype. These are usually seen under different sections below the first set of fields and can be expanded when clicked on them. For example: some additional fields/features for the Item doctype would be: Description, Inventory, Auto Re-order etc.
+These sub sections will list out the various features a doctype offers other than the mandatory fields required to save the doctype. These are usually seen under different sections below the first set of fields and can be expanded by clicking on them. For example: some additional fields/features for the Item doctype would be: Description, Inventory, Auto Re-order etc.
 
 ## 3. Settings pages (H2)
-A page would usually contain only two main sections, 1. How to Create and 2. Features. But for settings pages like Buying settings, this doesn't apply and the settings can be listed as 1. Fields(H3> and 2. Checkboxes(H3>. The actual settings will then be the subsections of these).
+A page would usually contain only two main sections, 1. How to Create and 2. Features. But for settings pages like [Buying settings](https://erpnext.com/docs/user/manual/en/buying/buying-settings), this doesn't apply and the settings can be listed as 1. abc 2. def. The actual settings will then be the subsections of these).
 
 > Tip: Indent an image/paragraph by 4 spaces to continue a numbered list below it.
 
@@ -28,3 +28,6 @@ A page would usually contain only two main sections, 1. How to Create and 2. Fea
 3. Keep relevance in mind when adding an item in this section.
 
 > Example: https://erpnext.com/docs/user/manual/en/stock/item
+
+Note: Ensure your screenshots are clean and there's no cut off text.
+For pointing out/highlighting buttons/areas use a red box around it with the default red color on macOS #EE0000.
