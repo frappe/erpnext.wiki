@@ -29,6 +29,7 @@ A page would usually contain only two main sections, 1. How to Create and 2. Fea
 
 > Example: https://erpnext.com/docs/user/manual/en/stock/item
 
-Note: Ensure your screenshots are clean and there's no cut off text.
+**Note:** Ensure your screenshots are clean and there's no cut off text.
 For pointing out/highlighting buttons/areas use a red box around it with the default red color on macOS #EE0000.
+
 **Ensure** that you show the navigation part on the top left so that new users can quickly understand where the page is.
