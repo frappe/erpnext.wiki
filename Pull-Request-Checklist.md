@@ -68,4 +68,7 @@ If your design involves schema change then you must include patches that update 
 
 ### Parallel Pull Requests for Bug / Security Fixes
 
-For bug and security fixes, parallel pull requests must be sent to all [supported versions](https://github.com/frappe/erpnext/wiki/Supported-Versions).
+For bug and security fixes, parallel pull requests must be sent to all [supported versions](https://github.com/frappe/erpnext/wiki/Supported-Versions). This is because, older branches are no longer merged with newer branches, since they have diverged to a significant level.
+
+For example if you fix a bug in v11 (`hotfix` branch), then you must also cherry-pick the commit and send another pull request on `develop` branch.
+
