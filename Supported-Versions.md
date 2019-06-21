@@ -5,8 +5,8 @@ For contributors, this means that separate pull requests for bug fixes and secur
 Here is the support plan for major versions that are being supported now:
 
 ```
-Version 10: End of 2020            branch: v10.x.x
-Version 11: End of 2021            branch: master   
+Version 10: End of 2021            branch: v10.x.x
+Version 11: End of 2022            branch: master   
 Version 12: Not yet released       branch: develop
 ```
 
