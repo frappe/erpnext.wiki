@@ -39,7 +39,11 @@ A page would usually contain only two main sections, 1. How to Create and 2. Fea
 
 > Example: https://erpnext.com/docs/user/manual/en/stock/item
 
+**Note**: Use realistic data for your screenshots and gifs, not test customer, test data. Use realistic names and sentences.
+
 **Note:** Ensure your screenshots are clean and there's no cut off text.
 For pointing out/highlighting buttons/areas use a sharp edged red box around it with the default red color on macOS #EE0000. Use markdown style for linking images, it's just simpler: `![Image caption goes here](image path goes here)`.
+
+**Note**: The padding on images should be just a little on either side, refer above example.
 
 **Ensure** that you show the navigation part on the top left so that new users can quickly understand where the page is. Crop the screenshot so that there is only little padding width-wise, refer the item page above.
