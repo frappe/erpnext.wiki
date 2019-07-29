@@ -22,8 +22,7 @@ This is simple, you must make sure all automated tests are passing. If tests are
 
 #### Test Case Help
 
-- [Unit testing documentation](https://frappe.io/docs/user/en/guides/automated-testing/unit-testing)
-- [Wiki on how to write Tests](https://github.com/frappe/frappe/wiki/Building-Test-Cases)
+- [Unit testing](https://frappe.io/docs/user/en/guides/automated-testing/unit-testing)
 - [UI testing](https://frappe.io/docs/user/en/ui-testing)
 
 #### Why Add Tests?
