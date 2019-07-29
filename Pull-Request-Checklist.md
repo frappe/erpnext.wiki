@@ -2,14 +2,14 @@ Before you send a pull request, make sure to read the [Contribution Guide](https
 
 ### Which Branch
 
-As of Oct 2018. Here are the branches where you need to send pull requests:
+As of July 2019. Here are the branches where you need to send pull requests:
 
 ```
-Version           Branch             Type of Fix
--------           ------             -----------
-10                v10.x.x            bugfixes only
-11                hotfix             bugfixes only
-12                develop            bugfixes and all new features
+Version           Branch             			Type of PR
+-------           ------             			-----------
+11                version-11-hotfix             bugfixes only
+12                version-12-hotfix             bugfixes only
+13                develop            			bugfixes and new features
 ```
 
 ### Test Cases
@@ -36,15 +36,15 @@ Tests may seem like additional work, but they are very helpful for many reasons:
 
 ### User Experience  (animated GIF)
 
-If your change involves user experience, add a screenshot / narration / animated GIF. An animated GIF guarantees that you have tested your change and there are no unintended errors.
+If your change involves user experience, add a screenshot/narration/animated GIF. An animated GIF guarantees that you have tested your change and there are no unintended errors.
 
 - [LiceCAP is a great tool to record short GIFs](https://www.cockos.com/licecap/)
 
-### All business logic and validations must be on server side
+### All business logic and validations must be on the server-side
 
-If you are adding calculations or validations in your feature, they must also be on the server side due, for API users and for security.
+If you are adding calculations or validations in your feature, they must also be on the server-side due, for API users, and for security.
 
-If your contribution has a server side change, tests must be added via on server-side
+If your contribution has a server-side change, tests must be added via on server-side
 
 ### Documentation
 
@@ -54,7 +54,7 @@ Pull request must involve updating necessary documentation. Please include the l
 
 ### Explanation
 
-Include detailed explanation for your changes, with before and after screenshots. If there is a design change, explain the use case and why this suggested change is better. If you are including a new library or replacing one, please give sufficient reference of why the suggested library is better.
+Include a detailed explanation for your changes, with before and after screenshots. If there is a design change, explain the use case and why this suggested change is better. If you are including a new library or replacing one, please give sufficient reference of why the suggested library is better.
 
 ### Demo Script 
 
@@ -62,13 +62,13 @@ Remember to update the demo script so that data related to your feature is inclu
 
 ### Migration Patches
 
-If your design involves schema change then you must include patches that update the data as per your new schema. The patch must be added to the correct sub-directory of `frappe/patches` based on the version which it affects in addition to `patches.txt`.
+If your design involves schema change then you must include patches that update the data as per your new schema. The patch must be added to the correct subdirectory of `frappe/patches` based on the version which it affects in addition to `patches.txt`.
 
 - [How to write migration patches](https://frappe.io/docs/user/en/guides/deployment/migrations)
 
 ### Parallel Pull Requests for Bug / Security Fixes
 
-For bug and security fixes, parallel pull requests must be sent to all [supported versions](https://github.com/frappe/erpnext/wiki/Supported-Versions). This is because, older branches are no longer merged with newer branches, since they have diverged to a significant level.
+For bug and security fixes, parallel pull requests must be sent to all [supported versions](https://github.com/frappe/erpnext/wiki/Supported-Versions). This is because older branches are no longer merged with newer branches since they have diverged to a significant level.
 
-For example if you fix a bug in v11 (`hotfix` branch), then you must also cherry-pick the commit and send another pull request on `develop` branch.
+For example, if you fix a bug in v11 (`hotfix` branch), then you must also cherry-pick the commit and send another pull request on `develop` branch.
 
