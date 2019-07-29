@@ -14,7 +14,7 @@ Version           Branch             			Type of PR
 
 ### Test Cases
 
-Important to add test cases, even if its a very simple one that just calls the function. For UI, till we don't have Selenium testing setup, we need to see a screenshot / animated GIF.
+Important to add test cases, even if its a very simple one that just calls the function.
 
 #### Tests must pass
 
@@ -24,6 +24,7 @@ This is simple, you must make sure all automated tests are passing. If tests are
 
 - [Unit testing documentation](https://frappe.io/docs/user/en/guides/automated-testing/unit-testing)
 - [Wiki on how to write Tests](https://github.com/frappe/frappe/wiki/Building-Test-Cases)
+- [UI testing](https://frappe.io/docs/user/en/ui-testing)
 
 #### Why Add Tests?
 
