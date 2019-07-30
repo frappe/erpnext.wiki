@@ -1,38 +1,44 @@
 # Sample DocType (DocType name, H1)
 
-A one line definition explaining the master/transaction.
+**A one line definition explaining the master/transaction in bold.**
 
 Paragraph(s) which contain a brief introduction to the doctype, and what it's used for. 
 
 Navigation- To access Item master. go to:
-> Home > Module Name > Section Name > Page Name
+> Home > Module Name > Page Name
 
-## 1. How to create Sample (H2)
+## 1. Prerequisites
+(add only where applicable)
+For creating this document you will need to create the following first:
+* Document 1
+* Document 2
+
+## 2. How to create Sample (H2)
 This section will contain the steps to create the item.
 
 1. Go to the <Page Name> list, click on New.
 1. Enter xyz/ select abc in this field (mandatory fields) with basic explanation of the fields.
 1. Save/Submit both. (Note that only transactions are submittable documents, masters can only be saved)
 
-### 1.1 Sub-section for alternate ways to create. (H3)
+### 2.1 Sub-section for alternate ways to create. (H3)
 There are multiple ways to create certain doctypes, add subsections for those alternate methods.
 
-### 1.2 Sub-section for any other details
+### 2.2 Sub-section for any other details
 There may be additional fields/checkboxes that aren't necessarily a part of 'features', list them here.
 
-## 2. Features (H2)
-### 2.1 Feature 1 (H3)
-### 2.2 Feature 1 (H3)
+## 3. Features (H2)
+### 3.1 Feature 1 (H3)
+### 3.2 Feature 1 (H3)
 ...and so on.
 These sub sections will list out the various features a doctype offers other than the mandatory fields required to save the doctype. These are usually seen under different sections below the first set of fields and can be expanded by clicking on them. For example: some additional fields/features for the Item doctype would be: Description, Inventory, Auto Re-order etc.
 
-## 3. Settings pages (H2)
+## 4. Settings pages (H2)
 A page would usually contain only two main sections, 1. How to Create and 2. Features. But for settings pages like [Buying settings](https://erpnext.com/docs/user/manual/en/buying/buying-settings), this doesn't apply and the settings can be listed as 3.1 abc, 3.2 def, 3.3 xyz, etc. The actual group of settings will then be the subsections in these).
 
 > Tip: Indent an image/paragraph by 4 spaces / a tab to continue a numbered list below it.
 > To link to a specific heading, the link should be like this: /docs/user/manual/en/stock/item#26-serial-numbers-and-batches
 
-### 4. Related Topics (H3)
+### 5. Related Topics (H3)
 1. This will be a list of related topics from the manual.
 2. They can be links to other manual pages and links to other articles, same or different modules. For example: Selling, Buying, and Stock can have cross-related topics.
 3. Keep relevance in mind when adding an item in this section.
