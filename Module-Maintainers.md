@@ -26,8 +26,6 @@ Overall Maintainer: Rushabh Mehta (rushabh@erpnext.com)
 | Module            | Maintainer                   | GitHub        | Contact |
 |-------------------|------------------------------|------------------------|------------|
 | Front End         | Faris Ansari | [@netchampfaris](https://github.com/netchampfaris) | faris@erpnext.com  |
-|                   | Prateeksha Singh | [@pratu16x7](https://github.com/pratu16x7) | prateeksha@erpnext.com    |
 |                   | Suraj Shetty | [@surajshetty3416](https://github.com/surajshetty3416) | suraj@erpnext.com |
-| Bench | Ameya Shenoy | [@codingCoffee](https://github.com/codingCoffee) | ameya@erpnext.com |
-|       | Saurabh Palande | [@saurabh6790](https://github.com/saurabh6790) | saurabh@erpnext.com |
+| Bench | Saurabh Palande | [@saurabh6790](https://github.com/saurabh6790) | saurabh@erpnext.com |
 | Frappe Core | Rushabh Mehta | [@rmehta](https://github.com/rmehta) | rushabh@erpnext.com |
