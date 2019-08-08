@@ -3,6 +3,7 @@
 **A one line definition explaining the master/transaction in bold.**
 
 Paragraph(s) which contain a brief introduction to the doctype, and what it's used for. 
+Add an example/scenario/use case to explain the feature.
 
 (Navigation) To access Sales Order, go to:
 > Home > Module Name > Page Name
