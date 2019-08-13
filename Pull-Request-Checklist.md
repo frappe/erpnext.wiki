@@ -7,7 +7,7 @@ As of July 2019. Here are the branches where you need to send pull requests:
 ```
 Version           Branch             		Type of PR
 -------           ------             		-----------
-10                version-10-hotfix             bugfixes only
+10                v10.x.x                       bugfixes only
 11                version-11-hotfix             bugfixes only
 12                develop                       bugfixes and new features
 ```
