@@ -56,9 +56,9 @@ These sub sections will list out the various features a doctype offers other tha
 ## Format for Settings pages (H2)
 A page would usually contain only three main sections, 1. Prerequisites 2. How to Create and 3. Features. But for settings pages like [Buying settings](https://erpnext.com/docs/user/manual/en/buying/buying-settings), this doesn't apply and the settings can be listed as:
 
-1. Section group
-1.1 subsection field/checkbox...,
-1.2...
+1. Section group (H2)
+1.1 subsection field/checkbox...,  (H3)
+1.2...  (H3)
 2. Section group
 2.1 subsection/field etc. 
 2.2...
