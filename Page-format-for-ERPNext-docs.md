@@ -22,21 +22,21 @@ Add an example/scenario/use case to explain the feature.
 
 ## 1. Prerequisites (H2)
 (add only where applicable, these will links)
-Before creating and using this <doctype> it is advised to following first:
+Before creating and using this sampledoctype it is advised to following first:
 * Document 1
 * Document 2
 
 ## 2. How to create Sample (H2)
 This section will contain the steps to create the doctype.
 
-1. Go to the <doctype> list, click on New.
+1. Go to the sampledoctype list, click on New.
 1. Enter xyz, select abc in this field (mandatory fields) with basic explanation of the fields.
 1. Save/Submit/both. (Note that only transactions are submittable documents, masters can only be saved)
 
 ### 2.1 Sub-section for alternate ways to create. (H3)
 There are multiple ways to create certain doctypes, add subsections for those alternate methods. Skip if not present.
 
-### 2.2 Additional Options when creating a <doctype>
+### 2.2 Additional Options when creating a sampledoctype
 There may be additional fields/checkboxes that aren't mandatory or a part of 'features', list them here.
 
 ## 3. Features (H2)
