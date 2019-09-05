@@ -53,7 +53,7 @@ These sub sections will list out the various features a doctype offers other tha
 2. They can be links to other manual pages and links to other articles, same or different modules. For example: Selling, Buying, and Stock can have cross-related topics.
 3. Keep relevance in mind when adding a link in this section.
 
-## Format for Settings pages (H2)
+## Format for Settings pages
 A page would usually contain only three main sections, 1. Prerequisites 2. How to Create and 3. Features. But for settings pages like [Buying settings](https://erpnext.com/docs/user/manual/en/buying/buying-settings), this doesn't apply and the settings can be listed as:
 
 1. Section group (H2)
@@ -62,6 +62,8 @@ A page would usually contain only three main sections, 1. Prerequisites 2. How t
 2. Section group
 2.1 subsection/field etc. 
 2.2...
+
+## Examples and Notes
 
 > Examples for reference: [Item](https://erpnext.com/docs/user/manual/en/stock/item), [Sales Order](https://erpnext.com/docs/user/manual/en/selling/sales-order)
 
