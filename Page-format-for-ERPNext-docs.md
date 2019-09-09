@@ -23,7 +23,7 @@ Add an example/scenario/use case to explain the feature.
 ## 1. Prerequisites (H2)
 (add only where applicable, these will links)
 
-Before creating and using this sampledoctype it is advised to create the following first:
+Before creating and using sampledoctype it is advised to create the following first:
 * Document 1
 * Document 2
 
