@@ -1,6 +1,6 @@
 # Using Let's Encrypt to setup HTTPS
 
-##Prequisites
+## Prequisites
 
 1. You need to have a DNS [Mulitenant Setup](https://github.com/frappe/bench/wiki/Multitenant-Setup)
 2. Your site should be accessible via a valid domain
