@@ -49,7 +49,7 @@ These sub sections will list out the various features a doctype offers other tha
 > Tip: Indent an image/paragraph by a tab / 4 spaces to continue a numbered list below it.
 > To link to a specific heading in the page, the link should be like this: /docs/user/manual/en/stock/item#26-serial-numbers-and-batches (click on the `#` symbol next to the heading on the webpage.
 
-## 4. After Submitting
+### 3.x After Submitting
 After submitting a sampledoctype, you can perform the following actions:
 (These can be creating new doctypes from this doctype)
 
@@ -59,9 +59,12 @@ After submitting a sampledoctype, you can perform the following actions:
 
 [Add screenshot displaying the dashboard after saving submitting]
 
+## 4. Other cases
+If there are any additional actions that can be performed with this document, they go here. For example, in a Payment Entry, there is Multi Currency Payment Entry, Internal Transfer, etc.
+
 ## 5. Related Topics (H3)
 1. This will be a list of related topics (links) from the manual.
-2. They can be links to other manual pages and links to other articles, same or different modules. For example: Selling, Buying, and Stock can have cross-related topics.
+2. They can be links to other manual pages and links to other articles, same or different modules. For example, pages in Selling, Buying, and Stock have cross-related topics.
 3. Keep relevance in mind when adding a link in this section.
 
 ## Format for Settings pages
