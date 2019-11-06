@@ -40,6 +40,9 @@ There are multiple ways to create certain doctypes, add subsections for those al
 ### 2.2 Additional Options when creating a sampledoctype
 There may be additional fields/checkboxes that aren't mandatory or a part of 'features', list them here.
 
+### 2.3 Statuses
+A transaction/document may have multiple statuses. For example, a Sales Invoice can have statuses like Draft, Paid, Unpaid, etc. List out the statuses and explain what they mean.
+
 ## 3. Features (H2)
 ### 3.1 Feature 1 (H3)
 ### 3.2 Feature 1 (H3)
