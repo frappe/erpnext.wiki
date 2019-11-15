@@ -80,13 +80,16 @@ A page would usually contain only three main sections, 1. Prerequisites 2. How t
 2.1 subsection/field etc. 
 2.2...
 
-## Examples and Notes
+## Misc Instructions and examples
 
 > Examples for reference: [Item](https://erpnext.com/docs/user/manual/en/stock/item), [Sales Order](https://erpnext.com/docs/user/manual/en/selling/sales-order)
 
-**Note**: Use realistic data for your screenshots and gifs, not test customer, test data. Use realistic names and sentences.
+#### Test Company Test User?
+**No!** Use realistic regular human names and data for your screenshots. The company name should be '**Unico Plastics Inc.**' abbreviation = 'UP'.
 
-**Note:** Ensure your screenshots are clean and there's no cut off text.
+#### How to take screenshots?
+
+Ensure your screenshots are clean and there's no cut off text.
 For pointing out/highlighting buttons/areas use a sharp edged red box around it with the default red color on macOS #EE0000. Preferably use markdown style for linking images, it's just simpler: `![Image caption goes here](image path goes here)`.
 
-> For screenshots/GIFs **Ensure** that you show the navigation part on the top left so that new users can quickly understand where the page is. Crop the screenshot so that there is only little padding width-wise, refer the item page above.
+> For screenshots/GIFs **Ensure** that you show the navigation part on the top left so that new users can quickly understand where the page is. Crop the screenshot so that there is only little padding width-wise, refer the [Item page](https://erpnext.com/docs/user/manual/en/stock/item).
