@@ -4,18 +4,20 @@ Overall Maintainer: Nabin Hait (nabin@erpnext.com)
 
 | Module            | Maintainer                   | Github | Contact Details        |
 |-------------------|------------------------------|----------|------------------------|
-| Accounting | Nabin Hait | [@nabinhait](https://github.com/nabinhait)    | nabin@erpnext.com |
+| Framework         | Suraj Shetty | [@surajshetty3416](https://github.com/surajshetty3416)    | suraj@erpnext.com |
+|                   | Prssanna Desai | [@prssanna](https://github.com/prssanna) | prssanna@erpnext.com    |
+| Accounting | Deepesh Garg | [@deepeshgarg007](https://github.com/deepeshgarg007)    | deepesh@erpnext.com |
+|                   | Saqib Ansari | [@nextchamp-saqib](https://github.com/nextchamp-saqib) | saqib@erpnext.com    |
 |                   | Pawan Mehta | [@PawanMeh](https://github.com/PawanMeh) | pawan@openetech.com    |
-| Inventory         | Nabin Hait  | [@nabinhait](https://github.com/nabinhait)  | nabin@erpnext.com      |
-|                   | Rohit Waghchaure | [@rohitwaghchaure](https://github.com/rohitwaghchaure) | rohit@erpnext.com |
+| Inventory         | Marica D'souza  | [@marination](https://github.com/marination)  | marica@erpnext.com      |
 | Manufacturing     | Rohit Waghchaure | [@rohitwaghchaure](https://github.com/rohitwaghchaure) | rohit@erpnext.com |
-|                   | Rushabh Mehta | [@rmehta](https://github.com/rmehta) | rushabh@erpnext.com    |
-| HRMS              | Nabin Hait  | [@nabinhait](https://github.com/nabinhait)  | nabin@erpnext.com      |
+| HRMS              | Anurag Mishra  | [@Anurag810](https://github.com/Anurag810)  | anurag@erpnext.com      |
+| Support + Projects | Himanshu Warekar  | [@](https://github.com/hrwX)  | himanshu@erpnext.com      |
 |                   | Pawan Mehta | [@PawanMeh](https://github.com/PawanMeh) | pawan@openetech.com    |
 | Healthcare        | Anoop Kurungadam | [@akurungadam](https://github.com/akurungadam) | anoop@earthianslive.com |
 |                   | Jamsheer PP| [@pjamsheer](https://github.com/pjamsheer) | jamsheer@earthianslive.com |
 | Education         | Shivam Mishra | [@scmmishra](https://github.com/scmmishra) | shivam@erpnext.com     |
-| CRM               | Umair Sayed | [@umairsy](https://github.com/umairsy)  | umair@erpnext.com      |
+| CRM               | Pranav Nachnekar | [@0Pranav](https://github.com/0Pranav)  | pranav@erpnext.com      |
 | Agriculture       | please list | please list  | please-list@erpnext.com      |
 
 
