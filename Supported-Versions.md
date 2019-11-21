@@ -6,8 +6,8 @@ Here is the support plan for major versions that are being supported now:
 
 ```
 Version 10: End of 2021            branch: v10.x.x
-Version 11: End of 2022            branch: master   
-Version 12: Not yet released       branch: develop
+Version 11: End of 2022            branch: version-11
+Version 12: End of 2023            branch: version-12
 ```
 
 Note: Fixes to Version 10 will not automatically be merged in Version 11, and so on.
