@@ -5,8 +5,8 @@ Before you send a pull request, make sure to read the [Contribution Guide](https
 As of November 2019. Here are the branches where you need to send pull requests:
 
 ```
-Version           Branch             		Type of PR
--------           ------             		-----------
+Version           Branch             		    Type of PR
+-------           ------             		    -----------
 10                v10.x.x                       bugfixes only
 11                version-11-hotfix             bugfixes only
 12                version-12-hotfix             bugfixes only
