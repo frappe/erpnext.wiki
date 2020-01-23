@@ -175,9 +175,7 @@ Clicking on the option will take you to the pull request screen where you can wr
 
 Here, do define in brief what changes you have made. Adding images (before and after) do help.
 
-<b>Note:</b>In case of translations, it would be great if they can be verified by another user or someone on the forum. This will help us deliver a better experience to users worldwide
 
-And voila! You have made a contribution to ERPNext!
 
 
 
