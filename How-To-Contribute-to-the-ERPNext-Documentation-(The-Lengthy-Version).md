@@ -122,6 +122,8 @@ When adding a new page, make sure to add the title in the index.txt file. This w
 
 In the same manner, when adding the documentation for a module (like how Accounting is), make sure to add the index.md page, which is the basic introduction of the module which will again the index.txt for the individual pages/topics under the same.
 
+**Note:** For the formatting of the documentation pages, go through [this page](https://github.com/frappe/erpnext/wiki/Page-format-for-ERPNext-docs)
+
 If you're adding any new images, you add them in the docs/assets directory which has a folder for each module.
 
 Once this is done, you can review your changes by refreshing the documentation page on your browser.
