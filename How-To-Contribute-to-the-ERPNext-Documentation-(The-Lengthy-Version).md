@@ -151,7 +151,7 @@ Once these changes are committed, you are near to making a pull request, the fin
 
 Now that the changes have been saved, it is time to push it to your remote repository on GitHub. We will use a simple git push command for the same:
 
-`git push https://github.com/myaccount/erpnext_com branch-name` 
+`git push https://github.com/myaccount/erpnext_documentation branch-name` 
 
 <b>Note:</b> You can also create a new remote name instead of writing down the full address. Refer <a href="https://help.github.com/articles/adding-a-remote/">this</a> link for more information.
 
