@@ -42,7 +42,7 @@ You can do this by simply clicking on the link saying <i>Improve this page</i>
 ![ERPNext Documentation](https://i.imgur.com/9r03wot.png)
 
 
-The alternative, you can go directly to the GitHub repo where the documentation is hosted: https://github.com/frappe/ernpext_com
+The alternative, you can go directly to the GitHub repo where the documentation is hosted: https://github.com/frappe/erpnext_documentation
 
 ### 2. Edit the page 
 
