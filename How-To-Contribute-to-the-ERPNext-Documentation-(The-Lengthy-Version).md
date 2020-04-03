@@ -6,7 +6,7 @@ This is a short guide outlining the steps for contributing to the ERPNext docume
 
 ### 1. Frappe
 
-Just like <a href="https://github.com/frappe/erpnext">ERPNext</a>, the <a href="https://erpnext.com" target="_blank">erpnext website</a> is a <a href="https://github.com/frappe/frappe">Frappe</a> app. We will be installing the app just like ERPNext on a bench site. This will be used to visually review the changes made to the docs.
+Just like <a href="https://github.com/frappe/erpnext">ERPNext</a>, the <a href="https://docs.erpnext.com" target="_blank">erpnext docs website</a> is a <a href="https://github.com/frappe/frappe">Frappe</a> app. We will be installing the app just like ERPNext on a bench site. This will be used to visually review the changes made to the docs.
 
 In case of a Mac or Linux OS, you can setup Frappe on your laptop/PC by following  <a href="https://github.com/frappe/frappe/wiki#installation" target="_blank">these guides</a>. In the case of a Windows machine, you can use a VM to install Frappe.
 
@@ -22,7 +22,7 @@ The source code of ERPNext is hosted on GitHub, a hosting service using the Git 
 
 Learning markdown is pretty easy and you may have used it unknowingly when formatting messages on <a href="https://faq.whatsapp.com/en/android/26000002/">Whatsapp</a> or on the <a href="https://discuss.erpnext.com">forum</a>.
 
-### 4. Creating your own fork of the ERPNext_com application
+### 4. Creating your own fork of the ERPNext Documentation application
 
 Getting into jargon, think of a fork as your copy of the application. The fork will be created on your GitHub profile/account just like mine is. This will be referred to as <i>your fork</i> or <i>remote</i> from hereafter.
 
@@ -30,7 +30,7 @@ Okay, now since we're pretty much done with the pre-requisites, let's start cont
 
 ## Editing Docs on GitHub
 
-This method is to be used <b>strictly<b> in the case of editing the text of a particular page like say, adding more sentences or paragraph, fixing spelling mistakes, fixing the link of an image or webpage, add a missing link in the index etc.
+This method is to be used <b>strictly<b> in the case of editing the text of a particular page like say, adding more sentences or paragraphs, fixing spelling mistakes, fixing the link of an image or webpage, add a missing link in the index, etc.
 
 This cannot be used when you need to add a new page or a new image.
 
@@ -70,7 +70,7 @@ Following are the steps to make changes in the documentation locally:
 
 Run the following commands in your frappe-bench folder via terminal:
 
-To check if the erpnext website app is present in your apps folder type `ls apps`
+To check if the docs app is present in your apps folder type `ls apps`
 
 The response should look like following (view will change depending on the OS):
 
@@ -78,7 +78,7 @@ The response should look like following (view will change depending on the OS):
 
 If you do not see **erpnext_com** anywhere, you can call it simply by the following command:
 
-`bench get-app https://github.com/frappe/erpnext_com`
+`bench get-app https://github.com/frappe/erpnext_documentation`
 
 This will download the erpnext_com app within your apps folder.
 
@@ -106,11 +106,15 @@ Congratulations. You are now running the erpnext website on your local bench!
 
 For beginning to edit the docs, it is best to create a separate branch where these changes are made. You can learn more about Git Branches <a href="https://git-scm.com/book/en/v1/Git-Branching-What-a-Branch-Is">here</a>. When you create a separate branch, any changes made here will not affect the master (or main) branch.
 
-To create new branch, follow the following steps: <br>
+To create a new branch, follow the following steps: <br>
 
-`cd apps/erpnext_com` This will take you to the erpnext_com directory from frappe-bench <br>
+`cd apps/erpnext_documentation` This will take you to the documentation app directory from frappe-bench <br>
 `git branch branch-name` Creating a new branch <br>
 `git checkout branch-name` Switch to new-branch from master branch <br>
+
+Or, if you want to do it in one go:
+
+`git checkout -b branch-name`
 
 The next step is to edit the .md files. You can use any code editor available online such as VS Code, Atom, Sublime Text, or Vim. 
 
