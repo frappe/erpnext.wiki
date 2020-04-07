@@ -8,7 +8,7 @@ This is a short guide outlining the steps for contributing to the ERPNext docume
 
 Just like <a href="https://github.com/frappe/erpnext">ERPNext</a>, the <a href="https://docs.erpnext.com" target="_blank">erpnext docs website</a> is a <a href="https://github.com/frappe/frappe">Frappe</a> app. We will be installing the app just like ERPNext on a bench site. This will be used to visually review the changes made to the docs.
 
-In case of a Mac or Linux OS, you can setup Frappe on your laptop/PC by following  <a href="https://github.com/frappe/frappe/wiki#installation" target="_blank">these guides</a>. In the case of a Windows machine, you can use a VM to install Frappe.
+In case of a Mac or Linux OS, you can setup Frappe on your laptop/PC by following  <a href="https://frappe.io/docs/user/en/installation" target="_blank">these guides</a>. In the case of a Windows machine, you can use a VM to install Frappe.
 
 ### 2. Git
 
@@ -22,9 +22,15 @@ The source code of ERPNext is hosted on GitHub, a hosting service using the Git 
 
 Learning markdown is pretty easy and you may have used it unknowingly when formatting messages on <a href="https://faq.whatsapp.com/en/android/26000002/">Whatsapp</a> or on the <a href="https://discuss.erpnext.com">forum</a>.
 
+To know how to write/format in markdown, you can always refer to a [cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
 ### 4. Creating your own fork of the ERPNext Documentation application
 
 Getting into jargon, think of a fork as your copy of the application. The fork will be created on your GitHub profile/account just like mine is. This will be referred to as <i>your fork</i> or <i>remote</i> from hereafter.
+
+To create a fork, simply go to the documentation repo, and click on the fork option:
+
+
 
 Okay, now since we're pretty much done with the pre-requisites, let's start contributing some docs!
 
