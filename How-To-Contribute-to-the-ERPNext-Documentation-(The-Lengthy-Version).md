@@ -91,8 +91,8 @@ In the same manner, we will download the frappe_theme app which contains the the
 Our next step is to simply create a new site and install both apps on them. First, we need to start bench in a different tab of the terminal with `bench start`. Coming back to the previous tab run the following commands to create a new site and install the apps on the same.
 
 `bench new-site site-name` <br>
-`bench --site site-name install-app erpnext_documentation` <br>
 `bench --site site-name install-app frappe_theme` <br>
+`bench --site site-name install-app erpnext_documentation` <br>
 
 You can go to your hosts file to add the new site name to the same. Refer to <a href="https://github.com/frappe/frappe/wiki/The-Hitchhiker%27s-Guide-to-Installing-Frapp%C3%A9-on-Linux-OS/_edit#site-based-multi-tenancy" target="_blank">this</a> link for the same.
 
