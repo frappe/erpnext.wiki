@@ -66,7 +66,7 @@ And there you go. You have raised a pull request to make changes to the document
 
 Following are the steps to make changes in the documentation locally:
 
-### 1. Download the ERPNext_com App
+### 1. Download the Documentation App
 
 Run the following commands in your frappe-bench folder via terminal:
 
@@ -76,11 +76,11 @@ The response should look like following (view will change depending on the OS):
 
 <img src="https://i.imgur.com/dogs6tu.png" alt="ERPNext Documentation"> 
 
-If you do not see **erpnext_com** anywhere, you can call it simply by the following command:
+If you do not see **erpnext_documentation** anywhere, you can call it simply by the following command:
 
 `bench get-app https://github.com/frappe/erpnext_documentation`
 
-This will download the erpnext_com app within your apps folder.
+This will download the erpnext_documentation app within your apps folder.
 
 In the same manner, we will download the frappe_theme app which contains the theming of the website.
 
@@ -91,7 +91,7 @@ In the same manner, we will download the frappe_theme app which contains the the
 Our next step is to simply create a new site and install both apps on them. First, we need to start bench in a different tab of the terminal with `bench start`. Coming back to the previous tab run the following commands to create a new site and install the apps on the same.
 
 `bench new-site site-name` <br>
-`bench --site site-name install-app erpnext_com` <br>
+`bench --site site-name install-app erpnext_documentation` <br>
 `bench --site site-name install-app frappe_theme` <br>
 
 You can go to your hosts file to add the new site name to the same. Refer to <a href="https://github.com/frappe/frappe/wiki/The-Hitchhiker%27s-Guide-to-Installing-Frapp%C3%A9-on-Linux-OS/_edit#site-based-multi-tenancy" target="_blank">this</a> link for the same.
@@ -140,7 +140,7 @@ Once this is done, you can review your changes by refreshing the documentation p
 
 ### 4. Commit Changes
 
-Once the changes are made and you are satisfied with the same, you need to commit those changes. Run these commands in the erpnext_com app folder:
+Once the changes are made and you are satisfied with the same, you need to commit those changes. Run these commands in the erpnext_documentation app folder:
 
 `git add .` Preparing modified file for commit<br>
 `git commit -m 'enter commit message here'` Commit the changes. Save in local repository<br>
