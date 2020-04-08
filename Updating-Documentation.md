@@ -5,7 +5,7 @@ ERPNext / Frappe documentation can be maintained in both markdown or HTML. See t
 ### Documentation Sources
 
 1. Frappe: https://github.com/frappe/frappe_io/tree/master/frappe_io/www/docs/user
-2. ERPNext: https://github.com/erpnext/foundation/tree/master/foundation/www/docs/user
+2. ERPNext: https://github.com/frappe/erpnext_documentation/tree/master/erpnext_documentation/www/docs/user
 
 To update the documentation, directly send a pull request on these pages.
 
@@ -55,7 +55,7 @@ To add sidebar, add a file `_sidebar.json` in the folder of the page. Example:
 
 ### Prev, Next and Index
 
-If you want to includes links for previous / next or index, add `{index}`, `{prev}` or `{next}` in your markdown page.
+If you want to includes links for previous/next or index, add `{index}`, `{prev}` or `{next}` in your markdown page.
 
 ### Add Breadcrumbs
 
