@@ -30,7 +30,7 @@ Getting into jargon, think of a fork as your copy of the application. The fork w
 
 To create a fork, simply go to the documentation repo, and click on the fork option:
 
-
+<img src="https://i.imgur.com/dCHiP6B.png" alt="Forking repo">
 
 Okay, now since we're pretty much done with the pre-requisites, let's start contributing some docs!
 
@@ -45,7 +45,7 @@ This cannot be used when you need to add a new page or a new image.
 You can do this by simply clicking on the link saying <i>Improve this page</i>
 
 
-![ERPNext Documentation](https://i.imgur.com/9r03wot.png)
+![ERPNext Documentation - Locating the page](https://i.imgur.com/lCVDmIP.png)
 
 
 The alternative, you can go directly to the GitHub repo where the documentation is hosted: https://github.com/frappe/erpnext_documentation
@@ -54,9 +54,9 @@ The alternative, you can go directly to the GitHub repo where the documentation 
 
 After clicking the link, you will be taken to the specific page on GitHub which you can edit by clicking on the Pencil icon:
 
-<img src="https://i.imgur.com/G4L7me6.png" alt="ERPNext Documentation"/>
+<img src="https://i.imgur.com/8cldIcH.png" alt="ERPNext Documentation - editing on Github"/>
 
-<img src="https://i.imgur.com/rxLn3cm.png" alt="ERPNext Documentation"/>
+<img src="https://i.imgur.com/SxnCp8T.png" alt="ERPNext Documentation - editing on Github"/>
 
 **PS:** Make sure to follow the [format](https://github.com/frappe/erpnext/wiki/Page-format-for-ERPNext-docs) for writing the documentation!
 
@@ -64,11 +64,13 @@ After clicking the link, you will be taken to the specific page on GitHub which 
 
 Once the changes have been made, click on the green button at the very bottom saying <i>Propose File Change</i> and raise a pull request.
 
-<img src="https://i.imgur.com/DgD095Y.png" alt="ERPNext Documentation"/>
+<img src="https://i.imgur.com/DgD095Y.png" alt="ERPNext Documentation - Raising PR"/>
 
 And there you go. You have raised a pull request to make changes to the documentation!
 
 ## Making Changes to Files Locally
+
+**Note:** You should have [Bench](https://frappe.io/docs/user/en/installation) installed locally for this.
 
 Following are the steps to make changes in the documentation locally:
 
@@ -80,7 +82,7 @@ To check if the docs app is present in your apps folder type `ls apps`
 
 The response should look like following (view will change depending on the OS):
 
-<img src="https://i.imgur.com/dogs6tu.png" alt="ERPNext Documentation"> 
+<img src="https://i.imgur.com/NFxOWWw.png" alt="ERPNext Documentation"> 
 
 If you do not see **erpnext_documentation** anywhere, you can call it simply by the following command:
 
@@ -106,7 +108,7 @@ Go to your browser and visit the new site created by typing the site name in the
 
 Congratulations. You are now running the erpnext website on your local bench!
 
-<img src="https://i.imgur.com/xacuhqu.png" alt="ERPNext Foundation Website">
+<img src="https://i.imgur.com/WV6sciw.png" alt="ERPNext Documenttion Website">
 
 ### 3. Edit the docs
 
@@ -138,11 +140,11 @@ If you're adding any new images, you add them in the docs/assets directory which
 
 Once this is done, you can review your changes by refreshing the documentation page on your browser.
 
-<b>Note:</b>Be sure to add the following to your common_site_config.json/site_config.json file so the changes are loaded immediately and you do not have to restart bench for viewing the changes:
+<b>Note:</b>Be sure to add the following to your common_site_config.json fie located under sites folder so the changes are loaded immediately and you do not have to restart bench for viewing the changes:
 
 `"disable_website_cache": 1,` <br>
 `"developer_mode": 1,` <br>
-</br>
+<br>
 
 ### 4. Commit Changes
 
@@ -171,7 +173,7 @@ This warning will show up only when making changes and pushing the changes for t
 
 Once these changes have been pushed to the remote, you will see a green button (saying Compare & Pull Request) on your remote's page to make a pull request:
 
-<img src="https://i.imgur.com/h7NUr4m.png" alt="Making pull request"/>
+<img src="https://i.imgur.com/EBKdE6H.png" alt="Making pull request"/>
 
 Clicking on the option will take you to the pull request screen where you can write the description for the same.
 
@@ -185,7 +187,7 @@ And voila! You have made a contribution to ERPNext!
 
 Once these changes have been pushed to the remote, you will see a green button (saying Compare & Pull Request) on your remote's page to make a pull request:
 
-<img src="https://i.imgur.com/h7NUr4m.png" alt="Making pull request"/>
+<img src="https://i.imgur.com/A3gAAsb.png" alt="Making pull request"/>
 
 Clicking on the option will take you to the pull request screen where you can write the description for the same.
 
