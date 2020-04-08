@@ -13,11 +13,11 @@ To update the documentation, directly send a pull request on these pages.
 
 For ERPNext:
 
-You can add images in the `/assets/img` folder of the foundation app and use it via the path `/assets/img/` in your page.
+You can add images in the `/assets/img` folder of the documentation app and use it via the path `/assets/img/` in your page.
 
 ### In-app help
 
-ERPNext also offers in-app help, this is also served via the sources for the web documentation. Since both `frappe_io` and `foundation` are frappe apps, they can be setup in any bench that wants to serve local documentation.
+ERPNext also offers in-app help, this is also served via the sources for the web documentation. Since both `frappe_io` and `erpnxt_documentation` are frappe apps, they can be setup in any bench that wants to serve local documentation.
 
 ### Adding sidebar
 
