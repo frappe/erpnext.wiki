@@ -161,6 +161,12 @@ Now that the changes have been saved, it is time to push it to your remote repos
 
 <b>Note:</b> You can also create a new remote name instead of writing down the full address. Refer <a href="https://help.github.com/articles/adding-a-remote/">this</a> link for more information.
 
+Also, if you are getting an error saying something like: <i>"! [remote rejected] master -> master (shallow update not allowed)"</i> run the following command and then push again:
+
+`git fetch --unshallow https://github.com/frappe/erpnext_documentation`
+
+This warning will show up only when making changes and pushing the changes for the first time.
+
 ### 6. Making the Pull Request
 
 Once these changes have been pushed to the remote, you will see a green button (saying Compare & Pull Request) on your remote's page to make a pull request:
