@@ -173,6 +173,8 @@ This warning will show up only when making changes and pushing the changes for t
 
 Once these changes have been pushed to the remote, you will see a green button (saying Compare & Pull Request) on your remote's page to make a pull request:
 
+<img src="https://i.imgur.com/SBeUwta.png" alt="Compare and Pull request">
+
 <img src="https://i.imgur.com/A3gAAsb.png" alt="Making pull request"/>
 
 Clicking on the option will take you to the pull request screen where you can write the description for the same.
