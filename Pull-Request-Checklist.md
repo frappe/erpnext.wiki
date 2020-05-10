@@ -43,19 +43,19 @@ If your change involves user experience, add a screenshot/narration/animated GIF
 
 ### All business logic and validations must be on the server-side
 
-If you are adding calculations or validations in your feature, they must also be on the server-side due, for API users, and for security.
+If you are adding calculations or validations in your feature, they must also be on the server-side, for API users, and security.
 
 If your contribution has a server-side change, tests must be added via on server-side
 
 ### Documentation
 
-Pull request must involve updating necessary documentation. Please include the link to your documentation fix in the body of your pull request.
+Pull requests must involve updating the necessary documentation. Please include the link to your documentation fix in the body of your pull request.
 
 - [Documentation Guidelines](https://github.com/frappe/erpnext/wiki/Updating-Documentation)
 
 ### Explanation
 
-Include a detailed explanation for your changes, with before and after screenshots. If there is a design change, explain the use case and why this suggested change is better. If you are including a new library or replacing one, please give sufficient reference of why the suggested library is better.
+Include a detailed explanation for your changes, with before and after screenshots. If there is a design change, explain the use case and why this suggested change is better. If you are including a new library or replacing one, please give sufficient reference to why the suggested library is better.
 
 ### Demo Script 
 
@@ -71,5 +71,6 @@ If your design involves schema change then you must include patches that update 
 
 For bug and security fixes, parallel pull requests must be sent to all [supported versions](https://github.com/frappe/erpnext/wiki/Supported-Versions). This is because older branches are no longer merged with newer branches since they have diverged to a significant level.
 
-For example, if you fix a bug in v11 (`hotfix` branch), then you must also cherry-pick the commit and send another pull request on `develop` branch.
+For example, if you fix a bug in v11 (`hotfix` branch), then you must also cherry-pick the commit and send another pull request on the `develop` branch.
 
+Note: It is better to send backport pull request once your main pull request gets approved.
