@@ -60,3 +60,7 @@ If you want to includes links for previous/next or index, add `{index}`, `{prev}
 ### Add Breadcrumbs
 
 To add a [breadcrumb](https://www.smashingmagazine.com/2009/03/breadcrumbs-in-web-design-examples-and-best-practices/) to your page, simply add `<!-- add breadcrumbs -->` to the top of your manual page
+
+### Page format for ERPNext docs
+
+The recommended Format for ERPNext docs can be [here](https://github.com/frappe/erpnext/wiki/Page-format-for-ERPNext-docs).
