@@ -13,6 +13,19 @@ Version           Branch             		    Type of PR
 13                develop                       bugfixes and new features
 ```
 
+### Pull Request Titles and Commit Messages
+
+We follow [Conventional commits](https://www.conventionalcommits.org/en/v1.0.0/) and a status check evaluates your PR title and the commit messages. If commits don't follow the conventional commits specification, the PR, if it follows the same will be squashed. 
+
+Template for commit messages which can be extended for PR titles as well:
+```
+<type>[optional scope]: <description>
+
+[optional body]
+
+[optional footer(s)] 
+```
+
 ### Test Cases
 
 Important to add test cases, even if its a very simple one that just calls the function.
