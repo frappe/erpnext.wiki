@@ -4,7 +4,7 @@ ERPNext / Frappe documentation can be maintained in both markdown or HTML. See t
 
 ### Documentation Sources
 
-1. Frappe: https://github.com/frappe/frappe_io/tree/master/frappe_io/www/docs/user
+1. Frappe: https://github.com/frappe/frappe_docs
 2. ERPNext: https://github.com/frappe/erpnext_documentation/tree/master/erpnext_documentation/www/docs/user
 
 To update the documentation, directly send a pull request on these pages.
@@ -17,7 +17,7 @@ You can add images in the `/assets/img` folder of the documentation app and use 
 
 ### In-app help
 
-ERPNext also offers in-app help, this is also served via the sources for the web documentation. Since both `frappe_io` and `erpnxt_documentation` are frappe apps, they can be setup in any bench that wants to serve local documentation.
+ERPNext also offers in-app help, this is also served via the sources for the web documentation. Since both `frappe_docs` and `erpnext_documentation` are frappe apps, they can be setup in any bench that wants to serve local documentation.
 
 ### Adding sidebar
 
