@@ -25,6 +25,7 @@ Template for commit messages which can be extended for PR titles as well:
 
 [optional footer(s)] 
 ```
+[Commit type reference](https://github.com/pvdlg/conventional-commit-types#commit-types)
 
 ### Test Cases
 
