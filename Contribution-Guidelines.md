@@ -22,16 +22,4 @@ Please read the following guidelines carefully when contributing:
 1. [Supported Versions](https://github.com/frappe/erpnext/wiki/Supported-Versions)
 1. [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0-beta.2/#summary)
 
-### Feedback Policy
-
-We will strive for a "Zero Pull Request Pending" policy, inspired by "Zero Inbox". This means, that if the pull request is good, it will be merged within a day and if it does not meet the requirements, it will be closed.
-
-#### What if my Pull Request is closed?
-
-Don't worry, fix the problem and re-open it!
-
-#### Why do we follow this policy?
-
-This is because ERPNext is at a stage where it is being used by thousands of companies and introducing breaking changes can be harmful for everyone. Also, we do not want to stop the speed of contributions and the best way to encourage contributors is to give fast feedback.
-
 Happy contributing!
