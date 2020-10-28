@@ -47,5 +47,8 @@ If your contribution is very significant, don't hesitate to @-tag or ask a maint
 
 [Here is the list of module maintainers you can contact when you have your proposal ready](https://github.com/frappe/erpnext/wiki/Module-Maintainers)
 
+
+> Note: Contributions including Style only and Requirements update fixes will not be directly entertained. Raise an Issue explaining it's a necessity in order for it to be considered. Refrain from changing styles for the whole file as it renders `git blame` useless or makes it harder to debug issues.   
+
 _Example: [#13384 [Enhancement] Work Order Material Consumption](https://github.com/frappe/erpnext/pull/13384)_
 
