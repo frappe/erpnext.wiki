@@ -34,29 +34,12 @@ Only documents that represent things that have names in the real world should ha
 
 ### 9. All documents must have a dashboard or contextual links
 
-No piece of information lives by itself, it is always connected to some other piece of information. Having contextual navigation makes it easier for the user to comprehend how this document lives in context to other documents. A dashboard can be added by making a `_dashboard.py` file in the doctype folder
-
-Example: Dashboard for holiday list
-
-```py
-def get_data():
-	return {
-		'fieldname': 'holiday_list',
-		'non_standard_fieldnames': {
-			'Company': 'default_holiday_list',
-			'Leave Period': 'optional_holiday_list'
-		},
-		'transactions': [
-			{
-				'items': ['Company', 'Employee', 'Workstation'],
-			},
-			{
-				'items': ['Leave Period', 'Shift Type']
-			}
-		]
-	}
-```
+No piece of information lives by itself, it is always connected to some other piece of information. Having contextual navigation makes it easier for the user to comprehend how this document lives in context to other documents. A dashboard can be added by setting "Document Links" in the DocType.
 
 ### 10. Avoid adding field descriptions unless necessary
 
 Make field and section labels and titles as self explanatory as possible. Descriptions are additional UI that clutter the form and should be used very rarely to give additional information about the field.
+
+### 11. Positioning of "Enabled" or "Disable"
+
+If the form has an "Enabled" or "Disabled" field, it must be in the last field in the first column of the first section.
