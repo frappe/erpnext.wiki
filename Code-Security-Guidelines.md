@@ -53,6 +53,7 @@ This looks like a simple helper at first, but it allows a user to create **any**
 You can use a combination of `frappe.only_for` method to restrict the method to System Managers and some manual checks. For e.g.,
 
 ```
+@frappe.whitelist()
 def create_document(values):
   frappe.only_for('System User')
   
