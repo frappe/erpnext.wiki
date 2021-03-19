@@ -42,6 +42,7 @@ Let's say you have created an API method `create_document`:
 
 **api.py**
 ```
+@frappe.whitelist()
 def create_document(values):
   doc = frappe.get_doc(values).insert(ignore_permissions=True)
   return doc
