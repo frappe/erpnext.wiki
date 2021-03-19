@@ -18,6 +18,7 @@ Please read the following guidelines carefully when contributing:
 1. [Integration Design Guidelines](https://github.com/frappe/erpnext/wiki/Designing-Integrations)
 1. [Updating Documentation](https://github.com/frappe/erpnext/wiki/Updating-Documentation)
 1. [Coding Standards](https://github.com/frappe/erpnext/wiki/Coding-Standards)
+1. [Code Security Guidelines](https://github.com/frappe/erpnext/wiki/Code-Security-Guidelines)
 1. [Pull Request Checklist](https://github.com/frappe/erpnext/wiki/Pull-Request-Checklist)
 1. [Supported Versions](https://github.com/frappe/erpnext/wiki/Supported-Versions)
 1. [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0-beta.2/#summary)
