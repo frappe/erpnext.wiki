@@ -26,13 +26,35 @@ Don't use `.format` to substitute variables.
 result = frappe.db.sql('select first_name from tabUser where name="{}"'.format(user))
 ```
 
-Pass variables to the `sql` method as a second parameter and they will be automatically sanitised and quoted.
+Pass variables to the `sql` method as a second parameter and they will be automatically sanitized and quoted.
 
 ```py
 result = frappe.db.sql('select first_name from tabUser where name=%s', [user])
 ```
 
-If for some reason, you have to use `.format` to build your queries, make sure to sanitise your variables using `frappe.db.escape`.
+You can also use named variables and pass them as a dictionary:
+
+```py
+accounting_periods = frappe.db.sql("""
+	SELECT
+		ap.name as name
+	FROM
+		`tabAccounting Period` ap,
+		`tabClosed Document` cd
+	WHERE
+		ap.name = cd.parent
+		AND ap.company = %(company)s
+		AND cd.closed = 1
+		AND cd.document_type = %(voucher_type)s
+		AND %(date)s between ap.start_date and ap.end_date
+	""", {
+		'date': posting_date,
+		'company': company,
+		'voucher_type': voucher_type
+	})
+```
+
+If for some reason, you have to use `.format` to build your queries, make sure to sanitize your variables using `frappe.db.escape`.
 
 ```py
 result = frappe.db.sql('select first_name from tabUser where name={}'.format(frappe.db.escape(user)))
