@@ -4,6 +4,7 @@
 
 - [Contribution Guidelines](https://github.com/frappe/erpnext/wiki/Contribution-Guidelines)
 - [Issue Guidelines](https://github.com/frappe/erpnext/wiki/Issue-Guidelines)
+- [Code Security Guidelines](https://github.com/frappe/erpnext/wiki/Code-Security-Guidelines)
 - [Performance Tuning](https://github.com/frappe/erpnext/wiki/ERPNext-Performance-Tuning)
 - [Home](Home)
 - [Pages](https://github.com/frappe/erpnext/wiki/_pages)
