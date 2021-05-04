@@ -5,10 +5,10 @@ For contributors, this means that separate pull requests for bug fixes and secur
 Here is the support plan for major versions that are being supported now:
 
 ```
-Version 10: End of 2021            branch: v10.x.x
-Version 11: End of 2022            branch: version-11
-Version 12: End of 2023            branch: version-12
-Version 13: End of 2024            branch: develop
+Version 11: End of 2021            branch: version-11
+Version 12: End of 2022            branch: version-12
+Version 13: End of 2023            branch: version-13
+Version 14: End of 2024            branch: develop
 ```
 
-Note: Fixes to Version 10 will not automatically be merged in Version 11, and so on.
+Note: Fixes to Version 11 will not automatically be merged in Version 12, and so on.
