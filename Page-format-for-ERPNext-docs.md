@@ -85,9 +85,20 @@ A page would usually contain only three main sections, 1. Prerequisites 2. How t
 > Examples for reference: [Item](https://erpnext.com/docs/user/manual/en/stock/item), [Sales Order](https://erpnext.com/docs/user/manual/en/selling/sales-order)
 
 #### Test Company Test User?
-**No!** Use realistic regular human names and data for your screenshots. The company name should be '**Unico Plastics Inc.**' abbreviation = 'UP'. Below is the logo.
-
+**No!** 
+Use realistic regular human names and data for your screenshots. 
+The company name should be '**Unico Plastics Inc.**' abbreviation = 'UP'. Below is the logo.
 ![Unico_logo](https://user-images.githubusercontent.com/11595602/114659415-325ea380-9d11-11eb-9726-56564eee22e2.png)
+Customer names can be as mentioned below.
+* Watson Plastics Inc.
+* Innovative Chemicals Inc.
+* Massive Dynamic Inc.
+* Unique Inc.
+
+Supplier names can be as mentioned below.
+* Kirkland and Watkins Inc.
+* Awesome Plastics Inc.
+
 
 
 
