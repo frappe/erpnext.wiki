@@ -1,5 +1,7 @@
 Naming something is probably the most important decisions that you need to take as a user. Here are some guidelines will selecting names
 
+> "To change this rock into a jewel, you must change its true name. And to do that, my son, even to so small a scrap of the world, is to change the world" - Wizard of Earthsea
+
 ### General Guidelines
 
 1. Naming should be something that is used in common language. There are legacy ERP systems that have a specific naming style, we should constantly keep away from those styles, going with a more simple naming style. Shopify is a great example of how to name things. For example, in legacy ERP systems, a Purchase Receipt is called as "Goods Receipt Note".
