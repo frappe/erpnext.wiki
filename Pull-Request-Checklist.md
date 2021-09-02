@@ -105,3 +105,4 @@ This will configure a git pre-commit hook which will ensure that your changes pa
 Current checks:
 - Flake8 (correctness)
 - Whitespace trimming (style)
+- isort for autosorting imports (style)
