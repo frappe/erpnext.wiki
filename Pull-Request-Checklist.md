@@ -93,7 +93,7 @@ Note: It is better to send backport pull requests once your main pull request ge
 
 ### Linting
 
-This repository uses https://pre-commit.com/ to ensure that basic code style and correctness requirements are met before merging any PRs. While the suite of linting/formatting tools might keep evolving you just need to install `pre-commit` to get started. It will install and configure the required tools.  
+This repository uses [pre-commit](https://pre-commit.com/) to ensure that basic code style and correctness requirements are met before merging any PRs. While the suite of linting/formatting tools might keep evolving you just need to install `pre-commit` to get started. It will install and configure the required tools.  
 
 - `$ python -m pip install install pre-commit`
 - `$ pre-commit install` (from ERPNext repository folder)
