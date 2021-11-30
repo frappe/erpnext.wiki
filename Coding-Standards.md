@@ -15,16 +15,16 @@ As Steve Mcconnell and Bob Martin say (two pretty good references on coding best
 
 ### Use simple indenting
 
-The ERPNext and Frappe Project uses tabs (I know and we are sorry, but its too much effort to change it now and we don't want to lose the history). The indentation must be consistent whether you are writing Javascript or Python. Multi-line strings or expressions must also be consistently indented, not hanging like a bee hive at the end of the line. We just think the code looks a lot more stable that way.
+The ERPNext and Frappe Project uses tabs (I know and we are sorry, but it's too much effort to change it now and we don't want to lose the history). The indentation must be consistent whether you are writing Javascript or Python. Multi-line strings or expressions must also be consistently indented, not hanging like a beehive at the end of the line. We just think the code looks a lot more stable that way.
 
-This is wrong:
+You may want to write a SQL for fetching some data from the `tabItem` table. Your first preference should be to use the Frappe query builder (`frappe.qb`, `frappe.get_all`) or the Database APIs (`frappe.db.get_value`), but for the sake of this example we'll use raw SQL:
 
 ```py
 frappe.db.sql("""select item_name, description, default_warehouse from tabItem 
                                     where disabled = 0""")              
 ```
 
-This is better:
+The above query works, but we prefer:
 
 ```py
 frappe.db.sql("""SELECT 
@@ -34,6 +34,36 @@ frappe.db.sql("""SELECT
     WHERE
         disabled = 0""")              
 ```
+
+While writing queries using the query builder (`frappe.qb`), we like [Black](https://github.com/psf/black)'s formatting for the same.
+
+
+```python
+used_in = (frappe.qb
+			.from_(doctype)
+			.select(doctype.name)
+			.where(doctype.autoname.like(Concat(prefix,".%")))
+			.where(doctype.name != name)
+			).run()
+```
+
+So, although the above query is valid and simply works, we prefer writing queries the following way:
+
+```python
+# brackets are used while assigning the return value, to result here for instance
+result = (
+	frappe.qb.from_(doctype)
+	.select(doctype.name)
+	.where(doctype.autoname.like(Concat(prefix, ".%")) & doctype.name != name)
+).run()
+
+# we prefer this styling when the return value doesn't need to be preserved
+# specially in case of update/delete queries 
+frappe.qb.from_(doctype).select(doctype.name).where(
+	doctype.autoname.like(Concat(prefix, ".%")) & doctype.name != name
+).run()
+```
+
 
 
 ### Make your SQLs injection proof
