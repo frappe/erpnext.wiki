@@ -8,21 +8,26 @@ Developers who maintain open source also expect that you follow certain guidelin
 
 ### Contribution Guides
 
-Please read the following guidelines carefully when contributing:
+Please read the following guidelines (whichever apply) carefully when contributing. This should be followed in case of bug fixes and patches, yes, even typos ;)
 
 1. [Preparing a Contribution Proposal](https://github.com/frappe/erpnext/wiki/Preparing-a-Contribution-Proposal)
+1. [Coding Standards](https://github.com/frappe/erpnext/wiki/Coding-Standards)
+1. [Pull Request Checklist](https://github.com/frappe/erpnext/wiki/Pull-Request-Checklist)
+1. [Updating Documentation](https://github.com/frappe/erpnext/wiki/Updating-Documentation)
+
+For feature contributions, we write user stories and follow the below guidelines:
+
 1. [Prepare User Stories](https://github.com/frappe/erpnext/wiki/Create-User-Stories)
-1. [Module Maintainers](https://github.com/frappe/erpnext/wiki/Module-Maintainers)
 1. [Naming Guidelines](https://github.com/frappe/erpnext/wiki/Naming-Guidelines)
 1. [Form Design Guidelines](https://github.com/frappe/erpnext/wiki/Form-Design-Guidelines)
 1. [Model Design Guidelines](https://github.com/frappe/erpnext/wiki/Model-Design-Guidelines)
 1. [Integration Design Guidelines](https://github.com/frappe/erpnext/wiki/Designing-Integrations)
-1. [Updating Documentation](https://github.com/frappe/erpnext/wiki/Updating-Documentation)
-1. [Coding Standards](https://github.com/frappe/erpnext/wiki/Coding-Standards)
+
+For further reading:
+
 1. [Code Security Guidelines](https://github.com/frappe/erpnext/wiki/Code-Security-Guidelines)
-1. [Pull Request Checklist](https://github.com/frappe/erpnext/wiki/Pull-Request-Checklist)
 1. [Pull Request Review Guidelines](https://github.com/frappe/frappe/wiki/Pull-Request-Review-Guidelines)
+1. [Module Maintainers](https://github.com/frappe/erpnext/wiki/Module-Maintainers)
 1. [Supported Versions](https://github.com/frappe/erpnext/wiki/Supported-Versions)
-1. [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0-beta.2/#summary)
 
 Happy contributing!
