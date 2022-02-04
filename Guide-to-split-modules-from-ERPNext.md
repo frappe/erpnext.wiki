@@ -14,7 +14,7 @@ Recently we have observed a need for splitting some modules from ERPNext monolit
 
 ## Setting up new app
 
-- Extract the module into a seperate repo using git filter repo.
+- Extract the module into a seperate repo using [git-filter-repo](https://github.com/newren/git-filter-repo).
 - If there is any module specific code that is spread across other modules, clean it up and move to appropriate place in the new repo.
 - Setup hooks.py file to run it as an app in ERPNext.
 - Setup test data so that test suite can pass.
