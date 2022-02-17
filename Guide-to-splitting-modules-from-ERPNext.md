@@ -7,9 +7,10 @@ Recently we have observed a need for splitting some modules from ERPNext monolit
 - Add warning in Frappe/ERPNext that's visible to end user in current version. A bootstrap alert is good enough in most cases. [Example](https://github.com/frappe/erpnext/pull/26701/files#diff-6e5f2e554463c4ef6ca859ea4a1375a58c27f7762da855c53b756f0ceca63eefR22-R23).
 - Add a warning for sysadmins by making an empty patch that just prints warning about module deprecation / removal. You can add more info about migration or make this conditional based on usage. [Example 1](https://github.com/frappe/frappe/blob/develop/frappe/patches/v14_0/drop_data_import_legacy.py), [Example 2](https://github.com/frappe/erpnext/blob/develop/erpnext/patches/v13_0/shopify_deprecation_warning.py).
 - [IMPORTANT] Add a patch in new app for migrating existing data, wherever required.
-- If there are any custom fields in the module, make sure to remove these fields in the patch.
--  Drop all doctypes, releated patches from `develop` branch. Make sure to trace and remove any imports that are present in other files. Ensure that PR conveys the breaking change.
-8. Release notes for next major version should have "BREAKING CHANGES" section first with all the module removals.
+- Each domain/module will have its own setup. In this, new records, custom fields, forms etc might have been created if required. Make sure to remove those records. This can be accomplished by writing a patch.
+-  Drop all doctypes, releated patches from `develop` branch. Make sure to trace and remove any imports that are present in other files. 
+- Ensure that PR conveys the breaking change.
+- Release notes for next major version should have "BREAKING CHANGES" section first with all the module removals.
 
 
 ## Setting up new app
