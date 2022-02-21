@@ -12,7 +12,6 @@ Recently we have observed a need for splitting some modules from ERPNext monolit
 - Use this new app and merge it with the previously extracted module.
 - If there is any module specific code that is spread across other modules, clean it up and move to appropriate place in the new repo.
 - Setup hooks.py file to run it as an app in ERPNext.
-- Setup test data so that test suite can pass.
 - Create a new readme file with detailed description of the app.
 - Add warning in Frappe/ERPNext that's visible to end user in current version. A bootstrap alert is good enough in most cases. [Example](https://github.com/frappe/erpnext/pull/26701/files#diff-6e5f2e554463c4ef6ca859ea4a1375a58c27f7762da855c53b756f0ceca63eefR22-R23).
 - Add a warning for sysadmins by making an empty patch that just prints warning about module deprecation / removal. You can add more info about migration or make this conditional based on usage. [Example 1](https://github.com/frappe/frappe/blob/develop/frappe/patches/v14_0/drop_data_import_legacy.py), [Example 2](https://github.com/frappe/erpnext/blob/develop/erpnext/patches/v13_0/shopify_deprecation_warning.py).
@@ -25,5 +24,6 @@ Recently we have observed a need for splitting some modules from ERPNext monolit
 ## After Splitting
 - Release notes for next major version should have "BREAKING CHANGES" section first with all the module removals.
 - Publish it as an app in FC marketplace.
+- Setup test data so that test suite can pass.
 - Setup a CI system similar to Frappe/ERPNext so you can be sure that your app is in installable and usable state at all times. This will be slightly different from Frappe or ERPNext as your app will depend on both of them. [Reference CI for app that depends on ERPNext](https://github.com/frappe/ecommerce_integrations/tree/develop/.github)
 - Test the app with & without the module and make sure migrations happen smoothly.
