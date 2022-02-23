@@ -1,14 +1,13 @@
 Recently we have observed a need for splitting some modules from ERPNext monolith into separate app for various reasons. This article serves as guide for that transition.
 
-## Before Splitting
 
 - Plan the splitting of module at least 1 month ahead of next major release. We should give ample time to users to plan any activities that are required for migration like installing the app, which is a manual process on central. 
 - Update documentation about deprecation and app installation process.
 
 ## Splitting
-- Remove module specific code from ERPNext repo.
-- Extract the module into a seperate repo using [git-filter-repo](https://github.com/newren/git-filter-repo).
 - Create a new app using bench.
+- Extract the module into a seperate repo using [git-filter-repo](https://github.com/newren/git-filter-repo).
+- Remove module specific code from ERPNext repo.
 - Use this new app and merge it with the previously extracted module.
 - If there is any module specific code that is spread across other modules, clean it up and move to appropriate place in the new repo.
 - Setup hooks.py file to run it as an app in ERPNext.
