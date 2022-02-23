@@ -7,8 +7,8 @@ Recently we have observed a need for splitting some modules from ERPNext monolit
 ## Splitting
 - Create a new app using bench.
 - Extract the module into a seperate repo using [git-filter-repo](https://github.com/newren/git-filter-repo).
-- Remove module specific code from ERPNext repo.
 - Use this new app and merge it with the previously extracted module.
+- Remove module specific code from ERPNext repo.
 - If there is any module specific code that is spread across other modules, clean it up and move to appropriate place in the new repo.
 - Setup hooks.py file to run it as an app in ERPNext.
 - Create a new readme file with detailed description of the app.
