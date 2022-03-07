@@ -1,5 +1,7 @@
 Recently we have observed a need for splitting some modules from ERPNext monolith into separate app for various reasons. This article serves as guide for that transition.
 
+We have created a short video tutorial regarding this. You can [watch it here](https://www.youtube.com/watch?v=LsvE2-8eUkI).
+
 ## Before Splitting
 
 - Plan the splitting of module at least 1 month ahead of next major release. We should give ample time to users to plan any activities that are required for migration like installing the app, which is a manual process on central. 
