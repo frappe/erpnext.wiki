@@ -106,3 +106,4 @@ Current checks:
 - Flake8 (correctness)
 - Whitespace trimming (style)
 - isort for autosorting imports (style)
+- black for formatting python files (style)
