@@ -47,6 +47,13 @@ If your contribution is very significant, don't hesitate to @-tag or ask a maint
 
 [Here is the list of module maintainers you can contact when you have your proposal ready](https://github.com/frappe/erpnext/wiki/Module-Maintainers)
 
+### 6. Regional features and compliance
+
+ERPNext monolith will be broken into more modular and smaller applications. So any contribution related to regional requirements is better served as a separate application on [Frappe Cloud Marketplace](https://frappecloud.com/marketplace). 
+
+[ERPNext: Breaking the Monolith & Way Forward' by Nabin Hait | ERPNext Conference 2021
+](https://www.youtube.com/watch?v=207S3celYqA)
+
 ### Note about formatting/style changes
 
 > Note: Contributions including Style only and Requirements update fixes will not be directly entertained. Raise an Issue explaining it's a necessity in order for it to be considered. Refrain from changing styles for the whole file as it renders `git blame` useless or makes it harder to debug issues.   
