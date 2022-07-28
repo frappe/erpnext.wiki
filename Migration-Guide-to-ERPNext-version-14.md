@@ -63,6 +63,6 @@ It has certain drawbacks, like it does not take care of changes in the distribut
 
 We have added a patch to migrate the existing data which will create Cost Center Allocation records based on the existing distributions.
 
-### Naming Series
+## Naming Series
 
 We have removed Naming Series tool from ERPNext and added the same functionality in the frappe framework named [Document Naming Settings](https://docs.erpnext.com/docs/v14/user/manual/en/setting-up/settings/document-naming-settings).
