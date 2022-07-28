@@ -16,11 +16,11 @@ As we announced at the last year’s ERPNext Conference, we broke the monolith a
 
 If you are currently not using any of these modules, this change won’t affect you.
 
-However, if you are using any of these modules, when you upgrade to version 14, you have to install the relevant app on your bench.
+However, if you are using any of these modules, when you upgrade to version 14, you will have to install the relevant app on your bench.
 
 From the user's point of view, it won’t make any difference, there will be no loss of functionality.
 
-If you want to raise any new issues or pull requests, please raise them on the respective repository instead of raising them on the ERPNext repository.
+If you want to raise any new issues or pull requests, you will have to raise them on the respective repository instead of raising them on the ERPNext repository.
 
 ### Moving India taxation to the India Compliance app
 
@@ -32,7 +32,7 @@ In order to continue the E-Invoicing feature, users will have to subscribe to pa
 
 ## New Subcontracting module
 
-Until version 13, the subcontracting feature was managed via the standard Buying cycle. But in version 14, we have introduced a new module **Subcontracting** to manage the functionality. We have refactored the entire workflow and introduced two new documents called Subcontracting Order and Subcontracting Receipt.
+Until version 13, the subcontracting feature was managed via the Standard Buying cycle. But in version 14, we have introduced a new module **Subcontracting** to manage the functionality. We have refactored the entire workflow and introduced two new documents called Subcontracting Order and Subcontracting Receipt.
 
 For the existing users, we also kept the old workflow which they can use to complete the open subcontracting Purchase Orders. But for the new subcontracting orders, they need to follow the new workflow (PO → Subcontracting Order → Subcontracting Receipt).
 
@@ -44,7 +44,7 @@ We still did not remove that information from the GL Entry document, but we will
 
 ## CRM Enhancements
 
-We have done a lot of enhancements in the CRM module. As communications and activities are the most important functionalities of CRM, we have introduced dedicated Tabs for activities and notes. We have also added a new document called Prospect to maintain the information of the organization. This document shows all the related leads, opportunities and communications in a single place.
+We have done a lot of enhancements in the CRM module. As communications and activities are the most important functionalities of CRM, we have introduced dedicated tabs for Activities and Notes. We have also added a new document called Prospect to maintain the information of the organization. This document shows all the related leads, opportunities and communications in a single place.
 
 In this process, we also made following breaking changes.
 
