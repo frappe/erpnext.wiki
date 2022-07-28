@@ -16,9 +16,9 @@ As we announced at the last year’s ERPNext Conference, we broke the monolith a
 
 If you are currently not using any of these modules, this change won’t affect you.
 
-However, if you are using any of these modules, when you upgrade to version 14, you will have to install the relevant app on your bench.
+However, if you are using any of these modules, when you upgrade to version 14, you will have to **install the relevant app** on your bench.
 
-From the user's point of view, it won’t make any difference, there will be no loss of functionality.
+From the user's point of view, it won’t make any difference, there will be **no loss of functionality**.
 
 If you want to raise any new issues or pull requests, you will have to raise them on the respective repository instead of raising them on the ERPNext repository.
 
