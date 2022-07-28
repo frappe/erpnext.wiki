@@ -8,7 +8,7 @@ As we announced at the last year’s ERPNext Conference, we broke the monolith a
 - [Education](https://github.com/frappe/education)
 - [Agriculture](https://github.com/frappe/agriculture)
 - [HR and Payroll](https://github.com/frappe/hrms)
-- [Datev integration](https://github.com/alyf-de/erpnext_datev)
+- [Datev Integration](https://github.com/alyf-de/erpnext_datev)
 - [Germany Localisation](https://github.com/alyf-de/erpnext_germany)
 - [E-commerce Integration](https://github.com/frappe/ecommerce_integrations)
 
