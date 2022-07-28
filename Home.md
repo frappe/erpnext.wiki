@@ -13,6 +13,7 @@ To Install ERPNext, use [Frappe Bench](https://github.com/frappe/bench)
 - [How to test a Pull Request](https://github.com/frappe/erpnext/wiki/How-to-test-a-Pull-Request)
 - [ERPNext Performance Tuning](https://github.com/frappe/erpnext/wiki/ERPNext-Performance-Tuning)
 - [Guide to splitting modules from ERPNext](https://github.com/frappe/erpnext/wiki/Guide-to-splitting-modules-from-ERPNext)
+- [Migration Guide to ERPNext version 14](https://github.com/frappe/erpnext/wiki/Migration-Guide-to-ERPNext-version-14)
 
 ### Documentation
 - [Page format for docs](https://github.com/frappe/erpnext/wiki/Page-format-for-ERPNext-docs)
