@@ -7,7 +7,8 @@ As of August 2021. Here are the branches where you need to send pull requests:
 ```
 Version           Branch             		    Type of PR
 -------           ------             		    -----------
-14                develop                       bugfixes and new features
+15                develop                       bugfixes and new features
+14                version-14-hotfix             bugfixes only
 13                version-13-hotfix             bugfixes only
 12                version-12-hotfix             bugfixes only
 11                version-11-hotfix             bugfixes only
@@ -110,3 +111,4 @@ Current checks:
 - Whitespace trimming (style)
 - isort for autosorting imports (style)
 - black for formatting python files (style)
+- pyupgrade - modern python syntax (style)
