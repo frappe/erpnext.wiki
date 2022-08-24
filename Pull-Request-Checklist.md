@@ -10,7 +10,6 @@ Version           Branch             		    Type of PR
 15                develop                       bugfixes and new features
 14                version-14-hotfix             bugfixes only
 13                version-13-hotfix             bugfixes only
-12                version-12-hotfix             bugfixes only
 ```
 
 ### Pull Request Titles and Commit Messages
