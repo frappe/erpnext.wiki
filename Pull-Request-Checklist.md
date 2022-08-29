@@ -107,6 +107,7 @@ You can skip running pre-commit by passing `-n` flag like `git commit -n`
 Current checks:
 - Flake8 (correctness)
 - Whitespace trimming (style)
-- isort for autosorting imports (style)
-- black for formatting python files (style)
+- isort - autosorting imports (style)
+- black - formatting python files (style)
 - pyupgrade - modern python syntax (style)
+- prettier - formatting JS files
