@@ -68,7 +68,7 @@ In [2]: st = frappe.get_doc('Stock Entry', 'STE-17764')
 
 In [3]: st1 = frappe.copy_doc(st)
 
-In [4]: %prun st1.insert()
+In [4]: %prun -s cumulative st1.insert()
          332278 function calls (326875 primitive calls) in 1.028 seconds
 
    Ordered by: internal time
