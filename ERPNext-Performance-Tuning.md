@@ -1,6 +1,17 @@
 This document lays down guidelines and best practices to debug performance issues in ERPNext. This is document is a wiki, so please keep adding as you discover more interesting approaches :)
 
-## Memory and CPU utilization
+## Contents
+
+1. [Memory and CPU Utilisation](#memory-and-cpu-utilisation)
+1. [MariaDB settings](#mariadb-settings)
+1. [Slow Query Log](#Slow-Query-Log)
+1. [Table sizes](#Table-sizes)
+1. [Profiling](#Profiling)
+1. [Live DB Monitoring](#Live-DB-Monitoring)
+1. [Indexing](#Indexing)
+1. [Gunicorn Workers](#Gunicorn-Workers)
+
+## Memory and CPU utilisation
 
 ### htop
 
@@ -36,7 +47,7 @@ ngxtop
 
 Check for mysql settings at `etc/my.cnf` or `etc/mysql/my.cnf`
 
-#### Slow Query Log
+## Slow Query Log
 
 Enable **slow query log** to start logging queries that take a long time
 
@@ -114,7 +125,7 @@ In [4]: %prun -s cumulative st1.insert()
 
 If the process does not seem to complete, after a few seconds, hit `Ctrl+C`. The function where this breaks, will give you a clue what is the bottleneck method.
 
-## Mariadb SHOW PROCESSLIST
+## Live DB Monitoring
 
 When a process feels "stuck", to understand what goes on in the database, enter the mariadb console and run `SHOW PROCESSLIST`
 
