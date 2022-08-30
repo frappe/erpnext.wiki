@@ -40,6 +40,14 @@ Check for mysql settings at `etc/my.cnf` or `etc/mysql/my.cnf`
 
 Enable **slow query log** to start logging queries that take a long time
 
+## Table sizes
+
+Another good place to start investigation is to look at table sizes. Here is a sample query:
+
+```SELECT table_schema "database", sum(data_length + index_length)/1024/1024 "size in MB" FROM information_schema.TABLES GROUP BY table_schema;```
+
+If you find certain table sizes specially related to logs like `Error Log`, `Email Queue`, `Version` - are too long, then you can truncate them or optimise logging (this might specially be true for versions older than V12.
+
 ## Profiling
 
 An easy way of identifying bottlenecks is profiling. You can profile a slow transaction by trying to execute that transaction in the frappe console. You can use the frappe API to quickly copy an existing doc and editing it
