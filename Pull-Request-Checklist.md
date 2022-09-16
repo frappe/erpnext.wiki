@@ -82,13 +82,12 @@ If your design involves schema change then you must include patches that update 
 
 ### Parallel Pull Requests for Bug / Security Fixes
 
-For bug and security fixes, parallel pull requests must be sent to all [supported versions](https://github.com/frappe/erpnext/wiki/Supported-Versions). This is because older branches are no longer merged with newer branches since they have diverged to a significant level.
 
-For example, if you fix a bug in v11 (`hotfix` branch), then you must also cherry-pick the commit and send another pull request on the `develop` branch.
+We use mergify service to automatically port changes to current stable branches from develop branch.
+ 
+Please mention in your pull request description which versions your PR should be ported to. 
 
-If your fixes are small, you might not need a manual backport. Leave a note in your PR description or comment that PR can be squashed and backported to stable versions. Read more on automated backports here: https://github.com/frappe/backport#how-to-use
-
-Note: It is better to send backport pull requests once your main pull request gets approved.
+You can alternatively also ask mergify to do it by commenting `@merifyio backport version-x-hotfix` (replace branch name)
 
 ### Linting
 
