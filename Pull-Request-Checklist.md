@@ -2,7 +2,7 @@ Before you send a pull request, make sure to read the [Contribution Guide](https
 
 ### Which Branch
 
-As of August 2022. Here are the branches where you need to send pull requests:
+As of August 2022. Here are the branches where pull requests are merged. You don't need to send PR to all branches, just sending PR to develop branch and mentioning versions it needs to be backported is enough.
 
 ```
 Version           Branch             		    Type of PR
