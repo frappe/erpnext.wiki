@@ -2,15 +2,22 @@ Before you send a pull request, make sure to read the [Contribution Guide](https
 
 ### Which Branch
 
-As of August 2022. Here are the branches where pull requests are merged. You don't need to send PR to all branches, just sending PR to develop branch and mentioning versions it needs to be backported is enough.
+As of January 2023, pull requests are accepted on the following branches:
 
-```
-Version           Branch             		    Type of PR
--------           ------             		    -----------
-15                develop                       bugfixes and new features
-14                version-14-hotfix             bugfixes only
-13                version-13-hotfix             bugfixes only
-```
+Version  | Branch              | Allowed PRs
+---------|---------------------|-----------
+15       | `develop`           | bugfixes, features
+14       | `version-14-hotfix` | backports, bugfixes`*`
+13       | `version-13-hotfix` | backports, bugfixes`*`
+
+`*` only for bugs that do not exist in higher versions.
+
+Please don't send a Pull Request to all branches.
+
+- Bugfixes should go into the highest affected version – when in doubt, choose `develop`. They will then be backported to supported lower versions.
+- New features should always go into `develop` and _may_ be backported later.
+
+When you want your Pull Request to be backported, please mention this in the description or add the label "backport version-XX-hotfix".
 
 ### Pull Request Titles and Commit Messages
 
