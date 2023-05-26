@@ -2,7 +2,7 @@
 
 Continuing last year's trend some more modules have been moved out as separate apps 
 
-- [TaxJar Integration](https://github.com/frappe/health)
+- [TaxJar Integration](https://github.com/frappe/taxjar_integration)
 
 **How does this change affect you?**
 
