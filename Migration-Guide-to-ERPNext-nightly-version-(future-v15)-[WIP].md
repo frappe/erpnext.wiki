@@ -25,7 +25,7 @@ Before version 15 the serial number was a Small Text field in which users were a
 
 **Print format changes**
 
-With the new design serial, batch field has replaced with Serial and Batch Bundle link field. If you have to get the information about Serial / Batch No in the print format, you need to get the data from the Serial and Batch Bundle and show as per your requirement in the print format. To fetch data from the serial and batch bundle in the print format user can use the Jinja method `get_serial_or_batch_nos(bundle_id)`. For the reference kindly check the print format `Purchase Receipt Serial and Batch Bundle Print`
+With the new design Serial No / Batch No fields has been replaced with Serial and Batch Bundle link field. If you have to get the information about Serial / Batch No in the print format, you need to get the data from the Serial and Batch Bundle and show as per your requirement in the print format. To fetch data from the serial and batch bundle in the print format user can use the Jinja method `get_serial_or_batch_nos(bundle_id)`. For the reference kindly check the print format `Purchase Receipt Serial and Batch Bundle Print`
 
 
  
