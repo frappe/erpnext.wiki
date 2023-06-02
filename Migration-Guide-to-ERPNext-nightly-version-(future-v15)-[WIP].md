@@ -17,7 +17,8 @@ If you want to raise any new issues or pull requests, you will have to raise the
 
 ### - [Serial and Batch Bundle](https://docs.erpnext.com/docs/v14/user/manual/en/stock/serial-and-batch-bundle)
 
-Before version 15 the serial number was a Small Text field in which users were adding multiple serial numbers. The Small Text field has data integrity issue with the serial number. To solve this issue we have added separate doctype Serial and Batch Bundle with Serial, Batch as link field. The serial and batch bundle user has to create and link to child table in the sales, purchase and stock transactions.
+Before version 15 the serial number was a Small Text field in which users were adding multiple serial numbers. The Small Text field has a data integrity issue with the serial number. To solve this issue we have added a separate doctype Serial and Batch Bundle with Serial, Batch as link field. The serial and batch bundle user has to create and link to the child table in the sales, purchase, and stock transactions.
+
 
 <img width="1342" alt="Screenshot 2023-06-02 at 2 36 24 PM" src="https://github.com/frappe/erpnext/assets/8780500/b7c6c2dd-a6c8-41bd-82f8-b8a81f935e4f">
 
@@ -25,7 +26,7 @@ Before version 15 the serial number was a Small Text field in which users were a
 
 **Print format changes**
 
-With the new design Serial No / Batch No fields has been replaced with Serial and Batch Bundle link field. With the new Serial and Batch Bundle you won't get the Serial Nos / Batch Nos from the same form. You need to fetch the data from the `Serial and Batch Bundle` by passing the Serial and Batch Bundle id. To get the information about Serial / Batch Nos in the print format from the Serial and Batch Bundle either you can use the Jinja method `get_serial_or_batch_nos(bundle_id)` or get the data using frappe.get_all method. For the reference kindly check the print format `Purchase Receipt Serial and Batch Bundle Print`
+With the new design Serial No / Batch No fields have been replaced with Serial and Batch Bundle link field. With the new Serial and Batch Bundle you won't get the Serial Nos / Batch Nos from the same form. You need to fetch the data from the `Serial and Batch Bundle` by passing the Serial and Batch Bundle id. To get the information about Serial / Batch Nos in the print format from the Serial and Batch Bundle either you can use the Jinja method `get_serial_or_batch_nos(bundle_id)` or get the data using frappe.get_all method. For the reference kindly check the print format `Purchase Receipt Serial and Batch Bundle Print`
 
 
  
