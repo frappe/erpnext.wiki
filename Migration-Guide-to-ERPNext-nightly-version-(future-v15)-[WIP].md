@@ -15,7 +15,7 @@ From the user's point of view, it won’t make any difference, there will be **n
 If you want to raise any new issues or pull requests, you will have to raise them on the respective repository instead of raising them on the ERPNext repository.
 
 
-### - Serial and Batch Bundle
+### - [Serial and Batch Bundle](https://docs.erpnext.com/docs/v14/user/manual/en/stock/serial-and-batch-bundle)
 
 Before version 15 the serial number was a Small Text field in which users were adding multiple serial numbers. The Small Text field has data integrity issue with the serial number. To solve this issue we have added separate doctype Serial and Batch Bundle with Serial, Batch as link field. The serial and batch bundle user has to create and link to child table in the sales, purchase and stock transactions.
 
