@@ -28,5 +28,9 @@ Before version 15 the serial number was a Small Text field in which users were a
 
 With the new design Serial No / Batch No fields have been replaced with Serial and Batch Bundle link field. With the new Serial and Batch Bundle you won't get the Serial Nos / Batch Nos from the same form. You need to fetch the data from the `Serial and Batch Bundle` by passing the Serial and Batch Bundle id. To get the information about Serial / Batch Nos in the print format from the Serial and Batch Bundle either you can use the Jinja method `get_serial_or_batch_nos(bundle_id)` or get the data using frappe.get_all method. For reference kindly check the print format `Purchase Receipt Serial and Batch Bundle Print`
 
+# Hierarchy Chart moved to Frappe HR
 
- 
+Hierarchy charts were added as generic classes to visualize hierarchies for [Org Charts](https://github.com/frappe/erpnext/pull/26261). 
+As it is not being used anywhere in ERPNext as of now, it has been removed in v15 and moved to the [hrms](https://github.com/frappe/hrms/pull/597) repo. `html2canvas`, a dependency added for exporting org charts to images is also removed from ERPNext. 
+
+So if you are using these JS classes or the `html2canvas` library, you can install `hrms` or create a custom app for the functionality using these.
