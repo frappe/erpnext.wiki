@@ -28,6 +28,54 @@ Before version 15 the serial number was a Small Text field in which users were a
 
 With the new design Serial No / Batch No fields have been replaced with Serial and Batch Bundle link field. With the new Serial and Batch Bundle you won't get the Serial Nos / Batch Nos from the same form. You need to fetch the data from the `Serial and Batch Bundle` by passing the Serial and Batch Bundle id. To get the information about Serial / Batch Nos in the print format from the Serial and Batch Bundle either you can use the Jinja method `get_serial_or_batch_nos(bundle_id)` or get the data using frappe.get_all method. For reference kindly check the print format `Purchase Receipt Serial and Batch Bundle Print`
 
+Standard Print Format for Serial and Batch Bundle will look like as below
+<img width="747" alt="248766604-a605eced-9a23-4d28-ae7c-6439c298eae2" src="https://github.com/frappe/erpnext/assets/8780500/d8450e59-d978-44e1-81b0-69f6e0f48dc1">
+
+
+If you have custom print format then you can use the below code
+```
+<table class="table table-bordered">
+	<tbody>
+		<tr>
+			<th>Sr</th>
+			<th>Item Name</th>
+			<th>Serial / Batch No</th>
+			<th class="text-right">Qty</th>
+			<th class="text-right">Rate</th>
+			<th class="text-right">Amount</th>
+		</tr>
+		{%- for row in doc.items -%}
+		<tr>
+			<td style="width: 3%;">{{ row.idx }}</td>
+			<td style="width: 20%;">
+				{{ row.item_name }}
+				{% if row.item_code != row.item_name -%}
+				<br>Item Code: {{ row.item_code}}
+				{%- endif %}
+			</td>
+			<td style="width: 37%;">
+				<div style="border: 0px;">{{ get_serial_or_batch_nos(row.serial_and_batch_bundle) }}</div>
+			</td>
+			<td style="width: 10%; text-align: right;">{{ row.qty }} {{ row.uom or row.stock_uom }}</td>
+			<td style="width: 15%; text-align: right;">{{
+				row.get_formatted("rate", doc) }}</td>
+			<td style="width: 15%; text-align: right;">{{
+				row.get_formatted("amount", doc) }}</td>
+		</tr>
+		{%- endfor -%}
+	</tbody>
+</table>
+```
+
+User can override the Template of the Serial and Batch Bundle print format using Custom APP
+
+Add get_serial_or_batch_nos method in your custom app and set in the jija method
+
+<img width="886" alt="Screenshot 2023-06-26 at 3 59 21 PM" src="https://github.com/frappe/erpnext/assets/8780500/6020eb20-2c4a-4742-ae4e-a4697b5d235c">
+
+Write your custom Template code for the Serial and Batch Bundle print in the get_serial_or_batch_nos method and check
+<img width="411" alt="Screenshot 2023-06-26 at 3 59 52 PM" src="https://github.com/frappe/erpnext/assets/8780500/14eec333-0431-41e5-bcbf-cec9e650846b">
+
 # Hierarchy Chart moved to Frappe HR
 
 Hierarchy charts were added as generic classes to visualize hierarchies for [Org Charts](https://github.com/frappe/erpnext/pull/26261). 
