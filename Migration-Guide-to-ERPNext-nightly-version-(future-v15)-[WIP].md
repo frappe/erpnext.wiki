@@ -69,7 +69,7 @@ If you have custom print format then you can use the below code
 
 User can override the Template of the Serial and Batch Bundle print format using Custom APP
 
-Add get_serial_or_batch_nos method in your custom app and set in the jija method
+Add get_serial_or_batch_nos method in your custom app's hooks.py file (Check below image)
 
 <img width="886" alt="Screenshot 2023-06-26 at 3 59 21 PM" src="https://github.com/frappe/erpnext/assets/8780500/6020eb20-2c4a-4742-ae4e-a4697b5d235c">
 
