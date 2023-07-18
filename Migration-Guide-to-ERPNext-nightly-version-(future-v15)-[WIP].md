@@ -2,8 +2,8 @@
 
 Continuing last year's trend some more modules have been moved out as separate apps 
 
-### - [TaxJar Integration](https://github.com/frappe/taxjar_integration)
-### - [Exotel Integration](https://github.com/frappe/frappe_exotel_integration)
+- [TaxJar Integration](https://github.com/frappe/taxjar_integration)
+- [Exotel Integration](https://github.com/frappe/frappe_exotel_integration)
 
 **How does this change affect you?**
 
