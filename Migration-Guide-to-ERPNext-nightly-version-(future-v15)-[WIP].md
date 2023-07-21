@@ -77,9 +77,23 @@ Add get_serial_or_batch_nos method in your custom app's hooks.py file (Check bel
 Write your custom Template code for the Serial and Batch Bundle print in the get_serial_or_batch_nos method and check
 <img width="411" alt="Screenshot 2023-06-26 at 3 59 52 PM" src="https://github.com/frappe/erpnext/assets/8780500/14eec333-0431-41e5-bcbf-cec9e650846b">
 
-# Hierarchy Chart moved to Frappe HR
+## Hierarchy Chart moved to Frappe HR
 
 Hierarchy charts were added as generic classes to visualize hierarchies for [Org Charts](https://github.com/frappe/erpnext/pull/26261). 
 As it is not being used anywhere in ERPNext as of now, it has been removed in v15 and moved to the [hrms](https://github.com/frappe/hrms/pull/597) repo. `html2canvas`, a dependency added for exporting org charts to images is also removed from ERPNext. 
 
 So if you are using these JS classes or the `html2canvas` library, you can install `hrms` or create a custom app for the functionality using these.
+
+## Changed behaviour to add Portal Users for Suppliers & Customers
+
+Before v15, the steps for adding a new **User** to the list of users who can access the **Supplier / Customer Portal** were as follows - 
+
+* Create a **Website User** with the Supplier / Customer role.
+* Create a **Contact** for the Supplier / Customer which acts like a dynamic link between the User and the Supplier / Customer.
+
+Portal Users can now be added for a particular Supplier / Customer as follows -
+
+* Navigate to the **Portal Users** tab for the Supplier / Customer.
+* Add one or multiple Users to the table of users who can access the Portal.
+
+> Note: The appropriate role is added automatically for the User once added to the Portal Users table.
