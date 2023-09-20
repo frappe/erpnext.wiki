@@ -33,7 +33,7 @@ Template for commit messages which can be extended for PR titles as well:
 ```
 [Commit type reference](https://github.com/pvdlg/conventional-commit-types#commit-types)
 
-### Maintainer edits. 
+### Maintainer edits
 
 - Maintainers might need to modify your PR to suit the project. Please enable Maintainer Edits on all PRs. It's enabled by default, you can find it in the sidebar of PR. 
 - Do not raise PR from organization forks as GitHub doesn't allow maintainer edits on organization forks. Use your personal fork instead. 
