@@ -1,4 +1,4 @@
-As a general principle, from Version 10 onwards, we plan to support each major version for at least 3 years from date of release. The reason for this is that companies that have significant customization on top of ERPNext should be not be forced to move to new releases immediately.
+As a general principle, from Version 10 onwards, we plan to support each two major versions at a time, which roughly translates to 2.5-3 years of support lifecycle. The reason for this is that companies that have significant customization on top of ERPNext should be not be forced to move to new releases immediately.
 
 For contributors, this means that separate pull requests for bug fixes and security fixes must be sent for **each of the supported versions**.
 
