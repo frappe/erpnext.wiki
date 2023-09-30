@@ -11,4 +11,4 @@ Bleeding edge | N/A | `develop`
 
 
 For contributors, this means that separate pull requests for bug fixes and security fixes must be sent for **each of the supported versions**.
-Fixes to `version-13` will not automatically be merged in `version-14`, and so on. Please send a fix to `develop` first, then create backports to the previous major releases after it has been merged.
+Fixes to `version-13` will not automatically be merged into `version-14`, and so on. Please send a fix to `develop` first. After it has been merged, create backports to the previous major releases.
