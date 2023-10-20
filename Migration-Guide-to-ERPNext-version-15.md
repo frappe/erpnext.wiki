@@ -7,6 +7,7 @@ Continuing last year's trend some more modules have been moved out as separate a
 - [Lending](https://github.com/frappe/lending)
 - [ERPNext France](https://github.com/scopen-coop/erpnext_france)
 - Moved E-commerce module from ERPNext to [Webshop](https://github.com/frappe/webshop)
+- Moved payment gateways  from ERPNext to [payments](https://github.com/frappe/payments)
 
 Following modules were deprecated and later removed entirely from ERPNext:
 - Social Media module
