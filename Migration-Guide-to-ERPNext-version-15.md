@@ -8,6 +8,10 @@ Continuing last year's trend some more modules have been moved out as separate a
 - [ERPNext France](https://github.com/scopen-coop/erpnext_france)
 - Moved E-commerce module from ERPNext to [Webshop](https://github.com/frappe/webshop)
 
+Following modules were deprecated and later removed entirely from ERPNext:
+- Social Media module
+- WooCommerce integration 
+
 **How does this change affect you?**
 
 If you are currently not using any of these modules, this change won’t affect you.
