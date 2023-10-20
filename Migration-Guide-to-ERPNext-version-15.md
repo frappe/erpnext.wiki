@@ -99,3 +99,7 @@ Portal Users can now be added for a particular Supplier / Customer as follows -
 * Add one or multiple Users to the table of users who can access the Portal.
 
 > Note: The appropriate role is added automatically for the User once added to the Portal Users table.
+
+## Cashflow Mapper
+
+Cashflow mapper has been deprecated in ERPNext v15 and will no longer be available
