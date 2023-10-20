@@ -5,6 +5,7 @@ Continuing last year's trend some more modules have been moved out as separate a
 - [TaxJar Integration](https://github.com/frappe/taxjar_integration)
 - [Exotel Integration](https://github.com/frappe/exotel_integration)
 - [Lending](https://github.com/frappe/lending)
+- [ERPNext France](https://github.com/scopen-coop/erpnext_france)
 
 **How does this change affect you?**
 
