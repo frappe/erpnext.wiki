@@ -6,7 +6,7 @@ Continuing last year's trend some more modules have been moved out as separate a
 - [Exotel Integration](https://github.com/frappe/exotel_integration)
 - [Lending](https://github.com/frappe/lending)
 - [ERPNext France](https://github.com/scopen-coop/erpnext_france)
-- [Webshop](https://github.com/frappe/webshop)
+- Moved E-commerce module from ERPNext to [Webshop](https://github.com/frappe/webshop)
 
 **How does this change affect you?**
 
