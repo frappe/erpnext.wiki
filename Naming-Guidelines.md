@@ -21,7 +21,7 @@ DocType names must be:
 
 ### Field Naming
 
-1. Labels must be Title Case
+1. Labels must be sentence case (except links)
 2. Link names must be same as the DocType they refer to (for example Link to "Employee" should be `employee`)
 3. Table field names must be plural and just be the relation, for example, field name for "Sales Order Item" should be `items`
 4. Field name must be the slugged version of the label ("First Name" must be `first_name`)
