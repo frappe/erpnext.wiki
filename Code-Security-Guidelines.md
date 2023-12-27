@@ -106,3 +106,11 @@ def exec_method(method, *args, **kwargs):
 
 
 
+## Unauthorized read/writes to file system 
+
+If you're reading or writing to a file and user can somehow control the file path then they might be able to read everything on server. If full directory traversal is allowed then users can get your private keys or add their own public keys to access it using SSH. The possibilities are endless. To mitigate…
+
+- Use "File" doctype API wherever possible to create files and read content. File doctype ensures that whatever you're reading and writing belongs to the site. 
+- If it's not possible and you're accepting user input in any way make sure the path is:
+    - not traversing back using /../../
+    - In site's folder and not somewhere else.
