@@ -114,3 +114,11 @@ If you're reading or writing to a file and user can somehow control the file pat
 - If it's not possible and you're accepting user input in any way make sure the path is:
     - not traversing back using /../../
     - In site's folder and not somewhere else.
+
+Example:
+
+```python
+@frappe.whitelist()
+def get_file(path):
+    return open(path).read()  # This allows reading everything on server.
+```
