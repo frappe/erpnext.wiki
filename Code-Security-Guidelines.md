@@ -87,3 +87,22 @@ def create_document(values):
   doc = frappe.get_doc(values).insert(ignore_permissions=True)
   return doc
 ```
+
+
+## Prevent Code injection
+
+- Avoid use of `eval` and `exec` functions in your code.
+- If evaluating user-generated code is must then use `frappe.safe_eval` and `frappe.utils.safe_exec.safe_exec`.
+- When using safe_eval and safe_exac, the security of the functions depends entirely on what you've supplied as whitelisted global functions and locals. Make sure whatever whitelisted functions you provide don't enable escaping the sandbox.
+- Do not run arbitrary functions where you can't trust the input. 
+
+Example:
+
+```python
+@frappe.whitelist()
+def exec_method(method, *args, **kwargs):
+    return frappe.get_attr(method)(*args, **kwargs)   # You just allowed user to call anything in python environment
+```
+
+
+
