@@ -116,9 +116,7 @@ This will configure a git pre-commit hook which will ensure that your changes pa
 You can skip running pre-commit by passing `-n` flag like `git commit -n`
 
 Current checks:
-- Flake8 (correctness)
+- ruff (linting, formatting, import sorting for python)
 - Whitespace trimming (style)
-- isort - autosorting imports (style)
-- black - formatting python files (style)
-- pyupgrade - modern python syntax (style)
 - prettier - formatting JS files
+- eslint - linter for JS files
