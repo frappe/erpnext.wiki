@@ -45,7 +45,7 @@ Do NOT send pull requests based on changes generated using automated tools. This
 - Bulk Typo fixes
 - Using AI/LLMs/generative models for completely automated changesets.  
 
-Exemption: This rule is not enforced on existing maintainer. If you believe any automated change is valuable to project, create an issue and let maintainers do it.  
+Exemption: This rule is not enforced on existing maintainers. If you believe any automated change is valuable to project, create an issue and let maintainers do it.  
 
 ### Test Cases
 
