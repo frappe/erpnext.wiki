@@ -38,6 +38,15 @@ Template for commit messages which can be extended for PR titles as well:
 - Maintainers might need to modify your PR to suit the project. Please enable Maintainer Edits on all PRs. It's enabled by default, you can find it in the sidebar of PR. 
 - Do not raise PR from organization forks as GitHub doesn't allow maintainer edits on organization forks. Use your personal fork instead. 
 
+### Automated Changes are not allowed
+
+Do NOT send pull requests based on changes generated using automated tools. This includes, but not limited to using:
+- Linters, auto-fixes from tools like ruff, semgrep etc.
+- Bulk Typo fixes
+- Using AI/LLMs/generative models for completely automated changesets.  
+
+Exemption: This rule is not enforced on existing maintainer. If you believe any automated change is valuable to project, create an issue and let maintainers do it.  
+
 ### Test Cases
 
 Important to add test cases, even if its a very simple one that just calls the function.
@@ -81,10 +90,6 @@ Pull requests must involve updating the necessary documentation. Please include 
 ### Explanation
 
 Include a detailed explanation for your changes, with before and after screenshots. If there is a design change, explain the use case and why this suggested change is better. If you are including a new library or replacing one, please give sufficient reference to why the suggested library is better.
-
-### Demo Script 
-
-Remember to update the demo script so that data related to your feature is included in the demo.
 
 ### Migration Patches
 
