@@ -11,11 +11,10 @@
 
 #### External Links
 
-* [ERPNext Foundation](https://erpnext.org/)
 * [ERPNext.com](https://erpnext.com/)
-* [ERPNext Forums](https://discuss.erpnext.com/)
+* [ERPNext Forums](https://discuss.frappe.io/)
 * [Frappe Wiki](https://github.com/frappe/frappe/wiki)
-* [ERPNext Documentation](http://erpnext.org/docs/user/en)
+* [ERPNext Documentation](https://docs.erpnext.com/docs/user/manual/en/introduction)
 * [Bench Wiki](https://github.com/frappe/bench/wiki)
 
 
