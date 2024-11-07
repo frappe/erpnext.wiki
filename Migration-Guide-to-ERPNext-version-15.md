@@ -110,3 +110,7 @@ Portal Users can now be added for a particular Supplier / Customer as follows -
 ## Cashflow Mapper
 
 Cashflow mapper has been deprecated in ERPNext v15 and will no longer be available
+
+## TDS Payable Monthly Report
+
+The **TDS Payable Monthly** report has been renamed to **Tax Withholding Details**.
