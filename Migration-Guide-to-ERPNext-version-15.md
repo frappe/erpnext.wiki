@@ -113,4 +113,4 @@ Cashflow mapper has been deprecated in ERPNext v15 and will no longer be availab
 
 ## TDS Payable Monthly Report
 
-The **TDS Payable Monthly** report has been renamed to **Tax Withholding Details**.
+The **TDS Payable Monthly** report has been renamed as **Tax Withholding Details**.
