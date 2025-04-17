@@ -114,3 +114,7 @@ Cashflow mapper has been deprecated in ERPNext v15 and will no longer be availab
 ## TDS Payable Monthly Report
 
 The **TDS Payable Monthly** report has been renamed as **Tax Withholding Details**.
+
+## Dunning
+
+The **Dunning** DocType was previously linked to exactly one **Sales Invoice**. With v15, the link to **Sales Invoice** is removed. Instead, the **Dunning** contains a table of overdue payments, each linking to a **Sales Invoice**. Please adjust your scripts and print formats accordingly.
