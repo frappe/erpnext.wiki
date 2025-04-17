@@ -117,4 +117,4 @@ The **TDS Payable Monthly** report has been renamed as **Tax Withholding Details
 
 ## Dunning
 
-The **Dunning** DocType was previously linked to exactly one **Sales Invoice**. With v15, the link to **Sales Invoice** is removed. Instead, the **Dunning** contains a table of overdue payments, each linking to a **Sales Invoice**. Please adjust your scripts and print formats accordingly.
+The **Dunning** DocType was previously linked to exactly one **Sales Invoice**. With v15, the link to **Sales Invoice** is removed. Instead, the **Dunning** contains a table of overdue payments, each linking to a **Sales Invoice**. Please adjust your scripts and print formats accordingly. Details: https://github.com/frappe/erpnext/pull/35689
