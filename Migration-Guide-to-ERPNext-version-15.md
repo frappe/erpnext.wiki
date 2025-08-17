@@ -5,7 +5,7 @@ Continuing last year's trend, some more modules have been moved out as separate 
 - [TaxJar Integration](https://github.com/frappe/taxjar_integration)
 - [Exotel Integration](https://github.com/frappe/exotel_integration)
 - [Lending](https://github.com/frappe/lending)
-- [ERPNext France](https://github.com/scopen-coop/erpnext_france)
+- [French localization](https://github.com/scopen-coop/erpnext_france)
 - [E-commerce](https://github.com/frappe/webshop)
 - [Payments](https://github.com/frappe/payments)
 - [KSA localization](https://github.com/8848digital/KSA)
