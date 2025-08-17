@@ -11,8 +11,8 @@ Continuing last year's trend some more modules have been moved out as separate a
 - Moved KSA localization-specific code to [KSA](https://github.com/8848digital/KSA)
 
 Following modules were deprecated and later removed entirely from ERPNext:
-- Social Media module
-- WooCommerce integration 
+- Social Media module (removed in https://github.com/frappe/erpnext/pull/37087)
+- WooCommerce integration (removed in https://github.com/frappe/erpnext/pull/37015)
 
 **How does this change affect you?**
 
