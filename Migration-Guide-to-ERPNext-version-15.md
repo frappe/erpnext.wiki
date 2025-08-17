@@ -1,16 +1,17 @@
 ## Separating Modules from ERPNext to New Apps
 
-Continuing last year's trend some more modules have been moved out as separate apps 
+Continuing last year's trend, some more modules have been moved out as separate apps:
 
 - [TaxJar Integration](https://github.com/frappe/taxjar_integration)
 - [Exotel Integration](https://github.com/frappe/exotel_integration)
 - [Lending](https://github.com/frappe/lending)
 - [ERPNext France](https://github.com/scopen-coop/erpnext_france)
-- Moved E-commerce module from ERPNext to [Webshop](https://github.com/frappe/webshop)
-- Moved payment gateways  from ERPNext to [Payments](https://github.com/frappe/payments)
-- Moved KSA localization-specific code to [KSA](https://github.com/8848digital/KSA)
+- [E-commerce](https://github.com/frappe/webshop)
+- [Payments](https://github.com/frappe/payments)
+- [KSA localization](https://github.com/8848digital/KSA)
 
-Following modules were deprecated and later removed entirely from ERPNext:
+The following modules were deprecated and later removed entirely from ERPNext:
+
 - Social Media module (removed in [#37087](https://github.com/frappe/erpnext/pull/37087))
 - WooCommerce integration (removed in [#37015](https://github.com/frappe/erpnext/pull/37015))
 
