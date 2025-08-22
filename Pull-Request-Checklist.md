@@ -40,9 +40,9 @@ Template for commit messages which can be extended for PR titles as well:
 
 ### Automated Changes are not allowed
 
-Do NOT send pull requests based on changes generated using automated tools. This includes, but not limited to using:
-- Linters, auto-fixes from tools like ruff, semgrep etc.
-- Bulk Typo fixes
+Do NOT send pull requests based on changes generated using automated tools. This includes, but is not limited to:
+- autofixes using linters, auto-fixes from tools like ruff, semgrep etc.
+- Bulk typo fixes
 - Using AI/LLMs/generative models for completely automated changesets that you have not seriously reviewed.  
 
 Exemption: This rule is not enforced on existing maintainers. If you believe any automated change is valuable to project, create an issue and let maintainers do it.  
