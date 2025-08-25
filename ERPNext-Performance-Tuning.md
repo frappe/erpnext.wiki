@@ -30,7 +30,7 @@ Here is what a good htop should look like:
 
 An easy way to monitor the Nginx access log is the python lib ngxtop. You can install ngxtop with pip
 
-```
+```bash
 pip install ngxtop
 ngxtop
 ```
@@ -55,7 +55,13 @@ Enable **slow query log** to start logging queries that take a long time
 
 Another good place to start investigation is to look at table sizes. Here is a sample query:
 
-```SELECT table_schema "database", sum(data_length + index_length)/1024/1024 "size in MB" FROM information_schema.TABLES GROUP BY table_schema;```
+```sql
+SELECT
+    table_schema "database",
+    sum(data_length + index_length)/1024/1024 "size in MB"
+FROM information_schema.TABLES
+GROUP BY table_schema;
+```
 
 If you find certain table sizes specially related to logs like `Error Log`, `Email Queue`, `Version` - are too long, then you can truncate them or optimise logging (this might specially be true for versions older than V12.
 
@@ -68,18 +74,10 @@ An easy way of identifying bottlenecks is profiling. You can profile a slow tran
 Here is a quick example of debugging a slow Stock Entry.
 
 
-```
+```bash
 frappe@XXXXX:~/frappe-bench$ bench --site xxxxxxxx console
-
-Python 2.7.12 (default, Nov 19 2016, 06:48:10)
-Type "copyright", "credits" or "license" for more information.
-
-IPython 5.5.0 -- An enhanced Interactive Python.
-?         -> Introduction and overview of IPython's features.
-%quickref -> Quick reference.
-help      -> Python's own help system.
-object?   -> Details about 'object', use 'object??' for extra details.
-
+```
+```python
 In [1]: frappe.get_all('Stock Entry', limit=1)
 Out[1]: [{u'name': u'STE-17764'}]
 
@@ -187,7 +185,7 @@ Extra         | Using where; Using join buffer (flat, BNL join)
 
 Once you figure out the query, it should be interesting to fix this by adding an index
 
-```
+```sql
 alter table `tabStock Ledger Entry` add index batch_item_warehouse (batch_no, item_code, warehouse);
 ```
 
