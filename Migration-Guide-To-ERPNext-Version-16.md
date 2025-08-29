@@ -9,3 +9,7 @@ The whitelisted method `erpnext.accounts.doctype.bank_account.bank_account.make_
 ### New Pricing Rule via API
 
 The whitelisted method `erpnext.accounts.doctype.pricing_rule.pricing_rule.make_pricing_rule` and the frontend util `erpnext.utils.make_pricing_rule` have been removed. They used to return a new **Pricing Rule** linked to a specific **Customer** or **Supplier**. Instead, we use `frappe.new_doc` in the frontend directly. ([Removal PR](https://github.com/frappe/erpnext/pull/49285))
+
+### Germany: no Transaction Logs
+
+Since v12, ERPNext used to store duplicates of submitted **Sales Invoices** and **Payment Entries** in a separate table, linked by a chained hash. This feature was originally designed for France but also enabled for Germany in an attempt to comply with some parts of KassenSichV. Because German POS compliance depends on a certified TSE, ERPNext cannot be compliant on its own, so the duplicate ledger provided no compliance benefit and has been removed. ([Removal PR](https://github.com/frappe/erpnext/pull/49383))
