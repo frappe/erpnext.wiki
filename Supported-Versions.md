@@ -6,7 +6,7 @@ Version | EOL | Branch
 --------|-----|--------
 Version 12 | End of 2022 | `version-12`
 Version 13 | End of 2023 | `version-13`
-Version 14 | Until the release of Version 16 (planned) | `version-14`
+Version 14 | End of 2025 (planned) | `version-14`
 Version 15 | End of 2027 (planned) | `version-15`
 Bleeding edge | N/A | `develop`
 
