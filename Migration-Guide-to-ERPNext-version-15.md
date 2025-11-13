@@ -119,3 +119,7 @@ The **TDS Payable Monthly** report has been renamed as **Tax Withholding Details
 ## Dunning
 
 The **Dunning** DocType was previously linked to exactly one **Sales Invoice**. With v15, the link to **Sales Invoice** is removed. Instead, the **Dunning** contains a table of overdue payments, each linking to a **Sales Invoice**. Please adjust your scripts and print formats accordingly. Details: https://github.com/frappe/erpnext/pull/35689
+
+## Reorder Levels
+
+In v14, a **Material Request** was created, when the _Projected Quantity_ was **smaller** than the _Reorder Level_. In v15 a **Material Request** is created, when the _Projected Quantity_ is **smaller or equal** than the _Reorder Level_. Details: https://github.com/frappe/erpnext/pull/35831
