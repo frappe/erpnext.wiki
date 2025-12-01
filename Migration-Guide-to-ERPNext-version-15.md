@@ -128,4 +128,4 @@ In v14, a **Material Request** was created, when the _Projected Quantity_ was **
 
 Context: An **Employee** is linked to a **User** with _Create User Permission_ enabled, but the **User** is missing the 'Employee' role and associated **User Permissions**.
 
-Change: In v14, adding the 'Employee' role to this **User** automatically created the missing **User Permissions**. In v15, this behavior is disabled; permissions are no longer auto-created in this scenario."
+Change: In v14, adding the 'Employee' role to this **User** automatically created the missing **User Permissions**. In v15, this behavior is disabled; permissions are no longer auto-created in this scenario.
