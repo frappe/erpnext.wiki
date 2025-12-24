@@ -1,5 +1,11 @@
 ## Item Wise Tax Details: JSON → Child Table
 
+### Resources
+
+| Type | Link |
+|------|------|
+| **PR** | [erpnext#48692](https://github.com/frappe/erpnext/pull/48692) |
+
 ### What Changed
 
 ERPNext has migrated from a legacy JSON field (`item_wise_tax_detail`) to a fully relational child table (`Item Wise Tax Detail`) for tracking tax breakdowns at the item level.
@@ -201,11 +207,7 @@ for detail in tax_details:
 
 ---
 
-### Resources
 
-| Type | Link |
-|------|------|
-| **PR** | [erpnext#48692](https://github.com/frappe/erpnext/pull/48692) |
 
 ### Example PRs
 
