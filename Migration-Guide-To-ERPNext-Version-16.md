@@ -13,3 +13,8 @@ The whitelisted method `erpnext.accounts.doctype.pricing_rule.pricing_rule.make_
 ### Germany: no Transaction Logs
 
 Since v12, ERPNext used to store duplicates of submitted **Sales Invoices** and **Payment Entries** in a separate table, linked by a chained hash. This feature was originally designed for France but also enabled for Germany in an attempt to comply with some parts of KassenSichV. Because German POS compliance depends on a certified TSE, ERPNext cannot be compliant on its own, so the duplicate ledger provided no compliance benefit and has been removed. ([Removal PR](https://github.com/frappe/erpnext/pull/49383))
+
+
+### Item Wise Tax Details: JSON → Child Table
+
+ERPNext has migrated from a legacy JSON field (`item_wise_tax_detail`) to a fully relational child table (`Item Wise Tax Detail`) for tracking tax breakdowns at the item level.
