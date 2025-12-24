@@ -17,4 +17,4 @@ Since v12, ERPNext used to store duplicates of submitted **Sales Invoices** and 
 
 ### Item Wise Tax Details: JSON → Child Table
 
-ERPNext has migrated from a legacy JSON field (`item_wise_tax_detail`) to a fully relational child table (`Item Wise Tax Detail`) for tracking tax breakdowns at the item level.
+ERPNext has migrated from a legacy JSON field (`item_wise_tax_detail`) to a fully relational child table (`Item Wise Tax Detail`) for tracking tax breakdowns at the item level.([PR Link](https://github.com/frappe/erpnext/pull/48692))
