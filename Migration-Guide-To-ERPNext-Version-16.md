@@ -19,3 +19,14 @@ Since v12, ERPNext used to store duplicates of submitted **Sales Invoices** and 
 
 [Detailed Migration Guide](https://github.com/frappe/erpnext/wiki/Item-Wise-Tax-Details:-JSON-%E2%86%92-Child-Table)<br>
 ERPNext has migrated from a legacy JSON field (`item_wise_tax_detail`) to a fully relational child table (`Item Wise Tax Detail`) for tracking tax breakdowns at the item level.([PR Link](https://github.com/frappe/erpnext/pull/48692))
+
+
+### Tax Withholding Entry
+
+The Tax Withholding is refactored to use a new `Tax Withholding Entry` child table for detailed tracking.
+
+[PR Link](https://github.com/frappe/erpnext/pull/51099)<br>
+[Detailed Migration Guide](https://github.com/frappe/erpnext/wiki/Tax-Withholding-Entry)<br>
+
+
+
