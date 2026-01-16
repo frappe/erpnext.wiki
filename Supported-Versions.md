@@ -6,10 +6,11 @@ Version | EOL | Branch
 --------|-----|--------
 Version 12 | End of 2022 | `version-12`
 Version 13 | End of 2023 | `version-13`
-Version 14 | End of 2025 (planned) | `version-14`
+Version 14 | End of 2025 | `version-14`
 Version 15 | End of 2027 (planned) | `version-15`
+Version 16 | End of 2029 (planned) | `version-16`
 Bleeding edge | N/A | `develop`
 
 
 For contributors, this means that separate pull requests for bug fixes and security fixes must be sent for **each of the supported versions**.
-Fixes to `version-13` will not automatically be merged into `version-14`, and so on. Please send a fix to the highest affected version (or `develop`) first. After it has been merged, create backports to the previous major releases.
+Fixes to `version-14` will not automatically be merged into `version-15`, and so on. Please send a fix to the highest affected version (or `develop`) first. After it has been merged, create backports to the previous major releases.
