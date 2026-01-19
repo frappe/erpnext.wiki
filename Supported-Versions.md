@@ -4,9 +4,7 @@ Here is the support plan for major versions that are being supported now:
 
 Version | EOL | Branch
 --------|-----|--------
-Version 12 | End of 2022 | `version-12`
-Version 13 | End of 2023 | `version-13`
-Version 14 | End of 2025 | `version-14`
+Version 14 | 31st January 2026 | `version-14`
 Version 15 | End of 2027 (planned) | `version-15`
 Version 16 | End of 2029 (planned) | `version-16`
 Bleeding edge | N/A | `develop`
