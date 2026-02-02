@@ -80,7 +80,7 @@ A page would usually contain only three main sections, 1. Prerequisites 2. How t
 2.1 subsection/field etc. 
 2.2...
 
-## Misc Instructions and examples
+# Instructions and examples
 
 > Examples for reference: [Item](https://erpnext.com/docs/user/manual/en/stock/item), [Sales Order](https://erpnext.com/docs/user/manual/en/selling/sales-order)
 
