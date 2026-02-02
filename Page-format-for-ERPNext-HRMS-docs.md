@@ -116,13 +116,13 @@ The hierarchy could be Modules -> Workspaces -> Doctypes/Features, Reports, Tool
 
 **Inside every module:**
 
-Introduction
-Setup
- - Pages for masters - Item, Item Group
- - 1 page for module implementation guidelines called "Getting Started"
-Features
- - could be sections with workspace names
- - On every page: include Related topics, include link to tools for speeding the process
-Settings
-Reports
-Tools
+- Introduction
+- Setup
+   - Pages for masters - Item, Item Group
+   - 1 page for module implementation guidelines called "Getting Started"
+- Features
+   - could be sections with workspace names
+   - On every page: include Related topics, include link to tools for speeding the process
+- Settings
+- Reports
+- Tools
