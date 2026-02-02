@@ -106,6 +106,14 @@ For pointing out/highlighting buttons/areas use a sharp edged red box around it 
 
 > For screenshots/GIFs **Ensure** that you show the navigation part on the top left so that new users can quickly understand where the page is. Crop the screenshot so that there is only little padding width-wise, refer the [Item page](https://erpnext.com/docs/user/manual/en/stock/item).
 
+- Add informative screenshots with Sidebar, Breadcrumbs visible in it so users know how to get to that screen/section
+
+#### Videos vs screenshots vs GIFs
+
+- Avoid GIFs since we have no control to pause, rewind, jump ahead in the video
+- Add videos for demonstrating complex processes
+- Add clean screenshots for everything else
+
 #### Use American English everywhere
 
 Use american english in docs (Customization, not Customisation)
