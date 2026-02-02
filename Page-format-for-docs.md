@@ -125,6 +125,7 @@ The hierarchy could be Modules -> Workspaces -> Doctypes/Features, Reports, Tool
 **Inside every module:**
 
 - Introduction
+  - Could have flowcharts for the entire module (how different doctypes are connected)
 - Setup
    - Pages for masters - Item, Item Group
    - 1 page for module implementation guidelines called "Getting Started"
