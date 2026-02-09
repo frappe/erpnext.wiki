@@ -106,7 +106,8 @@ For pointing out/highlighting buttons/areas use a sharp edged red box around it 
 
 For screenshots:
 - **Ensure** that you show the navigation part (sidebar, breadcrumbs) on the top & left so that new users can quickly understand how to get to that screen/section. 
-- Crop the screenshot so that there is only little padding width-wise, refer the [Item page](https://erpnext.com/docs/user/manual/en/item). - - Don't keep the borders too thick. 4pts in MacOS preview's tool is good enough.
+- Crop the screenshot so that there is only little padding width-wise, refer the [Item page](https://erpnext.com/docs/user/manual/en/item).
+- Don't keep the borders too thick. 4pts in MacOS preview's tool is good enough.
 
 <img width="1208" height="283" alt="image" src="https://github.com/user-attachments/assets/4600e1de-0c23-45af-ae9d-ae9aacd91f07" />
 
