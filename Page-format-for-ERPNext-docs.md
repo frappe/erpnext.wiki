@@ -109,9 +109,6 @@ For screenshots:
 - Crop the screenshot so that there is only little padding width-wise, refer the [Item page](https://erpnext.com/docs/user/manual/en/item).
 - Don't keep the borders too thick. 4pts in MacOS preview's tool is good enough.
 
-<img width="1208" height="283" alt="image" src="https://github.com/user-attachments/assets/4600e1de-0c23-45af-ae9d-ae9aacd91f07" />
-
-
 ## Videos vs screenshots vs GIFs
 
 - Avoid GIFs since we have no control to pause, rewind, jump ahead in the video
