@@ -104,9 +104,12 @@ Supplier names can be as mentioned below.
 Ensure your screenshots are clean and there's no cut off text.
 For pointing out/highlighting buttons/areas use a sharp edged red box around it with the default red color on macOS #EE0000. Preferably use markdown style for linking images, it's just simpler: `![Image caption goes here](image path goes here)`.
 
-> For screenshots/GIFs **Ensure** that you show the navigation part on the top left so that new users can quickly understand where the page is. Crop the screenshot so that there is only little padding width-wise, refer the [Item page](https://erpnext.com/docs/user/manual/en/stock/item).
+For screenshots:
+- **Ensure** that you show the navigation part (sidebar, breadcrumbs) on the top & left so that new users can quickly understand how to get to that screen/section. 
+- Crop the screenshot so that there is only little padding width-wise, refer the [Item page](https://erpnext.com/docs/user/manual/en/item). - - Don't keep the borders too thick. 4pts in MacOS preview's tool is good enough.
 
-- Add informative screenshots with Sidebar, Breadcrumbs visible in it so users know how to get to that screen/section
+<img width="1208" height="283" alt="image" src="https://github.com/user-attachments/assets/4600e1de-0c23-45af-ae9d-ae9aacd91f07" />
+
 
 ## Videos vs screenshots vs GIFs
 
