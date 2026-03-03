@@ -2,13 +2,13 @@ Before you send a pull request, make sure to read the [Contribution Guide](https
 
 ### Which Branch
 
-As of January 2024, pull requests are accepted on the following branches:
+As of February 2026, pull requests are accepted on the following branches:
 
 Version  | Branch              | Allowed PRs
 ---------|---------------------|-----------
-16       | `develop`           | bugfixes, features
+17       | `develop`           | bugfixes, features
+16       | `version-16-hotfix` | backports, bugfixes`*`
 15       | `version-15-hotfix` | backports, bugfixes`*`
-14       | `version-14-hotfix` | backports, bugfixes`*`
 
 `*` only for bugs that do not exist in higher versions.
 
