@@ -1,3 +1,5 @@
+> NOTE: Some repositories have temporarily [disabled community contributions](https://github.com/frappe/frappe/issues/38145).  
+
 ### Introduction (for first timers)
 
 Thank you for your interest in contributing to an open-source project! Our world works on people taking initiative to contribute to the "commons" and contributing to open source means you are contributing to make things better for not only yourself but everyone else too! So thank you for taking this initiative.
